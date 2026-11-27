@@ -1,9 +1,3 @@
-> "No knowledge should be forbidden, no path left unexplored. To claim otherwise is to allow ignorance to fester, an act of true betrayal."
-
-*Vox record from Fabricator Marshall Yarrois Xiorot of Axtikus IV, declaring support for the Warmaster*
-
-As the Horus Heresy progressed, the pacts the Warmaster had entered with the powers residing in the Warp began to alter the Traitor forces. The corruption of the Traitor Titan Legions was aided by the Dark Mechanicum, Tech-Priests who turned against the Emperor, with many promised unrestricted access to technology he had forbidden. It was during the Shadow Crusade that Corrupted Titans were first reported, with many accounts speaking of the nigh-unnatural manner in which some Traitor Titans conducted themselves, their very presence sickening to those around them. The impetus behind these changes were the malign creatures encased within the Titan's heart, for profane rituals had hollowed out their machine spirit, replacing it with a malevolent entity pulled from the Warp to transform a Titan into a living vessel of metal and fury.
-
 ## Corrupted Titans
 
 Corrupted Titans are Titans afflicted by changes and mutations brought about by the mercurial power of the Warp. A Legio battlegroup can include Corrupted Titans if it has the Traitor Titan Legion Allegiance. A Household battlegroup can include Corrupted Titans as Reinforcements if it has the Questoris Traitoris Allegiance. Battlegroups of other Allegiances, or without an Allegiance, can not include Corrupted Titans.
@@ -42,8 +36,6 @@ Any Titan, except any Traitor Titans of Legend, within a Traitor Titan Legion or
 | 6 | **Shackled:** The warp entity is bound by powerful rituals that give its summoner a measure of control over it. When the Princeps' Titan is required to roll on the Awakened Entity table, they may roll two dice and pick which result applies. The same result can be rolled twice. |
 
 ## Mutations
-
-Mutations represent the changes wrought upon a Titan both by the mercurial touch of the Warp and the warp denizen housed within the Titan's heart. The mutations below represent those commonly seen during the first few years of the Horus Heresy, many of which were hidden below the surface and invisible at first glance. As the conflict progressed, more drastic mutations became commonplace, with many a Traitor Titan warped into a profane machine only vaguely reminiscent of its original silhouette.
 
 ## Base Mutations
 

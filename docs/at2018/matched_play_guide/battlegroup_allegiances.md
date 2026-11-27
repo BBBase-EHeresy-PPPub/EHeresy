@@ -8,8 +8,6 @@ When building their battlegroup, a player can declare their battlegroup as Loyal
 
 ## Loyalist Titan Legions
 
-[Background](../loyalist_legios/allegiances.md#loyalist-titan-legions)
-
 ### Loyalist Titan Legion Battlegroup
 
 A Loyalist Titan Legion has the following special rules:
@@ -27,8 +25,6 @@ Once per game, at the end of the Damage Control phase, a single Loyalist Titan t
 
 ## Traitor Titan Legion
 
-[Background](../traitor_legios/allegiances.md#traitor-titan-legion)
-
 ### Traitor Titan Legion Battlegroup
 
 A Traitor Titan Legion has the following special rules:
@@ -45,8 +41,6 @@ A Traitor Titan Legion has the following special rules:
 Once per game, during the Movement phase, a single Traitor Titan can add 2" to both their default and boosted Speed characteristic and add 1 to the Dice value of all weapons with the [Melee] trait that the Titan is equipped with. This lasts until the end of the round.
 
 ## Blackshield Titan Legion
-
-[Background](../traitor_legios/allegiances.md#blackshield-titan-legion)
 
 ### Blackshield Titan Legion Battlegroup
 
@@ -72,13 +66,7 @@ When building their Knight Household force, a player can declare their Household
 
 A player can take Freeblade Knight Banners as part of a Knight Household force. Freeblade Knight Banners are not part of the Household force's allegiance and cannot be affected by any ability, special rule, or Stratagem that affects a particular allegiance (e.g., a Freeblade Knight Banner in a Questoris Imperialis force is not considered a Questoris Imperialis Knight Banner, and therefore cannot be the target of a Stratagem or ability that specifies choosing a Questoris Imperialis Knight Banner). Despite not having a specific allegiance, the Household force must still follow their restrictions.
 
-### Knight Worlds
-
-[Background](../loyalist_legios/allegiances.md#knight-worlds)
-
 ## Questoris Imperialis
-
-[Background](../loyalist_legios/allegiances.md#questoris-imperialis)
 
 ### Questoris Imperialis Household Force
 
@@ -107,8 +95,6 @@ A Questoris Imperialis Seneschal Knightly Quality can either be generated from t
 
 ## Questoris Mechanicus
 
-[Background](../loyalist_legios/allegiances.md#questoris-mechanicus)
-
 ### Questoris Mechanicus Household Force
 
 The following rules apply to a Questoris Mechanicus Household force:
@@ -136,8 +122,6 @@ A Questoris Mechanicus Seneschal Knightly Quality can either be generated from t
 
 ## Questoris Traitoris
 
-[Background](../traitor_legios/allegiances.md#questoris-traitoris)
-
 ### Questoris Traitoris Household Force
 
 The following rules apply to a Questoris Traitoris Household force:
@@ -164,8 +148,6 @@ A Questoris Traitoris Seneschal Knightly Quality can either be generated from th
 | **3** | **Warmaster's Chosen:** *The Warmaster favours the Seneschal and their Household, providing them with a greater portion of his armies' ordnance, and the soldiers with which to use it.*<br><br>Once per game, the Seneschal's Banner can load Improved Ordnance. When it does, until the end of the round, all weapons without the Melee trait carried by the Seneschal's Banner gain the Ordnance trait. If they already have the Ordnance trait, then they may re-roll any Armour rolls that fail to cause damage. |
 
 ## Questoris Oblitus
-
-[Background](../traitor_legios/allegiances.md#questoris-oblitus)
 
 ### Questoris Oblitus Household Force
 

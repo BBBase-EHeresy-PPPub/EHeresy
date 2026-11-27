@@ -2,8 +2,6 @@
 
 ## Axiom Battleline Maniple
 
-The Axiom maniple is one of the most sacred and considered maniple configurations. It is both numerologically and strategically balanced, capable of dealing with almost any threat.
-
 **Mandatory Components**
 
 - One Warlord Titan
@@ -27,8 +25,6 @@ Might of the Omnissiah: If a Titan from this maniple fails a Command check when 
 
 ## Myrmidon Battleline Maniple
 
-There are very few enemies who can hope to stand against a Myrmidon maniple. Comprising the mightiest Battle Titans, it boasts sufficient firepower to damage a cruiser in low orbit.
-
 **Mandatory Components**
 
 - Two Warlord Titans
@@ -51,8 +47,6 @@ Overwhelming Firepower: When issuing a First Fire or [Split Fire] order to Titan
 
 ## Venator Light Maniple
 
-Where other maniples favour firepower and brute strength to overcome the foe, a Venator maniple puts emphasis on speed and opportunistic attack.
-
 **Mandatory Components**
 
 - One Reaver Titan
@@ -74,8 +68,6 @@ Opportunistic Strike: If an enemy unit's void shields are collapsed by an attack
 
 ## Corsair Battleline Maniple
 
-Corsair Battleline Maniples are built around a raiding doctrine, its Titans chosen for both their speed and firepower. The versatility of the Reaver lends itself to this role - swift enough to extract itself from danger but tough enough to win a protracted battle.
-
 **Mandatory Components**
 
 - Three Reaver Titans
@@ -95,8 +87,6 @@ Fighting Withdrawal: Titans in this maniple can choose to move outside of their 
 <div class="unitCard" markdown>
 
 ## Janissary Battleline Maniple
-
-During the Great Crusade, Titans were often supported by large numbers of Knights and Questoris Banners. Janissary Battleline Maniples were developed to fill this role, bringing a balanced mix of war engines and crews skilled at fighting alongside Household units.
 
 **Mandatory Components**
 
@@ -119,8 +109,6 @@ Close Support: Janissary Battleline Maniples learn to coordinate their actions w
 <div class="unitCard" markdown>
 
 ## Regia Battleline Maniple
-
-Formations utilising paired Warlord Titans are common to many of the strategies of the Collegia Titanica. The Regia Battleline Maniple is perhaps the oldest of these, based upon the ancient concept of a King and Queen and their court.
 
 **Mandatory Components**
 
@@ -145,8 +133,6 @@ The Warhounds are the Courtiers, whose role it is to shield the King and Queen. 
 
 ## Lupercal Light Maniple
 
-It is unclear if the Lupercal Light Maniple existed before Horus took command of the Great Crusade and its Titan Legions. However, its effectiveness was such that even after Horus' betrayal of the Emperor, both sides continued to use it extensively in battle.
-
 **Mandatory Components**
 
 - Three Warhound Titans
@@ -166,8 +152,6 @@ Hunting Pack: Working closely together, the Warhound Titans can surround and pic
 <div class="unitCard" markdown>
 
 ## Fortis Battle Maniple
-
-Titans are mobile fortresses as formidable to bring down as any redoubt of steel and stone. The Fortis Battle Maniple was created as a defensive formation, allowing Titans to resist assaults from numerically superior foes or the massed firepower of enemy war engines.
 
 **Mandatory Components**
 
@@ -191,8 +175,6 @@ Titanic Fortress: Standing shoulder to shoulder, the Titans of a Fortis Battle M
 
 ## Ferrox Light Maniple
 
-Collegia Titanica tactical doctrine teaches that lighter Titans must either support larger Titans or mass their firepower from the safety of cover. The Ferrox Light Maniple subscribes to a different tactical school of thought, striding in close for quick and destructive kills.
-
 **Mandatory Components**
 
 - One Reaver Battle Titan
@@ -215,8 +197,6 @@ Knife Fighters: Titans that are part of a Ferrox Light Maniple excel at close qu
 
 ## Arcus Battleline Maniple
 
-A rarely observed maniple, Arcus Battleline Maniples were used against mobile enemy forces, relying on fast scouts to encircle the foe and direct the greater firepower of a Warbringer Nemesis Titan.
-
 **Mandatory Components**
 
 - One Warbringer Nemesis Titan
@@ -237,8 +217,6 @@ Coordinate Relay: A Warbringer Nemesis Titan from this maniple can attack enemy 
 <div class="unitCard" markdown>
 
 ## Ruptura Battleline Maniple
-
-Ruptura Battleline Maniples were formed to break open the most hardy of fortifications, its faster elements seizing every breach created by the Nemesis Warbringers before a counter-attack could be organised.
 
 **Mandatory Components**
 
@@ -261,8 +239,6 @@ Artillery Bastion: Once per round, a Reaver Titan in this maniple can declare Po
 
 ## Mandatum Battleline Maniple
 
-Mandatum Battleline Maniples rely on intricate battleplans directed by the Warlord's Princeps overseeing its subordinate Warhounds into the perfect position.
-
 **Mandatory Components**
 
 - One Warlord Titan
@@ -283,8 +259,6 @@ Pack Master: As long as a Warlord Titan from this maniple is on the battlefield,
 <div class="unitCard" markdown>
 
 ## Perpetua Battleline Maniple
-
-Perpetua Battleline Maniples were more common during extended campaigns, where durability and attritional tactics were favoured above overwhelming assaults.
 
 **Mandatory Components**
 
@@ -307,8 +281,6 @@ Stand Firm: When issuing an [Emergency Repairs] order to Titans from this manipl
 
 ## Extergimus Battleline Maniple
 
-Extergimus Battleline Maniples are a rarely utilised formation, used solely when complete annihilation is required, regardless of the cost.
-
 **Mandatory Components**
 
 - Three Warlord Titans
@@ -329,8 +301,6 @@ Scorched Earth: During the Combat phase, when a Titan from this maniple makes an
 <div class="unitCard" markdown>
 
 ## Firmus Light Maniple
-
-Firmus maniples are utilised during defensive actions when heavier Titans are unavailable, delaying an enemy's advance with a screen of Warhounds and Reavers.
 
 **Mandatory Components**
 
@@ -355,8 +325,6 @@ A unit can only be forced to take this check once per round, i.e., if they pass,
 
 ## Dominus Battleforce Maniple
 
-Many Titan Legions with large Vassal Houses create special formations within their battlegroups that combine Knight Banners and Titan maniples. Known as a Dominus Battleforce Maniple, it allows the Vassal Knights to offer close support to the Titans, sacrificing their position to obfuscate Titan movements and often shielding them with their hulls from incoming fire.
-
 **Mandatory Components**
 
 - One Warlord Titan
@@ -380,8 +348,6 @@ Noble Sacrifice: When a Titan in a Dominus Battleforce Maniple takes a hit from 
 
 ## Ignus Light Maniple
 
-Designed to spread confusion and disorder, Ignus Light Maniples are intended for widespread destruction and terror tactics. When resources prove limited, Ignus maniples will often supplement their strength with attached Knight Banners.
-
 **Mandatory Components**
 
 - Three Warhound Titans
@@ -403,8 +369,6 @@ Consuming Fire: Units within this maniple add 1 to the Dice value of any weapon 
 <div class="unitCard" markdown>
 
 ## Precept Battleline Maniple
-
-A variant of the Axiom maniple, the Precept maniple rose to prominence during the Horus Heresy, where there proved an ever-present need for firepower capable of quickly laying opposing Titans low.
 
 **Mandatory Components**
 
