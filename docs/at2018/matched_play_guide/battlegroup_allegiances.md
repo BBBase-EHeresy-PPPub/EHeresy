@@ -89,9 +89,9 @@ A Questoris Imperialis Seneschal Knightly Quality can either be generated from t
 
 | D3 | Knightly Quality |
 |---|---|
-| **1** | **Master of War:** *The Seneschal is a talented strategist, having won many battles during the Great Crusade through daring plans and brilliant tactics.*<br><br>If the Seneschal's Lance benefits from the Valorous Charge ability, Banners within the Lance add 4" to their Speed characteristic instead of 2". |
-| **2** | **Hunter of Traitors:** *A renowned hunter, the Seneschal has turned their talents in the woods and wilds of their home world to the task of stalking traitors to the Imperium, wherever they might be found.*<br><br>Attacks targeting the Seneschal's Banner suffer an additional -1 penalty to their Hit rolls while the Banner is in cover, i.e., a Banner with at least 25% cover would be -2 to hit, while a Banner with at least 50% cover would be -3 to hit. |
-| **3** | **Courting Death:** *The death of loved ones and honoured friends has left the Seneschal bitter and broken, hoping to salve the pain of loss with the blood of their enemies, or should that fail, their own life.*<br><br>Once per game, the Seneschal's Banner can choose to activate a second time during the Combat phase. If they do, the Banner immediately suffers a Critical Hit, ignoring ion shields. |
+| **1** | **Master of War:** If the Seneschal's Lance benefits from the Valorous Charge ability, Banners within the Lance add 4" to their Speed characteristic instead of 2". |
+| **2** | **Hunter of Traitors:** Attacks targeting the Seneschal's Banner suffer an additional -1 penalty to their Hit rolls while the Banner is in cover, i.e., a Banner with at least 25% cover would be -2 to hit, while a Banner with at least 50% cover would be -3 to hit. |
+| **3** | **Courting Death:** Once per game, the Seneschal's Banner can choose to activate a second time during the Combat phase. If they do, the Banner immediately suffers a Critical Hit, ignoring ion shields. |
 
 ## Questoris Mechanicus
 
@@ -116,9 +116,9 @@ A Questoris Mechanicus Seneschal Knightly Quality can either be generated from t
 
 | D3 | Knightly Quality |
 |---|---|
-| 1 | **Survivor of Betrayal:** *Betrayal has forever scarred the Seneschal, forcing them to kill members of their own Household when they made the choice to turn against them in support of their chosen liege.*<br><br>Once per round, when the Seneschal's Banner suffers damage, one damaging Armour roll can be reduced by one level, i.e., a Critical Hit becomes a Devastating Hit, a Devastating Hit becomes a Direct Hit, while a Direct Hit becomes a Superficial Hit. |
-| 2 | **Favoured by Mars:** *The Seneschal is a rare Scion of Mars, having trained in the use of Knight armours under the forge lords of the Red Planet, skills they now bring to the liberation of the Imperium or in support of the Warmaster's forces.*<br><br>The weapons carried by the Seneschal's Banner are of higher quality than normal. Increase the Strength value of any weapon in the Seneschal's Banner with a starting Strength value of 4 or higher by 1, to a maximum of Strength 8. |
-| 3 | **Faithful Servant:** *The Seneschal and their ancestors have forever remained faithful to their Forge World and will never stray, no matter the path they are led down.*<br><br>Once per game, the Seneschal's Knight Household can reuse a Stratagem that costs 2 or fewer Stratagem points and has been used earlier in the battle. The Seneschal must be on the battlefield to use this ability. If the Stratagem is one that can already be used more than once (i.e., Artillery Bombardment), it may instead be used twice in one of the Knight Household's Strategy phases. |
+| 1 | **Survivor of Betrayal:** Once per round, when the Seneschal's Banner suffers damage, one damaging Armour roll can be reduced by one level, i.e., a Critical Hit becomes a Devastating Hit, a Devastating Hit becomes a Direct Hit, while a Direct Hit becomes a Superficial Hit. |
+| 2 | **Favoured by Mars:** The weapons carried by the Seneschal's Banner are of higher quality than normal. Increase the Strength value of any weapon in the Seneschal's Banner with a starting Strength value of 4 or higher by 1, to a maximum of Strength 8. |
+| 3 | **Faithful Servant:** Once per game, the Seneschal's Knight Household can reuse a Stratagem that costs 2 or fewer Stratagem points and has been used earlier in the battle. The Seneschal must be on the battlefield to use this ability. If the Stratagem is one that can already be used more than once (i.e., Artillery Bombardment), it may instead be used twice in one of the Knight Household's Strategy phases. |
 
 ## Questoris Traitoris
 
@@ -143,9 +143,9 @@ A Questoris Traitoris Seneschal Knightly Quality can either be generated from th
 
 | D3 | Knightly Quality |
 |---|---|
-| **1** | **From Darkness Born:** *The Seneschal craves the darkness of night and fights expertly within its comforting shroud, to the point that they lead their banners into battle in the stygian hours, the better to dispatch their enemies.*<br><br>Weapons targeting Banners within the Seneschal's Lance reduce any positive Acc modifiers gained from a weapon's range by 1, to a minimum of 0. |
-| **2** | **Battle Madness:** *Where once sense and honour guided the Seneschal, now the sound of guns and the roar of the chainblade bring only screaming madness and homicidal impulse, the lord transformed by battle into a beast.*<br><br>Once per game, at the start of any Strategy phase, the Seneschal's Banner may work themselves into a Battle Madness. When they do, for the remainder of the game reduce the Ballistic Skill of the Seneschal's Banner by 1 (to a minimum of 6+) and their Command value by 4 (to a minimum of 10+). However, increase their Speed characteristic by 3". |
-| **3** | **Warmaster's Chosen:** *The Warmaster favours the Seneschal and their Household, providing them with a greater portion of his armies' ordnance, and the soldiers with which to use it.*<br><br>Once per game, the Seneschal's Banner can load Improved Ordnance. When it does, until the end of the round, all weapons without the Melee trait carried by the Seneschal's Banner gain the Ordnance trait. If they already have the Ordnance trait, then they may re-roll any Armour rolls that fail to cause damage. |
+| **1** | **From Darkness Born:** Weapons targeting Banners within the Seneschal's Lance reduce any positive Acc modifiers gained from a weapon's range by 1, to a minimum of 0. |
+| **2** | **Battle Madness:** Once per game, at the start of any Strategy phase, the Seneschal's Banner may work themselves into a Battle Madness. When they do, for the remainder of the game reduce the Ballistic Skill of the Seneschal's Banner by 1 (to a minimum of 6+) and their Command value by 4 (to a minimum of 10+). However, increase their Speed characteristic by 3". |
+| **3** | **Warmaster's Chosen:** Once per game, the Seneschal's Banner can load Improved Ordnance. When it does, until the end of the round, all weapons without the Melee trait carried by the Seneschal's Banner gain the Ordnance trait. If they already have the Ordnance trait, then they may re-roll any Armour rolls that fail to cause damage. |
 
 ## Questoris Oblitus
 
@@ -170,6 +170,6 @@ A Questoris Oblitus Seneschal Knightly Quality can either be generated from the 
 
 | D3 | Knightly Quality |
 |---|---|
-| 1 | **Giant Killer:** *Countless great beasts have lain broken at the feet of the Seneschal, each one brought low by the skilled giant killer, as adept at felling xenos monsters as they are at bringing down Legio Titans.*<br><br>Banners within the Seneschal's Lance ignore the penalty for making Targeted attacks against enemy units with a Scale of 8 or higher. This ability cannot be used in conjunction with Coordinated Strikes. |
-| 2 | **Xenos Sympathiser:** *Centuries of isolation have turned the Seneschal and their people to making alliances with alien empires and xenos lords, the Knights trading in forbidden technologies to augment their war machines.*<br><br>The Seneschal's Banner can re-roll failed ion shield saves. In addition, their ion shield saves cannot be reduced to less than 6+ by the Strength of a hit. |
-| 3 | **Freeblade King:** *The Seneschal is an infamous exile from a great Knight Household, having fled their home world with their closest retainers to set up a splinter kingdom on another continent or even another world.*<br><br>Lances in the Seneschal's Knight Household can be made up of Freeblades. Freeblades may only be issued Coordinated Strike orders if all Knights in a Banner are armed with the same weapons and must follow all other rules for Lance composition (e.g., must have two Banners of the same type in a Lance). |
+| 1 | **Giant Killer:** Banners within the Seneschal's Lance ignore the penalty for making Targeted attacks against enemy units with a Scale of 8 or higher. This ability cannot be used in conjunction with Coordinated Strikes. |
+| 2 | **Xenos Sympathiser:** The Seneschal's Banner can re-roll failed ion shield saves. In addition, their ion shield saves cannot be reduced to less than 6+ by the Strength of a hit. |
+| 3 | **Freeblade King:** Lances in the Seneschal's Knight Household can be made up of Freeblades. Freeblades may only be issued Coordinated Strike orders if all Knights in a Banner are armed with the same weapons and must follow all other rules for Lance composition (e.g., must have two Banners of the same type in a Lance). |

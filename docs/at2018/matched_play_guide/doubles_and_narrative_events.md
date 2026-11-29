@@ -144,51 +144,51 @@ During the Horus Heresy, innumerable worlds were fought over by the factions vyi
 
 Tournament Organisers wishing to add an extra twist to certain battles during an event, especially Narrative events, should feel free to apply one or two Battlefield rules to an event round. Ideally, these rules should affect both players equally and to facilitate this we've included a list of Hostile Battlefield rules that Tournament Organisers may include in their events.
 
-**Gas Pockets:** *Certain worlds harbour pockets of combustible gases that Titan weaponry is prone to igniting.*
+**Gas Pockets:**
 
 Whenever a weapon with the [Blast] trait misses its target and scatters, there's a chance that it might ignite a gas pocket. After working out the effects of the weapon's attack, leave the Blast marker on the table and roll a D6. On a 4+, place the Flame template so the narrowest part is touching the Blast template's central hole and the template is pointing in a direction indicated by a Scatter dice. Any unit underneath the Flame template suffers D6 S5 hits.
 
-**Automated Defences:** *An infusion of scrap code has overwritten the targeting algorithms of the local defences, causing them to fire upon anything that enters their threat range.*
+**Automated Defences:**
 
 After a unit moves in the Movement phase, roll a D10. On a 1 or 2, the Titan has triggered the facility's Automated Defences. That unit suffers D6 S4 Hits, as if resolving an attack from a [Shieldbane] weapon.
 
-**Firestorm:** *The battlefield is covered in flames ignited by the escalating conflicts, taxing the systems of the warring Titans and straining their reactors.*
+**Firestorm:**
 
 Titans Vent Plasma on a 5+ instead of a 4+ during the Damage Control phase. In addition, a Titan with the Reactor Leak damage effect advances its Reactor Track by one extra hole than normal.
 
-**Sun Locked:** *The planet is tidally locked, and the forces do battle on the side exposed to the constant punishing heat of the system's star.*
+**Sun Locked:**
 
 Whenever a Titan pushes its reactor, roll an additional Reactor dice and apply the worst result of the two rolls, this being, from worst to best: Awakened Machine Spirit then two Reactor symbols, one Reactor symbol, then the blank face.
 
-**Forever Night:** *The planet is tidally locked and the forces do battle on the side constantly shrouded in darkness.*
+**Forever Night:**
 
 Attacks made against targets more than 18" away suffer a -1 penalty to Hit rolls.
 
-**Magnetic Storm:** *The atmosphere is magnetically charged, releasing devastating bursts of energy when agitated by the blowout of void shields.*
+**Magnetic Storm:**
 
 Whenever a Titan's Void Shields collapse, any unit with active Void Shields within 3" of that Titan suffers a single S5 hit that bypasses Void Shields, as if hit by a weapon with the [Shock] trait. Titans suffer this hit to their Body.
 
-**Ocean Planet:** *Much of the world's surface is flooded with shallow seas, above which stand raised cities.*
+**Ocean Planet:**
 
 Titans cannot move more than 10" during a single round. Knight Banners have their movement halved (rounding up), but firing at Knight Banners incurs a -1 modifier to all Hit rolls. Whenever a Titan moves more than 6" during a single activation, every unit in its Front arc and within 3" of the Titan once it has finished its movement is concussed, as if successfully hit by a [Concussive] weapon not deflected by its shields.
 
-**Lightning Strikes:** *Near-constant storms wrack the surface of the planet, its darkened clouds unleashing devastating bolts of lightning upon the duelling forces.*
+**Lightning Strikes:**
 
 At the start of each Stratagem phase, before any orders have been issued, the First Player should roll a D3 to determine the number of lightning strikes in the area. Starting with the First Player, players take turns to place a 5" Blast marker anywhere on the battlefield and then scatter it D6+1"; any unit under the marker suffers a Strength 10 hit. Continue placing Blast markers until all lightning strikes have been resolved.
 
-**Radiation Barrage:** *The planet is bombarded by hard radiation. Only shielded vehicles can survive on its surface.*
+**Radiation Barrage:**
 
 Whenever a Titan with a Void Shield level of X activates during the Movement phase, it immediately suffers a S6 Direct Hit to its Body - this can cause Critical Damage as normal. When a Knight Banner activates during the Movement phase, it immediately suffers a single S8 hit. Ion Shield saves can be made against this hit.
 
-**Thick Foliage:** *The world's surface is rich in thick forests that offer concealment to smaller engines of war.*
+**Thick Foliage:**
 
 Models with a Scale of 5 or lower are always counted as at least 25% obscured while within 3" of a piece of terrain, unless they have already suffered one or more hits from a weapon with the [Firestorm] trait that round.
 
-**Corrosive Downpour:** *A constant deluge of corrosive liquid, whether natural or released from industrial processes, is a danger to wounded engines of war.*
+**Corrosive Downpour:**
 
 Whenever a Titan with a Void Shield level of X suffers a Direct Hit or Devastating Hit, roll a D6. On a 1, that Titan suffers that hit twice, i.e., a Titan that suffers a Direct Hit and rolls a 1 would suffer two Direct Hits instead. Roll once per weapon attack, no matter how many Hits are inflicted by one attack; the target suffers the most damaging Hit twice (i.e., Devastating instead of Direct if both are caused by a weapon attack).
 
-**Unstable Ground:** *The planet's surface is porous, riddled with concealed pitfalls that pose a danger to fast moving Titans.*
+**Unstable Ground:**
 
 Whenever a Titan declares Power to Locomotors! and moves further than its default Movement characteristic, roll a D6 at the end of its activation. On a 1, the Titan counts as having suffered a successful hit by a [Quake] weapon not deflected by its shields; this Hit does not have a Strength value, does not result in an Armour roll and no damage is caused, simply the effects of the [Quake] trait.
 
@@ -198,26 +198,26 @@ As detailed on [page 37](#conquest-benefits_1), Conquest Benefits are additional
 
 Conquest Benefits are awarded after the results of a round have been gathered and the victorious faction has been calculated. Once this has been done, the Tournament Organiser should announce to all players which faction was victorious in the round and which Conquest Benefit is being awarded to that faction. Once awarded, a Conquest Benefit is in effect for all players of that faction and applies to all subsequent games of the event.
 
-**Enhanced Intel:** *The faction has seized a vital command network that facilitates rapid communication between allied forces.*
+**Enhanced Intel:**
 
 If a player's faction has this Conquest Benefit, during the Strategy phase of the first round they may issue orders to D3+1 friendly units, determined at the start of each game, without the need to make a Command check. These Orders can be issued even if the Strategy phase has ended early.
 
-**Materiel Stockpile:** *The faction has secured a valuable stockpile of munitions that will serve to fuel their conquest.*
+**Materiel Stockpile:**
 
 If a player's faction has this Conquest Benefit, any weapons with the [Limited] (X) trait carried by friendly units can be used an additional time during a battle i.e., a [Limited] (1) weapon would become Limited (2), unless the [Limited] (X) trait could not normally be increased (e.g., a Warp Missile with the Vortex Payload upgrade).
 
-**Notable Conquest:** *The faction has won an important battle that will do much to bolster the morale of its own forces for the coming conflict.*
+**Notable Conquest:**
 
 If a player's faction has this Conquest Benefit, units may re-roll Command check rolls of a 1.
 
-**Refined Artifice:** *The faction has captured a set of Tech-Priests well-versed in the engineering of god-engines and, whether through promises of power or threats of force, now benefit from the sect's expertise.*
+**Refined Artifice:**
 
 If a player's faction has this Conquest Benefit, friendly units apply a +1 modifier to all Repair dice when repairing weapons (i.e., a weapon normally repaired on a 4+ would be repaired on a 3+ instead while this Conquest Benefit is in effect).
 
-**Titan Forge:** *The faction has captured a Forge World or forge-fane capable of producing Titan and Knight grade war machines that has now been turned to aid their war efforts.*
+**Titan Forge:**
 
 If a player's faction has this Conquest Benefit, once per round, at the start of the Strategy phase, the player may immediately repair a single point of Critical Damage one of their Titans has suffered. Alternatively, up to three friendly Knight Banners of the player's choice may immediately recover a single lost Structure point (this cannot bring back a Knight that has previously been destroyed).
 
-**Sector Command:** *The faction controls a point of strategic importance, whether that be a world that anchors warp travel to neighbouring sectors or a fortified stronghold upon a world.*
+**Sector Command:**
 
 If a player's faction has this Conquest Benefit, the player's battlegroups increase their Stratagem Pool by one at the start of the battle.

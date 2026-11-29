@@ -6,32 +6,23 @@ Inside you'll find Weapon charts for all weapons available to Titans at the time
 
 ## Weapon Charts
 
-[Engine Profiles](engine_profiles.md) · [Additional Weapon Profiles](additional_weapon_profiles.md) · [Defence Profiles](defence_profiles.md)
-
 <div class="unitCard" markdown>
 
 ### Warhound Scout Titan: 180 Points + Weapons
 
 #### Warhound Scout Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Inferno Gun | T | - | - | - | 3 | 7 | Warhound Arm | 20 | [Firestorm] | Front Arc | 9+ | - |
-| Plasma Blast Gun | 8" | 24" | - | -1 | 2 | 8 | Warhound Arm | 30 | [Blast] (3"), [Maximal Fire] | Front Arc | 9+ | - |
-| Turbo Laser Destructor | 16" | 32" | - | - | 2 | 8 | Warhound Arm | 20 | [Shieldbane] ([Draining]) | Front Arc | 9+ | - |
-| Vulcan Megabolter | 8" | 20" | +1 | - | 6 | 4 | Warhound Arm | 10 | [Rapid] | Front Arc | 9+ | - |
-| Ursus Claw | 8" | 12" | - | - | 1 | 3 | Warhound Arm | 10 | [Impale], [Specialised] | Front Arc | 9+ | - |
-| Natrix Shock Lance | 6" | 10" | +1 | - | 1 | 4 | Warhound Arm | 20 | [Bypass], [Specialised], [Shock] ([Draining]) | Front Arc | 9+ | - |
-| Volkite Eradicator | 12" | 20" | - | -1 | 3 | 5 | Warhound Arm | 20 | [Voidbreaker] (2), [Beam] (2) ([Draining]) | Front Arc | 9+ | - |
-| Graviton Destructor | 18" | 38" | - | - | 1 | 9 | Warhound Arm | 20 | [Concussive], [Rending] | Front Arc | 9+ | - |
-| Conversion Beam Dissolutor | 20" | 40" | - | - | 2 | 9/11\* | Warhound Arm | 25 | [Draining] (long) | Front Arc | 9+ | - |
-| Incisor Pattern Melta Lance | 6" | 10" | - | -1 | 2 | 9 | Warhound Arm | 25 | [Fusion] | Front Arc | 9+ | - |
-| Swarmer Missiles | 12" | 40" | -1 | - | 5 | 4 | Warhound Arm | 10 | [Rapid] | Front Arc | 9+ | - |
-| Shudder Missiles | 12" | 40" | - | - | 2 | 6 | Warhound Arm | 20 | [Barrage], [Quake] | Front Arc | 9+ | - |
+A Warhound Scout Titan can take the following weapon options:
 
-For conversion beam weapons, paired Strength values apply at Short / Long range; traits marked "long" apply only at Long range.
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Inferno Gun | T | - | - | - | 3 | 7 | Warhound Arm | 20 | • [Firestorm] | Front Arc | 9+ | Repair Weapon (2+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Vulcan Mega-bolter | 8" | 20" | +1 | - | 6 | 4 | Warhound Arm | 10 | • [Rapid] | Front Arc | 9+ | Repair Weapon (3+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Turbo Laser Destructor | 16" | 32" | - | - | 2 | 8 | Warhound Arm | 20 | • [Shieldbane] ([Draining]) | Front Arc | 9+ | Repair Weapon (4+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Plasma Blastgun | 8" | 24" | - | -1 | 2 | 8 | Warhound Arm | 30 | • [Blast] (3")<br>• [Maximal Fire] | Front Arc | 9+ | Repair Weapon (5+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Ursus Claw | 8" | 12" | - | - | 1 | 3 | Warhound Arm | 10 | • [Impale]<br>• [Specialised] | Front Arc | 9+ | Repair Weapon (3+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Natrix Shock Lance | 6" | 10" | +1 | - | 1 | 4 | Warhound Arm | 20 | • [Bypass]<br>• [Specialised]<br>• [Shock] ([Draining]) | Front Arc | 9+ | Repair Weapon (3+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
+| Volkite Eradicator | 12" | 20" | - | -1 | 3 | 5 | Warhound Arm | 20 | • [Voidbreaker] (2)<br>• [Beam] (2) ([Draining]) | Front Arc | 9+ | Repair Weapon (4+) · 9‑12: Detonation (Body, S7) · 13+: Detonation (Body, S9) |
 
 </div>
 
@@ -43,18 +34,14 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Warbringer Nemesis Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Gatling Blaster | 8" | 24" | +1 | - | 6 | 5 | Warbringer Arm | 15 | [Ordnance] | Front Arc | 10+ | - |
-| Laser Blaster | 16" | 32" | - | -1 | 3 | 8 | Warbringer Arm | 25 | [Shieldbane] ([Draining]) | Front Arc | 10+ | - |
-| Melta Cannon | 12" | 24" | - | - | 1 | 11 | Warbringer Arm | 35 | [Blast] (3"), [Fusion] | Front Arc | 10+ | - |
-| Volcano Cannon | 30" | 60" | - | - | 1 | 10 | Warbringer Arm | 25 | [Blast] (3"), [Draining] | Front Arc | 10+ | - |
-| Graviton Obliterator | 20" | 40" | - | - | 2 | 9 | Warbringer Arm | 25 | [Concussive], [Rending] | Front Arc | 10+ | - |
-| Volkite Annihilator | 16" | 24" | - | - | 3 | 5 | Warbringer Arm | 30 | [Beam] (1) ([Draining]), [Voidbreaker] (2) | Front Arc | 10+ | - |
-| Bellicosa Volcano Cannon | 30" | 60" | - | - | 1 | 12 | Warbringer Carapace | 55 | [Blast] (5"), [Carapace], [Draining] | Corridor Arc | 11‑14 | 15+ |
-| Mori Quake Cannon | 24" | 72" | -1 | - | 1 | 9 | Warbringer Carapace | 20 | [Blast] (5"), [Carapace], [Concussive], [Quake] | Corridor Arc | 11‑14 | 15+ |
+A Warbringer Nemesis Titan can take the following weapon options:
 
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Bellicosa Volcano Cannon | 30" | 60" | - | - | 1 | 12 | Warbringer Carapace | 55 | • [Blast] (5")<br>• [Carapace]<br>• [Draining] | Corridor Arc | 11+ | Repair Weapon (5+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Mori Quake Cannon | 24" | 72" | -1 | - | 1 | 9 | Warbringer Carapace | 20 | • [Blast] (5")<br>• [Carapace]<br>• [Concussive]<br>• [Quake] | Corridor Arc | 11+ | Repair Weapon (3+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+
+In addition to these, a Warbringer Nemesis Titan can take the following weapon options from the [Reaver Battle Titan Weapon Options](#reaver-battle-titan-weapon-options) list: Melta Cannon, Volcano Cannon, Laser Blaster, Gatling Blaster.
 
 </div>
 
@@ -66,20 +53,16 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Warmaster Iconoclast Heavy Battle Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Desolator Chainsword | 4" | - | +1 | - | 4 | 10 | Iconoclast Arm | 50 | [Melee], [Rending], [Bypass] | Front Arc | 12+ | - |
-| Krius Siege Drill | 2" | - | +2 | - | 3 | 13 | Iconoclast Arm | 50 | [Melee], [Fusion] ([Draining]) | Front Arc | 12+ | - |
-| Krius Grav Imploder | 2" | 8" | +2 | - | 2 | 12 | Iconoclast Arm | 60 | Short: [Melee], [Rending].<br>Long: [Concussive], [Draining], [Ordance], [Quake] | Front Arc | 12+ | - |
-| Apocalypse Missile Array | 30" | 120" | - | +1 | 3 | 4 | Iconoclast Shoulder | 10 | [Barrage] | Front Arc | 10+ | - |
-| Inferno Gun | T | - | - | - | 3 | 7 | Iconoclast Shoulder | 25 | [Firestorm] | Front Arc | 10+ | - |
-| Melta Cannon | 8" | 16" | - | - | 1 | 10 | Iconoclast Shoulder | 30 | [Blast] (3"), [Fusion] | Front Arc | 10+ | - |
-| Plasma Blast Gun | 8" | 24" | - | +1 | 2 | 8 | Iconoclast Shoulder | 40 | [Blast] (3"), [Maximal Fire] | Front Arc | 10+ | - |
-| Vulcan Megabolter | 8" | 20" | +1 | - | 6 | 4 | Iconoclast Shoulder | 20 | [Rapid] | Front Arc | 10+ | - |
-| Turbo Laser Destructor | 16" | 32" | - | - | 2 | 8 | Iconoclast Shoulder | 30 | [Shieldbane] ([Draining]) | - | 10+ | - |
-| Cruciator Gatling Array | 10" | 30" | +1 | - | 12 | 6 | Iconoclast Carapace | 40 | [Carapace], [Ordnance] | Corridor Arc | 12+ | - |
+A Warmaster Iconoclast Heavy Battle Titan can take the following weapon options:
 
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Desolator Chainsword | 4" | - | +1 | - | 4 | 10 | Iconoclast Arm | 50 | • [Melee]<br>• [Rending]<br>• [Bypass] | Front Arc | 12+ | Repair Weapon (2+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+| Krius Siege Drill | 2" | - | +2 | - | 3 | 13 | Iconoclast Arm | 50 | • [Melee]<br>• [Fusion] ([Draining]) | Front Arc | 12+ | Repair Weapon (3+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+| Krius Grav Imploder | 2" | 8" | +2 | - | 2 | 12 | Iconoclast Arm | 60 | Short:<br>• [Melee]<br>• [Rending].<br>Long:<br>• [Concussive]<br>• [Draining]<br>• [Ordnance]<br>• [Quake] | Front Arc | 12+ | Repair Weapon (3+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+| Cruciator Gatling Array | 10" | 30" | +1 | - | 12 | 6 | Iconoclast Carapace | 40 | • [Carapace]<br>• [Ordnance] | Corridor Arc | 12+ | Repair Weapon (4+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+
+In addition to these, a Warmaster Iconoclast Heavy Battle Titan can take the following Warmaster Shoulder weapon options from the [Warmaster Heavy Battle Titan Weapon Options](#warmaster-heavy-battle-titan-weapon-options) list: Apocalypse Missile Array, Plasma Blastgun, Turbo Laser Destructor, Inferno Gun, Vulcan Mega-bolter, Melta Cannon.
 
 </div>
 
@@ -91,18 +74,18 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Warmaster Heavy Battle Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Suzerain Class Plasma Destructor | 16" | 30" | +1 | - | 3 | 11 | Warmaster Arm | 70 | [Fusion] ([Draining]), [Maximal Fire] | Front Arc | 12+ | - |
-| Apocalypse Missile Array | 30" | 120" | - | +1 | 3 | 4 | Warmaster Shoulder | 10 | [Barrage] | Front Arc | 10+ | - |
-| Inferno Gun | T | - | - | - | 3 | 7 | Warmaster Shoulder | 25 | [Firestorm] | Front Arc | 10+ | - |
-| Melta Cannon | 8" | 16" | - | - | 1 | 10 | Warmaster Shoulder | 30 | [Blast] (3"), [Fusion] | Front Arc | 10+ | - |
-| Plasma Blast Gun | 8" | 24" | - | +1 | 2 | 8 | Warmaster Shoulder | 40 | [Blast] (3"), [Maximal Fire] | Front Arc | 10+ | - |
-| Vulcan Megabolter | 8" | 20" | +1 | - | 6 | 4 | Warmaster Shoulder | 20 | [Rapid] | Front Arc | 10+ | - |
-| Turbo Laser Destructor | 16" | 32" | - | - | 2 | 8 | Warmaster Shoulder | 30 | [Shieldbane] ([Draining]) | - | 10+ | - |
-| Revelator Missile Launcher | 24" | 48" | - | +1 | 3 | 8 | Warmaster Carapace | 50 | [Carapace], [Limited] (4), [Concussive], [Ordnance] | Corridor Arc | 12+ | - |
+A Warmaster Heavy Battle Titan can take the following weapon options:
 
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Revelator Missile Launcher | 24" | 48" | - | +1 | 3 | 8 | Warmaster Carapace | 50 | • [Carapace]<br>• [Limited] (4)<br>• [Concussive]<br>• [Ordnance] | Corridor Arc | 12+ | Repair Weapon (4+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+| Suzerain Class Plasma Destructor | 16" | 30" | +1 | - | 3 | 11 | Warmaster Arm | 70 | • [Fusion] ([Draining])<br>• [Maximal Fire] | Front Arc | 12+ | Repair Weapon (4+) · 12‑15: Detonation (Body, S7) · 16+: Detonation (Body, S9) |
+| Apocalypse Missile Array | 30" | 120" | - | +1 | 3 | 4 | Warmaster Shoulder | 10 | • [Barrage] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Plasma Blastgun | 8" | 24" | - | +1 | 2 | 8 | Warmaster Shoulder | 40 | • [Blast] (3")<br>• [Maximal Fire] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Turbo Laser Destructor | 16" | 32" | - | - | 2 | 8 | Warmaster Shoulder | 30 | • [Shieldbane] ([Draining]) | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Vulcan Mega-bolter | 8" | 20" | +1 | - | 6 | 4 | Warmaster Shoulder | 20 | • [Rapid] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Inferno Gun | T | - | - | - | 3 | 7 | Warmaster Shoulder | 25 | • [Firestorm] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Melta Cannon | 8" | 16" | - | - | 1 | 10 | Warmaster Shoulder | 30 | • [Blast] (3")<br>• [Fusion] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
 
 </div>
 
@@ -114,16 +97,13 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Dire Wolf Heavy Scout Titan Weapons Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Neutron Laser | 30" | 60" | +1 | - | 1 | 7 | Dire Wolf Carapace | 45 | [Bypass], [Carapace], [Draining], [Shock] | Front Arc | 10+ | - |
-| Volcano Cannon | 30" | 60" | +1 | - | 1 | 10 | Dire Wolf Carapace | 25 | [Blast] (3"), [Draining], [Carapace] | Front Arc | 10+ | - |
-| Conversion Beam Dissipator | 15" | 40" | - | - | 2 | 9/11\* | Dire Wolf Carapace | 35 | [Draining] (long), [Maximal Fire] (long), [Carapace] | Front Arc | 9+ | - |
-| Ardex Defensor Mega-Bolter | 10" | 20" | - | - | 6 | 4 | Dire Wolf Torso | 10 | [Paired], [Rapid] | Front Arc | 9+ | - |
+A Dire Wolf Heavy Scout Titan can take the following weapon options:
 
-For conversion beam weapons, paired Strength values apply at Short / Long range; traits marked "long" apply only at Long range.
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Neutron Laser | 30" | 60" | +1 | - | 1 | 7 | Dire Wolf Carapace | 45 | • [Bypass]<br>• [Carapace]<br>• [Draining]<br>• [Shock] | Front Arc | 10+ | Repair Weapon {4+} · 10‑13: Detonation {Body, S7} · 14+: Detonation {Body, S9} |
+| Volcano Cannon | 30" | 60" | +1 | - | 1 | 10 | Dire Wolf Carapace | 25 | • [Blast] (3")<br>• [Draining]<br>• [Carapace] | Front Arc | 10+ | Repair Weapon {4+} · 10‑13: Detonation {Body, S7} · 14+: Detonation {Body, S9} |
+| Ardex Defensor Mega-bolter | 10" | 20" | - | - | 6 | 4 | Dire Wolf Torso | 10 | • [Paired]<br>• [Rapid] | Front Arc | 9+ | Repair Weapon {3+} · 9‑12: Detonation {Body, S7} · 13+: Detonation {Body, S9} |
 
 </div>
 
@@ -135,25 +115,20 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Warlord Battle Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Bellicosa Volcano Cannon | 30" | 60" | - | - | 1 | 12 | Warlord Arm | 55 | [Blast] (5"), [Draining] | Front Arc | 11+ | - |
-| Mori Quake Cannon | 24" | 72" | -1 | - | 1 | 9 | Warlord Arm | 20 | [Blast] (5"), [Concussive], [Quake] | Front Arc | 11+ | - |
-| Sunfury Plasma Annihilator | 12" | 24" | - | - | 4 | 8 | Warlord Arm | 45 | [Maximal Fire] | Front Arc | 11+ | - |
-| Macro Gatling Blaster | 8" | 24" | +1 | - | 6 | 7 | Warlord Arm | 30 | [Ordnance] | Front Arc | 11+ | - |
-| Arioch Titan Power Claw | 2" | - | +2 | - | 3 | 12 | Warlord Arm | 25 | [Concussive], [Melee] | Front Arc | 11+ | - |
-| Volkite Destructor | 16" | 24" | - | - | 3 | 6 | Warlord Arm | 40 | [Voidbreaker] (2), [Beam] (1) ([Draining]) | Front Arc | 11+ | 4+ |
-| Graviton Ruinator | 22" | 45" | - | - | 2 | 10 | Warlord Arm | 30 | [Concussive], [Rending] | Front Arc | 11+ | - |
-| Conversion Beam Extirpator | 25" | 50" | - | - | 2 | 10/12\* | Warlord Arm | 60 | [Draining] (long), [Maximal Fire] (long) | Front Arc | 11+ | - |
-| Apocalypse Missile Launchers | 30" | 120" | - | +1 | 10 | 4 | Warlord Carapace | 15 | [Barrage], [Carapace], [Paired] | Corridor Arc | 11+ | - |
-| Paired Gatling Blasters | 8" | 24" | +1 | - | 12 | 5 | Warlord Carapace | 30 | [Carapace], [Paired], [Ordnance] | Corridor Arc | 11+ | - |
-| Paired Laser Blaster | 16" | 32" | - | -1 | 6 | 8 | Warlord Carapace | 50 | [Carapace], [Paired], [Shieldbane] ([Draining]) | Corridor Arc | 11+ | - |
-| Paired Turbo Laser Destructor | 18" | 32" | - | - | 4 | 8 | Warlord Carapace | 35 | [Carapace], [Paired], [Shieldbane] ([Draining]) | Corridor Arc | 10+ | - |
-| Vulcan Megabolter Array | 10" | 20" | +1 | - | 12 | 4 | Warlord Carapace | 20 | [Carapace], [Paired], [Rapid] | Corridor Arc | 11+ | - |
+A Warlord Battle Titan can take the following weapon options:
 
-For conversion beam weapons, paired Strength values apply at Short / Long range; traits marked "long" apply only at Long range.
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Bellicosa Volcano Cannon | 30" | 60" | - | - | 1 | 12 | Warlord Arm | 55 | • [Blast] (5")<br>• [Draining] | Front Arc | 11+ | Repair Weapon (5+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Macro-gatling Blaster | 8" | 24" | +1 | - | 6 | 7 | Warlord Arm | 30 | • [Ordnance] | Front Arc | 11+ | Repair Weapon (3+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Sunfury Plasma Annihilator | 12" | 24" | - | - | 4 | 8 | Warlord Arm | 45 | • [Maximal Fire] | Front Arc | 11+ | Repair Weapon (5+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Mori Quake Cannon | 24" | 72" | -1 | - | 1 | 9 | Warlord Arm | 20 | • [Blast] (5")<br>• [Concussive]<br>• [Quake] | Front Arc | 11+ | Repair Weapon (3+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Arioch Titan Power Claw | 2" | - | +2 | - | 3 | 12 | Warlord Arm | 25 | • [Concussive]<br>• [Melee] | Front Arc | 11+ | Repair Weapon (2+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Paired Turbo Laser Destructors | 18" | 32" | - | - | 4 | 8 | Warlord Carapace | 35 | • [Carapace]<br>• [Paired]<br>• [Shieldbane] ([Draining]) | Corridor Arc | 10+ | Repair Weapon (4+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Paired Gatling Blasters | 8" | 24" | +1 | - | 12 | 5 | Warlord Carapace | 30 | • [Carapace]<br>• [Paired]<br>• [Ordnance] | Corridor Arc | 11+ | Repair Weapon (3+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Paired Laser Blasters | 16" | 32" | - | -1 | 6 | 8 | Warlord Carapace | 50 | • [Carapace]<br>• [Paired]<br>• [Shieldbane] ([Draining]) | Corridor Arc | 11+ | Repair Weapon (4+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Vulcan Mega-bolter Array | 10" | 20" | +1 | - | 12 | 4 | Warlord Carapace | 20 | • [Carapace]<br>• [Paired]<br>• [Rapid] | Corridor Arc | 11+ | Repair Weapon (3+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
+| Apocalypse Missile Launchers | 30" | 120" | - | +1 | 10 | 4 | Warlord Carapace | 15 | • [Barrage]<br>• [Carapace]<br>• [Paired] | Corridor Arc | 11+ | Repair Weapon (4+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
 
 </div>
 
@@ -165,26 +140,9 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Warlord-Sinister Psi-Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Arioch Titan Power Claw | 2" | - | +2 | - | 3 | 12 | Warlord-Sinister Arm | 0 | [Concussive], [Melee] | Front Arc | 11+ | - |
-| Bellicosa Volcano Cannon | 30" | 60" | - | - | 1 | 12 | Warlord-Sinister Arm | 55 | [Blast] (5"), [Draining] | Front Arc | 11+ | - |
-| Mori Quake Cannon | 24" | 72" | -1 | - | 1 | 9 | Warlord-Sinister Arm | 20 | [Blast] (5"), [Concussive], [Quake] | Front Arc | 11+ | - |
-| Sunfury Plasma Annihilator | 12" | 24" | - | - | 4 | 8 | Warlord-Sinister Arm | 45 | [Maximal Fire] | Front Arc | 11+ | - |
-| Macro Gatling Blaster | 8" | 24" | +1 | - | 6 | 7 | Warlord-Sinister Arm | 30 | [Ordnance] | Front Arc | 11+ | - |
-| Volkite Destructor | 16" | 24" | - | - | 3 | 6 | Warlord-Sinister Arm | 40 | [Voidbreaker] (2), [Beam] (1) ([Draining]) | Front Arc | 11+ | 4+ |
-| Graviton Ruinator | 22" | 45" | - | - | 2 | 10 | Warlord-Sinister Arm | 30 | [Concussive], [Rending] | Front Arc | 11+ | - |
-| Conversion Beam Extirpator | 25" | 50" | - | - | 2 | 10/12\* | Warlord-Sinister Arm | 60 | [Draining] (long), [Maximal Fire] (long) | Front Arc | 11+ | - |
-| Apocalypse Missile Launchers | 30" | 120" | - | +1 | 10 | 4 | Warlord-Sinister Carapace | 15 | [Barrage], [Carapace], [Paired] | Corridor Arc | 11+ | - |
-| Paired Gatling Blasters | 8" | 24" | +1 | - | 12 | 5 | Warlord-Sinister Carapace | 30 | [Carapace], [Paired], [Ordnance] | Corridor Arc | 11+ | - |
-| Paired Laser Blaster | 16" | 32" | - | -1 | 6 | 8 | Warlord-Sinister Carapace | 50 | [Carapace], [Paired], [Shieldbane] ([Draining]) | Corridor Arc | 11+ | - |
-| Paired Turbo Laser Destructor | 18" | 32" | - | - | 4 | 8 | Warlord-Sinister Carapace | 35 | [Carapace], [Paired], [Shieldbane] ([Draining]) | Corridor Arc | 10+ | - |
-| Vulcan Megabolter Array | 10" | 20" | +1 | - | 12 | 4 | Warlord-Sinister Carapace | 20 | [Carapace], [Paired], [Rapid] | Corridor Arc | 11+ | - |
-| Sinistramanus Tenebrae | 30" | 120" | - | - | 3 | 10 | Warlord-Sinister Arm | 0 | [Beam] (1), [Psi], [Taxing] | Front Arc | 11+ | - |
-
-For conversion beam weapons, paired Strength values apply at Short / Long range; traits marked "long" apply only at Long range.
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Sinistramanus Tenebrae | 30" | 120" | - | - | 3 | 10 | Warlord-Sinister Arm | 0 | • [Beam] (1)<br>• [Psi]<br>• [Taxing] | Front Arc | 11+ | Repair Weapon (4+) · 11‑14: Detonation (Body, S7) · 15+: Detonation (Body, S9) |
 
 </div>
 
@@ -196,60 +154,25 @@ For conversion beam weapons, paired Strength values apply at Short / Long range;
 
 #### Reaver Battle Titan Weapon Options
 
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Gatling Blaster | 8" | 24" | +1 | - | 6 | 5 | Reaver Arm | 15 | [Ordnance] | Front Arc | 10+ | - |
-| Laser Blaster | 16" | 32" | - | -1 | 3 | 8 | Reaver Arm | 25 | [Shieldbane] ([Draining]) | Front Arc | 10+ | - |
-| Melta Cannon | 12" | 24" | - | - | 1 | 11 | Reaver Arm | 35 | [Blast] (3"), [Fusion] | Front Arc | 10+ | - |
-| Reaver Titan Chainfist | 2" | - | +2 | - | 3 | 8 | Reaver Arm | 20 | [Melee], [Rending] | Front Arc | 10+ | - |
-| Reaver Titan Power Fist | 2" | - | +1 | - | 2 | 9 | Reaver Arm | 20 | [Concussive], [Melee] | - | 10+ | - |
-| Volcano Cannon | 30" | 60" | - | - | 1 | 10 | Reaver Arm | 25 | [Blast] (3"), [Draining] | Front Arc | 10+ | - |
-| Graviton Obliterator | 20" | 40" | - | - | 2 | 9 | Reaver Arm | 25 | [Concussive], [Rending] | Front Arc | 10+ | - |
-| Volkite Annihilator | 16" | 24" | - | - | 3 | 5 | Reaver Arm | 30 | [Beam] (1) ([Draining]), [Voidbreaker] (2) | Front Arc | 10+ | - |
-| Apocalypse Missile Launcher | 30" | 120" | - | +1 | 5 | 4 | Reaver Carapace | 10 | [Barrage], [Carapace] | All Round | 10+ | - |
-| Turbo Laser Destructor | 18" | 32" | - | - | 2 | 8 | Reaver Carapace | 20 | [Carapace], [Shieldbane] ([Draining]) | All Round | 10+ | - |
-| Warp Missile Support Rack | 20" | 80" | +1 | +2 | 1 | X | Reaver Carapace | 10 | [Carapace], [Limited] (1), [Warp] | All Round | 10+ | - |
-| Vulcan Megabolter | 8" | 20" | +1 | - | 6 | 4 | Reaver Carapace | 10 | [Carapace], [Rapid] | All Round | 10+ | - |
-| Volkite Eradicator | 12" | 20" | - | -1 | 3 | 5 | Reaver Carapace | 20 | [Carapace], [Voidbreaker] (2), [Beam] (2) ([Draining]) | All Round | 10+ | 2+ |
-| Graviton Destructor | 18" | 38" | - | - | 1 | 9 | Reaver Carapace | 20 | [Carapace], [Concussive], [Rending] | All Round | 10+ | - |
-| Conversion Beam Dissolutor | 20" | 40" | - | - | 2 | 9/11\* | Reaver Carapace | 25 | [Draining] (long), [Carapace] | All Round | 10+ | - |
+A Reaver Battle Titan can take the following weapon options:
 
-For conversion beam weapons, paired Strength values apply at Short / Long range; traits marked "long" apply only at Long range.
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
+| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Repair Weapon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| Gatling Blaster | 8" | 24" | +1 | - | 6 | 5 | Reaver Arm | 15 | • [Ordnance] | Front Arc | 10+ | Repair Weapon (3+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Reaver Titan Chainfist | 2" | - | +2 | - | 3 | 8 | Reaver Arm | 20 | • [Melee]<br>• [Rending] | Front Arc | 10+ | Repair Weapon (2+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Melta Cannon | 12" | 24" | - | - | 1 | 11 | Reaver Arm | 35 | • [Blast] (3")<br>• [Fusion] | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Volcano Cannon | 30" | 60" | - | - | 1 | 10 | Reaver Arm | 25 | • [Blast] (3")<br>• [Draining] | Front Arc | 10+ | Repair Weapon (5+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Reaver Titan Power Fist | 2" | - | +1 | - | 2 | 9 | Reaver Arm | 20 | • [Concussive]<br>• [Melee] | Front Arc | 10+ | Repair Weapon (2+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Laser Blaster | 16" | 32" | - | -1 | 3 | 8 | Reaver Arm | 25 | • [Shieldbane] ([Draining]) | Front Arc | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Turbo Laser Destructor | 18" | 32" | - | - | 2 | 8 | Reaver Carapace | 20 | • [Carapace]<br>• [Shieldbane] ([Draining]) | All Round | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Warp Missile Support Rack | 20" | 80" | +1 | +2 | 1 | X | Reaver Carapace | 10 | • [Carapace]<br>• [Limited] (1)<br>• [Warp] | All Round | 10+ | Repair Weapon (3+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Apocalypse Missile Launcher | 30" | 120" | - | +1 | 5 | 4 | Reaver Carapace | 10 | • [Barrage]<br>• [Carapace] | All Round | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Vulcan Mega-bolter | 8" | 20" | +1 | - | 6 | 4 | Reaver Carapace | 10 | • [Carapace]<br>• [Rapid] | All Round | 10+ | Repair Weapon (3+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
+| Volkite Eradicator | 12" | 20" | - | -1 | 3 | 5 | Reaver Carapace | 20 | • [Carapace]<br>• [Voidbreaker] (2)<br>• [Beam] (2) ([Draining]) | All Round | 10+ | Repair Weapon (4+) · 10‑13: Detonation (Body, S7) · 14+: Detonation (Body, S9) |
 
 </div>
 
 ---
-
-<div class="unitCard" markdown>
-
-### Warbreaker Titan: 1500 Points + Weapons
-
-#### Warbreaker Titan Weapon Options
-
-| Weapon | Range S | Range L | Accuracy S | Accuracy L | Dice | Str | Location | Points | Traits | Arc | Weapon Disabled | Critically Disabled |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| Turbo Laser Battery | 16" | 32" | - | - | 4 | 8 | Warbreaker Primary Forward Turrets | 0 | [Carapace], [Paired], [Shieldbane] ([Draining]) | Corridor Arc | 11+ | - |
-| Fissure Bombards | 24" | 36" | -1 | - | 2 | 12 | Warbreaker Primary Carapace Turret | 0 | [Carapace], [Blast] (5"), [Mortar], [Barrage], [Concussive], [Quake] | Corridor Arc | 12+ | - |
-| Plasma Eclipse Battery | 12" | 30" | +1 | - | 2\*/4 | 13 | Warbreaker Arm | 0 | [Fusion] ([Draining]), \*[Blast] 5" ([Draining]), [Maximal Fire] | Front Arc | 12+ | - |
-| Magma Lance | 30" | 120" | -1 | - | 3 | 12 | Warbreaker Arm | 0 | [Blast] (5"), [Draining] (2 dice) | Front Arc | 11+ | - |
-| Radial Missile Array | 30" | 120" | -1 | +1 | 12 | 6 | Warbreaker Arm | 0 | [Barrage], [Rapid], [Limited] (4) | Front Arc | 11+ | - |
-| Aftershock Warheads | 30" | 120" | -1 | +2 | 4 | 7 | Warbreaker Arm | 0 | [Limited] (4), [Barrage], [Blast] (5"), [Quake], [Rending] | Front Arc | 11+ | - |
-| Void Cascade Warheads | 30" | 120" | -1 | +2 | 8 | 6 | Warbreaker Arm | 0 | [Limited] (4), [Barrage], [Rapid], [Void Breaker] (2) | Front Arc | 11+ | - |
-| Leviathan Laser Annhilator | 18" | 36" | - | - | 5 | 11 | Warbreaker Arm | 0 | [Shieldbane] ([Draining]), [Rending] | Front Arc | 11+ | - |
-| Warp Storm Warheads | 30" | X | -1 | +2 | 2 | X | Warbreaker Arm | 0 | [Limited] (4), [Bypass], [Warp], [Concussive] | Front Arc | 11+ | - |
-| The Silence Singularity Warheads | 30" | X | -1 | +2 | 1 | X | Warbreaker Arm | 0 | [Limited] (1), [Bypass], [Vortex], [Blast] (5) | Front Arc | 11+ | - |
-| Apocalypse Missile Array | 30" | 120" | - | +1 | 5 | 4 | Warbreaker Forward Side Turret | 0 | [Carapace], [Barrage] | Corridor Arc | 10+ | - |
-| Eruption Lance | 30" | 60" | - | - | 2 | 10 | Warbreaker Forward Side Turret | 0 | [Carapace], [Blast] (3"), [Fusion] ([Draining]) | Corridor Arc | 10+ | - |
-
-[Legion-specific and other weapon variants](additional_weapon_profiles.md).
-
-</div>
-
----
-
-Profile data: [BSData Adeptus Titanicus v9.94.1](https://github.com/BSData/adeptus-titanicus/tree/bea2f62). A dash indicates that the catalogue does not specify a value.
 
 ## Weapon Traits
 
@@ -325,55 +248,41 @@ If a Knight Banner is hit by a weapon with the [Warp] trait, a roll of a 1 cause
 
 ## Reference Tables
 
-<div class="unitCard" markdown>
-
 ### Reactor Overload Table
 
 | D10 | Result |
 | :---: | :--- |
-| 1‑2 | **Reactor Housing Damaged:** *The Engineer looks on with alarm as huge rivets are blown clear of the reactor housing, eviscerating servitors and damaging adjacent systems.*<br>The Titan suffers a Str 9 hit to its Body, bypassing void shields. |
-| 3‑5 | **Power Failure:** *The Princeps slumps in their command throne, blacking out for a moment as the plasma reactor stalls.*<br>The Titan's void shields collapse immediately. If the void shields have already collapsed, treat this as a roll of 6‑8 instead. |
-| 6‑8 | **Plasma Leak:** *With a scream of superheated air, a gout of plasma escapes the reactor containment field, wreaking havoc before it can be vented.*<br>The Titan suffers D3 Str 9 hits to its Body, bypassing void shields. |
-| 9‑10 | **Reactor Meltdown:** *The reactor vessel gives out, sending a cascade of pressurised plasma in all directions. The results are no less than spectacular!*<br>The Titan is destroyed. Roll a D3 and add the number of holes on the Titan's Plasma Reactor Status track - each model within that many inches of the Titan before it is removed is hit by the blast. Each unit that is hit suffers D6 hits, bypassing void shields, with a Strength equal to the Titan's Scale+1. |
-
-</div>
+| 1‑2 | **Reactor Housing Damaged:** The Titan suffers a Str 9 hit to its Body, bypassing void shields. |
+| 3‑5 | **Power Failure:** The Titan's void shields collapse immediately. If the void shields have already collapsed, treat this as a roll of 6‑8 instead. |
+| 6‑8 | **Plasma Leak:** The Titan suffers D3 Str 9 hits to its Body, bypassing void shields. |
+| 9‑10 | **Reactor Meltdown:** The Titan is destroyed. Roll a D3 and add the number of holes on the Titan's Plasma Reactor Status track - each model within that many inches of the Titan before it is removed is hit by the blast. Each unit that is hit suffers D6 hits, bypassing void shields, with a Strength equal to the Titan's Scale+1. |
 
 ---
-
-<div class="unitCard" markdown>
 
 ### Awakened Machine Spirit Table
 
 | D6 | Result |
 | :---: | :--- |
-| 1 | **Haughty:** *The Titan's machine spirit is old and proud, and will not be rushed.*<br>Other than ending the current Action, there is no effect. |
-| 2 | **Stalwart:** *The Titan has a warrior spirit and refuses to die quietly.*<br>Make a Repair roll for the Titan. Its effects are applied immediately - if the controlling player is about to make a Shield save and they make a Raise Shields Repair Action, they use the new Shield level for the Save roll. |
-| 3 | **Impetuous:** *The Princeps fights to restrain the Titan, which wishes only to advance.*<br>The Titan moves D6" straight forwards, stopping before it collides with anything. At the end of the move, it turns up to 45° towards the nearest enemy unit, stopping if the enemy is directly ahead of it. |
-| 4 | **Belligerent:** *The Titan's machine spirit wishes to taste the enemy's defeat first-hand.*<br>The Titan moves D6" towards the nearest enemy unit within its Front arc, stopping if it moves within 1" of another unit. If there are no enemy units within its Front arc, it turns 45° towards the nearest enemy unit instead of moving, stopping if the enemy enters its Front arc. Then, if there is an enemy unit within 1" and within its Front arc, it makes a Smash Attack against that unit. |
-| 5 | **Predatory:** *The Titan wishes to hunt, and it will not be denied.*<br>Choose one of the Titan's weapons at random, using the table on its Weapon Hit location. If that weapon has been disabled, or if there are no enemy units within its firing arc, treat this as a result of Belligerent instead.<br>Otherwise, the Titan attacks with the chosen weapon, targeting the nearest enemy unit within its arc, and using a Ballistic Skill of 4+. |
-| 6 | **Wrathful:** *The machine spirit powers its weapons, ready to inflict devastation upon the enemy.*<br>The controlling player chooses one of the Titan's weapons that has not been disabled and attacks with it, using a Ballistic Skill and Weapon Skill of 4+, following the standard Combat Sequence (see [page 33](../rulebook/basic_rules.md#the-combat-sequence) of the Adeptus Titanicus rulebook). |
-
-</div>
+| 1 | **Haughty:** Other than ending the current Action, there is no effect. |
+| 2 | **Stalwart:** Make a Repair roll for the Titan. Its effects are applied immediately - if the controlling player is about to make a Shield save and they make a Raise Shields Repair Action, they use the new Shield level for the Save roll. |
+| 3 | **Impetuous:** The Titan moves D6" straight forwards, stopping before it collides with anything. At the end of the move, it turns up to 45° towards the nearest enemy unit, stopping if the enemy is directly ahead of it. |
+| 4 | **Belligerent:** The Titan moves D6" towards the nearest enemy unit within its Front arc, stopping if it moves within 1" of another unit. If there are no enemy units within its Front arc, it turns 45° towards the nearest enemy unit instead of moving, stopping if the enemy enters its Front arc. Then, if there is an enemy unit within 1" and within its Front arc, it makes a Smash Attack against that unit. |
+| 5 | **Predatory:** Choose one of the Titan's weapons at random, using the table on its Weapon Hit location. If that weapon has been disabled, or if there are no enemy units within its firing arc, treat this as a result of Belligerent instead.<br>Otherwise, the Titan attacks with the chosen weapon, targeting the nearest enemy unit within its arc, and using a Ballistic Skill of 4+. |
+| 6 | **Wrathful:** The controlling player chooses one of the Titan's weapons that has not been disabled and attacks with it, using a Ballistic Skill and Weapon Skill of 4+, following the standard Combat Sequence (see [page 33](../rulebook/basic_rules.md#the-combat-sequence) of the Adeptus Titanicus rulebook). |
 
 ---
-
-<div class="unitCard" markdown>
 
 ### Catastrophic Damage Table
 
 | D10 | Result |
 | :---: | :--- |
-| 1 | **Silenced:** *The Titan grinds to a halt, its weapons hanging slack and the great thrum of its plasma reactor silenced.*<br>The Titan counts as having been destroyed and will play no further part in the battle, but is left in place. It can still be targeted and collided with by other units; if it suffers any damage, it falls, as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. |
-| 2‑4 | **Laid Low:** *The Titan stumbles like a drunkard before its stabilisers give out and it topples to the ground, crushing anything beneath it.*<br>The Titan moves D6" in a random direction (determined by a Scatter dice) then falls as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. This may cause it to collide with other units, as described on [page 31](../rulebook/basic_rules.md#collisions) of the Adeptus Titanicus rulebook. |
-| 5‑7 | **Wild Fire:** *The Titan crashes to the ground, its weapons firing indiscriminately as it does so.*<br>The Titan turns to face a random direction (determined by a Scatter dice), then shoots with each of its weapons that are not disabled, one after the other. Each one must target the nearest unit, friend or foe, that is within arc, range and line of sight. Count the Titan's Ballistic Skill as 5+ while resolving these shots. Then the Titan falls, as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. |
-| 8‑9 | **Magazine Detonation:** *The Titan is torn apart as its munitions detonate in a roiling cascade.*<br>The Titan is destroyed. Roll a D3 and add the Titan's Scale. Each model within that many inches of the Titan before it is removed suffers D3 hits using the highest Strength from among the Titan's weapons, regardless of whether they have been disabled - weapons with the Melee trait are ignored. |
-| 10 | **Catastrophic Meltdown:** *The Titan's reactor is breached. The crew have mere moments to realise their fate before the containment fields collapse and a miniature supernova bursts into existence, slaying them instantly.*<br>The Titan is destroyed. Roll a D3 and add the number of holes on the Titan's Plasma Reactor Status track - each model within that many inches of the Titan before it is removed is hit by the blast. Each unit that is hit suffers D6 hits, bypassing void shields, with a Strength equal to the Titan's Scale +1. |
-
-</div>
+| 1 | **Silenced:** The Titan counts as having been destroyed and will play no further part in the battle, but is left in place. It can still be targeted and collided with by other units; if it suffers any damage, it falls, as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. |
+| 2‑4 | **Laid Low:** The Titan moves D6" in a random direction (determined by a Scatter dice) then falls as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. This may cause it to collide with other units, as described on [page 31](../rulebook/basic_rules.md#collisions) of the Adeptus Titanicus rulebook. |
+| 5‑7 | **Wild Fire:** The Titan turns to face a random direction (determined by a Scatter dice), then shoots with each of its weapons that are not disabled, one after the other. Each one must target the nearest unit, friend or foe, that is within arc, range and line of sight. Count the Titan's Ballistic Skill as 5+ while resolving these shots. Then the Titan falls, as described on [page 36](../rulebook/basic_rules.md#falling-titans) of the Adeptus Titanicus rulebook. |
+| 8‑9 | **Magazine Detonation:** The Titan is destroyed. Roll a D3 and add the Titan's Scale. Each model within that many inches of the Titan before it is removed suffers D3 hits using the highest Strength from among the Titan's weapons, regardless of whether they have been disabled - weapons with the Melee trait are ignored. |
+| 10 | **Catastrophic Meltdown:** The Titan is destroyed. Roll a D3 and add the number of holes on the Titan's Plasma Reactor Status track - each model within that many inches of the Titan before it is removed is hit by the blast. Each unit that is hit suffers D6 hits, bypassing void shields, with a Strength equal to the Titan's Scale +1. |
 
 ---
-
-<div class="unitCard" markdown>
 
 ### Orders
 
@@ -427,11 +336,7 @@ If a unit with void shields is issued [Shutdown] orders, its void shields collap
 
 When activating a Titan acting under [Shutdown] orders in the Damage Control phase, reduce its Reactor level by 2 before making its Repair roll.
 
-</div>
-
 ---
-
-<div class="unitCard" markdown>
 
 ### Psi-Titan Psychic Manifestation Table
 
@@ -439,17 +344,13 @@ A Psi-Titan suffers a Psychic Malfunction if it fails its Command check while at
 
 | D10 | Result |
 | :---: | :--- |
-| **1‑2** | **Preternatural Stillness:** *The Preceptor-intendant succeeds in dissipating the excess psychic energies and those nearby feel the sinister touch of the Warp for the briefest of moments.*<br>Remove all Orders from any Titan, apart from Corrupted Titans, within 15" of the Psi-Titan that have already been issued an Order. For the remainder of the round, all Titans (other than Corrupted Titans) that are within 15" of this Titan cannot be issued Orders. |
-| **3‑4** | **Psychic Overload:** *Unable to control the energies they have summoned, one of the psykers expires, hollowed out by the strain placed upon them.*<br>Add 1 to any dice roll made on the Psi-Titan Psychic Manifestation table for the remainder of the battle. This effect is cumulative. This can be tracked with a D6 on the Titan's Command Terminal. |
-| **5‑6** | **Choir of the Damned:** *The Titan temporarily falls silent as its psykers are ushered into sleep once more to avoid the maddening voices of the Warp that now assail them.*<br>This Titan cannot be activated during the Movement phase of this round or the Strategy phase of the next round. |
-| **7‑8** | **The Smallest of Cracks:** *Though the Preceptor-intendant wrestles with the powers under their control, they cannot prevent damage to the Ciricrux Anima.*<br>The Titan suffers Critical Damage to its Head - this can result in Catastrophic Damage. |
-| **9‑10** | **The Emperor's Mercy:** *As the power of the Warp overcomes the psykers, the Preceptor-intendant initiates the fail-safes that will see them put to rest.*<br>For the remainder of the battle, the Titan cannot Channel any Psychic Powers. In addition, any Psi weapons it is armed with are Disabled, if they are not already, and cannot be repaired. Place the Order dice showing the Split Fire order to denote this. |
-
-</div>
+| **1‑2** | **Preternatural Stillness:** Remove all Orders from any Titan, apart from Corrupted Titans, within 15" of the Psi-Titan that have already been issued an Order. For the remainder of the round, all Titans (other than Corrupted Titans) that are within 15" of this Titan cannot be issued Orders. |
+| **3‑4** | **Psychic Overload:** Add 1 to any dice roll made on the Psi-Titan Psychic Manifestation table for the remainder of the battle. This effect is cumulative. This can be tracked with a D6 on the Titan's Command Terminal. |
+| **5‑6** | **Choir of the Damned:** This Titan cannot be activated during the Movement phase of this round or the Strategy phase of the next round. |
+| **7‑8** | **The Smallest of Cracks:** The Titan suffers Critical Damage to its Head - this can result in Catastrophic Damage. |
+| **9‑10** | **The Emperor's Mercy:** For the remainder of the battle, the Titan cannot Channel any Psychic Powers. In addition, any Psi weapons it is armed with are Disabled, if they are not already, and cannot be repaired. Place the Order dice showing the Split Fire order to denote this. |
 
 ---
-
-<div class="unitCard" markdown>
 
 ### Warlord-Sinister Psychic Powers
 
@@ -488,7 +389,5 @@ When a unit that has Channelled Antipathic Tempest is activated during the Movem
 | 1 | 8 | [Concussive], [Psi], [Quake] |
 
 Attacks made with Antipathic Tempest automatically hit - no roll is needed.
-
-</div>
 
 ---
