@@ -33,6 +33,8 @@ A battlegroup roster should include the following things:
 - The battlegroup Leader - this must be a nominated Princeps Seniores in a Legio battlegroup or the Seneschal in a Knight Household battlegroup.
 - The battlegroup's Stratagem Hand (see [page 10](#stratagem-hand)).
 
+---
+
 ### Auxiliary Titans and Auxiliary Knight Banners
 
 When building a Legio battlegroup or Household battlegroup, certain Titans are classified as Auxiliary Titans and certain Knight Banners are classified as Auxiliary Knight Banners. These represent the rarer patterns of Titans and Knights during the Horus Heresy. As such, both Legio and Household battlegroups have restrictions on the number of each you can take within your battlegroup during Matched Play.
@@ -181,12 +183,12 @@ For events, it is recommended that a Deployment Map is chosen for each round and
 
 | D6 | RESULT |
 |---|---|
-| 1 | Line of Battle |
-| 2 | Fortified Position |
-| 3 | Chance Engagement |
-| 4 | Staggered Front |
-| 5 | Confrontation |
-| 6 | Strengthened Flank |
+| 1 | [Line of Battle](#line-of-battle) |
+| 2 | [Fortified Position](#fortified-position) |
+| 3 | [Chance Engagement](#chance-engagement) |
+| 4 | [Staggered Front](#staggered-front) |
+| 5 | [Confrontation](#confrontation) |
+| 6 | [Strengthened Flank](#strengthened-flank) |
 
 Once a Deployment Map has been determined, the player with control of the battlefield chooses one of the two shaded deployment zones as their own and the opposing player gains the opposite deployment zone. In some cases, the shaded deployment zones are split into two or more sections; all sections shaded in the same colours are part of the same deployment zone and units may be deployed in any and all sections.
 
@@ -200,39 +202,39 @@ Certain objectives mention a battlefield edge. Each Deployment Map highlights th
 
 #### Line of Battle
 
-*The movement of a battlegroup is rarely a subtle affair, for few things can conceal the thunderous steps of the god-engines. In the war between once-brothers, it was oft the case that both Loyalist and Traitor Titans met on equal terms; who survived depended solely on the Princeps' skill.*
-
 <!-- Deployment map: book page 13; image to be added. -->
+
+![Line of Battle](../media/matched_play_guide/line_of_battle.jpg)
 
 #### Fortified Position
 
-*Conflict between the war machines of the Mechanicum were not quick affairs, often becoming mired in wars of attrition between battlegroups. When both sides refused to back down or retreat, they would reinforce their position, ensuring their forces had a safe haven to sally forth from or retreat to when the rigours of battle wore them down.*
-
 <!-- Deployment map: book page 13; image to be added. -->
+
+![Fortified Position](../media/matched_play_guide/fortified_position.jpg)
 
 #### Chance Engagement
 
-*During war, the flow of information is rarely foolproof and, more often than not, intel can fail to reach those in dire need of it. Such issues were compounded during the Horus Heresy, for one never truly knew who was friend and who was foe, a question often answered by an assault from an unexpected quarter.*
-
 <!-- Deployment map: book page 14; image to be added. -->
+
+![Chance Engagement](../media/matched_play_guide/chance_engagement.jpg)
 
 #### Staggered Front
 
-*In the maelstrom of war, battlelines are rarely rigid for the constant clash of armies often sees them redrawn, as ground is won by bold charges in one place and ceded in the face of the foe's advance in others. The most talented commanders can perceive the flow of battle with ease, identifying the weak point in the enemy line and using such insight to their advantage.*
-
 <!-- Deployment map: book page 14; image to be added. -->
+
+![Staggered Front](../media/matched_play_guide/staggered_front.jpg)
 
 #### Confrontation
 
-*Even the most rigorous of plans can fall apart in the heat of battle, for the foe rarely deigns to stick to the battleplans of their opponent. In the absence of intricate tactics, it falls to the opposing forces to fight on even terms, relying on naught but courage and brute strength to win them the day.*
-
 <!-- Deployment map: book page 15; image to be added. -->
+
+![Confrontation](../media/matched_play_guide/confrontation.jpg)
 
 #### Strengthened Flank
 
-*Few wars are won by strength alone, for shrewd tactics and clever manoeuvring have seen many commanders win the day in the face of dire odds. A common tactic in the arsenal of any commander is deception, moving their forces to leave an apparent weak point for the foe to exploit. Once the enemy has committed, the commander will unleash their own forces, hoping to pick apart their foe from an unexpected angle.*
-
 <!-- Deployment map: book page 15; image to be added. -->
+
+![Strengthened Flank](../media/matched_play_guide/strengthened_flank.jpg)
 
 ## Matched Play Objectives
 
@@ -274,27 +276,27 @@ After determining the objectives available to them, each player secretly chooses
 
 | D10 | Primary Objectives |
 |---|---|
-| 1 | Retrieval |
-| 2 | Secure and Hold |
-| 3 | Vital Cargo |
-| 4 | Hold the Line |
-| 5 | Push Forwards |
-| 6 | Salt the Earth |
-| 7 | Seize the Quadrant |
-| 8 | Honour Thy Forebears |
-| 9 | Asset Protection |
-| 10 | Defend and Extract |
+| 1 | [Retrieval](#retrieval) |
+| 2 | [Secure and Hold](#secure-and-hold) |
+| 3 | [Vital Cargo](#vital-cargo) |
+| 4 | [Hold the Line](#hold-the-line) |
+| 5 | [Push Forwards](#push-forwards) |
+| 6 | [Salt the Earth](#salt-the-earth) |
+| 7 | [Seize the Quadrant](#seize-the-quadrant) |
+| 8 | [Honour Thy Forebears](#honour-thy-forebears) |
+| 9 | [Asset Protection](#asset-protection) |
+| 10 | [Defend and Extract](#defend-and-extract) |
 
 #### Secondary Objectives
 
 | D6 | Secondary Objectives |
 |---|---|
-| 1 | Stand Tall |
-| 2 | Deny Them |
-| 3 | Glory and Honour |
-| 4 | Engage and Destroy |
-| 5 | Priority Assignment |
-| 6 | A Matter of Honour |
+| 1 | [Stand Tall](#stand-tall) |
+| 2 | [Deny Them](#deny-them) |
+| 3 | [Glory and Honour](#glory-and-honour) |
+| 4 | [Engage and Destroy](#engage-and-destroy) |
+| 5 | [Priority Assignment](#priority-assignment) |
+| 6 | [A Matter of Honour](#a-matter-of-honour) |
 
 Some objectives call for the placement of one or more objective markers. If this is the case, players deploy any and all objective markers before any unit is deployed but after objectives have been revealed, starting with the player who has control of the battlefield.
 
@@ -308,27 +310,27 @@ Some of the objectives in the previous tables are unsuited for Household battleg
 
 | D10 | Primary Objectives |
 |---|---|
-| 1 | Retrieval |
-| 2 | Secure and Hold |
-| 3 | Breakthrough |
-| 4 | Hold the Line |
-| 5 | Push Forwards |
-| 6 | Salt the Earth |
-| 7 | Seize the Quadrant |
-| 8 | Honour Thy Forebears |
-| 9 | Asset Protection |
-| 10 | Defend and Extract |
+| 1 | [Retrieval](#retrieval) |
+| 2 | [Secure and Hold](#secure-and-hold) |
+| 3 | [Breakthrough](#break-through) |
+| 4 | [Hold the Line](#hold-the-line) |
+| 5 | [Push Forwards](#push-forwards) |
+| 6 | [Salt the Earth](#salt-the-earth) |
+| 7 | [Seize the Quadrant](#seize-the-quadrant) |
+| 8 | [Honour Thy Forebears](#honour-thy-forebears) |
+| 9 | [Asset Protection](#asset-protection) |
+| 10 | [Defend and Extract](#defend-and-extract) |
 
 #### Secondary Objectives
 
 | D6 | Secondary Objectives |
 |---|---|
-| 1 | Stand Tall |
-| 2 | Legacy of the Household |
-| 3 | Glory and Honour |
-| 4 | Engage and Destroy |
-| 5 | Honour Duel |
-| 6 | A Matter of Honour |
+| 1 | [Stand Tall](#stand-tall) |
+| 2 | [Legacy of the Household](#legacy-of-the-household) |
+| 3 | [Glory and Honour](#glory-and-honour) |
+| 4 | [Engage and Destroy](#engage-and-destroy) |
+| 5 | [Honour Duel](#honour-duel) |
+| 6 | [A Matter of Honour](#a-matter-of-honour) |
 
 ### Deploy Battlegroups
 
@@ -344,10 +346,6 @@ Some objectives state you must choose one or more Titans or Knight Banners as pa
 
 ### Retrieval
 
-*"The crew of the Defiant Martyr sit within those ruins waiting for what might seem like inevitable death. We cannot abide by that outcome. Engines, engage locomotives - we go to war!"*
-
-*Princeps Retiford, He Who Strides, Legio Defensor*
-
 If this objective is chosen, the player with this objective places an objective marker anywhere along the horizontal central line of the battlefield. A friendly model that is within 1" of the objective marker when activated in the Combat phase can retrieve the objective - this counts as their activation. Remove the marker from the battlefield. If a Knight Banner retrieves the objective, the model closest to the objective is carrying it - if two or more models from the retrieving unit are within equal distance of the objective, the controlling player may choose which model is carrying it. If the model carrying the objective is destroyed, place the objective marker where the centre of the model's base was, or the controlling player deploys the marker touching the Titan's base if the model is still on the table (e.g., due to a Silenced result).
 
 In the End phase of any round, a model carrying the objective marker that is within 1" of its battlefield edge can recover the objective - remove that model from the battlefield. If a Knight Banner is carrying the objective, the entire Banner is removed so long as the Knight carrying the objective is within 1" of their battlefield edge. That unit does not count as destroyed but plays no further part in the battle.
@@ -355,10 +353,6 @@ In the End phase of any round, a model carrying the objective marker that is wit
 **Scoring Victory Points:** At the end of the battle, the player with this objective scores 25 VPs if the objective marker has been recovered, 15 VPs if the objective marker is being carried by a friendly unit but is still on the battlefield, or 5 VPs if the objective is not being carried by a friendly unit but no enemy units are within 12" of the objective marker.
 
 ### Secure and Hold
-
-*"Cut through until you reach the heart of their defences. Deny them their strongholds and watch them crumble beneath our might."*
-
-*Princeps Guenriver, Blade of the Warmaster, Legio Krytos*
 
 If this objective is chosen, the player with this objective places three objective markers: one at least 12" from their own battlefield edge, one no more than 12" from their opponent's battlefield edge and one within the centre of the battlefield (or within 1" if this is not possible).
 
@@ -368,10 +362,6 @@ At the end of the battle, each player calculates the total Scale of their units 
 
 ### Vital Cargo
 
-*"Ensure the Paragondra breaks through. Only their survival matters."*
-
-*Princeps Tald, Lux Crescente, Legio Solaria*
-
 If this objective is chosen, then after both players have finished deploying, the player with this objective must secretly choose one of their Titans that is on the battlefield - this is the Titan that is carrying the cargo. Make a note of which Titan is carrying the cargo. In the End phase, a Titan carrying the cargo that is within 1" of their opponent's battlefield edge can deliver the cargo - remove that unit from the battlefield. That unit does not count as destroyed but plays no further part in the battle.
 
 If the Titan carrying the cargo is destroyed, place an objective marker, representing the cargo, where the centre of the Titan's base was, or deployed by the controlling player touching the Titan's base if the model is still on the table (e.g., due to a Silenced result). A friendly Titan within 1" of the marker when they are activated during the Movement phase or Combat phase can pick up the cargo - this counts as their activation for that phase. When the cargo is picked up, the marker is removed from the battlefield and that Titan is now carrying the cargo.
@@ -380,17 +370,9 @@ If the Titan carrying the cargo is destroyed, place an objective marker, represe
 
 ### Hold the Line
 
-*"Those traitorous curs seek the death of all in this city. We are the only thing standing in their way. Failure is not an option."*
-
-*Princeps Yandor, Sacrificium Honore, Legio Atarus*
-
 **Scoring Victory Points:** If this objective is chosen, then at the end of the battle the player with this objective scores 5 VPs if there are no enemy units within 12" of their battlefield edge, 15 VPs if there are no enemy units within 18" of their battlefield edge or 25 VPs if there are no enemy units within 24" of their battlefield edge.
 
 ### Push Forwards
-
-*"Today the pack hunts! Break through their line and tear at their flanks! Teach them the folly of underestimating us!"*
-
-*Princeps Kordaxal, Snarling Maw, Legio Audax*
 
 **Scoring Victory Points:** If this objective is chosen, then at the end of the battle the player with this objective scores 5 VPs if at least one friendly unit is within 24" of the opposing player's battlefield edge, 15 VPs if at least one friendly unit is within 15" of the opposing player's battlefield edge or 25 VPs if at least one friendly unit is within 8" of the opposing player's battlefield edge.
 
@@ -398,19 +380,11 @@ If, at the end of the battle, the player with this objective has at least one en
 
 ### Salt the Earth
 
-*"It seems they hold some sentiment for this place. What a shame it would be if something terrible happened to it."*
-
-*Princeps Xultora, Blood of Incaladion, Legio Fureans*
-
 If this objective is chosen, the opposing player places an objective marker anywhere in their deployment zone at least 10" from any battlefield edge. During the End phase of any round, if a unit controlled by the player with this objective is within 1" of the marker the unit may destroy the objective - remove the marker from the battlefield.
 
 **Scoring Victory Points:** At the end of the battle, the player with this objective scores 25 VPs if the objective was destroyed in round one, two or three, 15 VPs if it was destroyed in round four, or 5 VPs if it was destroyed in round five onwards.
 
 ### Seize the Quadrant
-
-*"We cannot allow them to gain a foothold. Secure all quadrants and be alert for enemy movement."*
-
-*Princeps Martusterum, Celeri Assertor, Legio Astorum*
 
 If this objective is chosen, then at the end of the battle divide the battlefield into four 2'x2' sections and determine the total Scale of each player's units in each quarter. Units which have not been destroyed but are Structurally Compromised, or in the case of Household Support units have lost more than half of their models, count as half their Scale (rounding down) when calculating the total Scale. The player with the highest total Scale in a quadrant controls that quadrant. If the total Scale of both players is equal, neither player controls the quadrant. Each unit can only be counted once when scoring VPs - if a unit is within multiple quadrants, the controlling player chooses which Quadrant it counts as within for the purpose of scoring; it is ignored for the remaining quadrants.
 
@@ -422,10 +396,6 @@ If playing on a battlefield larger than 4'x4', then it should be divided into fo
 
 ### Honour Thy Forebears
 
-*"Our Legio is dead, destroyed by the machinations of cowards. We may be the last of our proud legacy. Do not fall before honour is satisfied."*
-
-*Princeps Alvar, Eternal Regret, Legio Fortidus*
-
 If this objective is chosen, then after both players have finished deploying, the player with this objective must choose one of their Titans on the battlefield to carry their Legio's Honour Banner. Place a marker on that Titan's base or Command Terminal to signify this. If the Titan carrying the Honour Banner is destroyed, place an objective marker where the centre of that Titan's base was, or deployed by the controlling player touching the Titan's base if the model is still on the table (e.g., due to a Silenced result). A friendly Titan can pick up the Honour Banner if they are within 1" of the marker when they activate during the Movement phase or Combat phase - this counts as their activation for that phase.
 
 If using a Household battlegroup, the player with this objective chooses a Knight Banner instead. When the final Knight in the designated Banner is destroyed, place an objective marker where its base was. Another friendly Knight Banner can pick up the Honour Banner if at least one model from the Banner is within 1" of the marker when the Banner is activated in the Movement phase or Combat phase - this counts as that Banner's activation for that phase.
@@ -436,10 +406,6 @@ If using a Household battlegroup, the Lance in which the Knight Banner originall
 
 ### Asset Protection
 
-*"Upon the battlefield we stand as gods. And like all gods, we must protect those lesser than us."*
-
-*Princeps Nirendar, Stalwart Guardian, Legio Defensor*
-
 If this objective is chosen, the player with this objective places three Asset Protection objective markers; each one must be at least 10" from that player's battlefield edge, at least 5" from any other battlefield edge and at least 10" from another previously placed Asset Protection objective marker.
 
 At the end of the battle, each player calculates the total Scale of their units within 4" of each objective marker to determine which player controls each objective. Units which have not been destroyed but are Structurally Compromised, or in the case of a Household Support unit have lost more than half of their models, count as half their Scale (rounding down) when calculating the total Scale. A player controls an objective if the total Scale of their units within 4" of an objective marker is greater than the total Scale of their opponent's units within 4" of the objective.
@@ -447,10 +413,6 @@ At the end of the battle, each player calculates the total Scale of their units 
 **Scoring Victory Points:** At the end of the battle, the player with this objective scores 5 VPs if they control one objective marker, 15 VPs if they control two objective markers or 25 VPs if they control all three objective markers.
 
 ### Defend and Extract
-
-*"Do not let such pitiful foes lay their hands upon this knowledge. Their minds are far too weak for it."*
-
-*Princeps Jan, Ferrum Potentia, Legio Mortis*
 
 If this objective is chosen, the player with this objective places three Defend and Extract objective markers; each one must be at least 12" from that player's battlefield edge, at least 5" from any other battlefield edge and at least 10" from another previously placed Defend and Extract objective marker.
 
@@ -463,10 +425,6 @@ Whichever player controls an objective marker can move that marker up to 6" in a
 ## Secondary Objectives
 
 ### Stand Tall
-
-*"Victory is not just completing your task but standing before your foe and laughing in defiance."*
-
-*Princeps Vitus, Death's Conclave, Legio Mortis*
 
 If this objective is chosen, at the end of the battle the player with this objective scores Victory points based on the total number of points from their battlegroup remaining on the battlefield. Determine the total points value of friendly units remaining on the battlefield. Units which have not been destroyed but are Structurally Compromised, or in the case of Household Support units, have lost more than half of their models, count as half their points (rounding down to the nearest whole number) when calculating the total points.
 
@@ -481,21 +439,11 @@ If this objective is chosen, at the end of the battle the player with this objec
 
 ### Deny Them
 
-*"Princeps, the Mons Exaltatio is taking heavy damage."*
-
-*"Get me a view of their assailants. None shall fall today."*
-
-*Princeps Asmenal, Hammer of Terra, Legio Solaria*
-
 If this objective is chosen, after both players have finished deploying the player with this objective must choose two units from their battlegroup on the battlefield: one must be a Princeps Seniores and the other must have a Scale of 5 or more that is not a Princeps Seniores.
 
 **Scoring Victory Points:** The player with this objective scores 10 VPs if the chosen Princeps Seniores has not been destroyed by the end of the battle. In addition, they score 5 VPs if the second chosen unit has not been destroyed by the end of the battle.
 
 ### Glory and Honour
-
-*"Priority Target Located. Moderatus, charge weapons. Flanking units engage. Fire!"*
-
-*Princeps Artemisia, Claws Unsheathed for Edification, Legio Resonantis*
 
 If this objective is chosen, after both players have finished deploying, the player with this objective must choose three of their opponent's units and designate one as a Primary target and the other two as Secondary targets. The Primary target must be the unit with the largest Scale in the enemy battlegroup - if two or more units have the same Scale, the player with this objective can choose which the Primary target is. The Secondary targets can be any units of Scale 5 or more, chosen by the player with this objective.
 
@@ -508,9 +456,6 @@ If, for whatever reason, the listed targets are not available, discard this obje
 If playing at an event where an objective cannot be discarded, then if only one Secondary target can be chosen, that target is worth 8 VPs. If only a Primary target can be chosen, that target is worth 15 VPs instead.
 
 ### Engage and Destroy
-*"Wipe them from existence!"*
-
-*Princeps Ganundral, Mors Foedus, Legio Interfector*
 
 If this objective is chosen, at the end of the battle the player with this objective scores Victory points based on how much of the enemy's battlegroup they have destroyed. Determine the total points value of destroyed enemy units, rounded to the nearest whole number. Units which have not been destroyed but are Structurally Compromised, or in the case of Household Support units have lost more than half of their models, count as half their points (rounding down) when calculating the total points destroyed.
 
@@ -524,9 +469,6 @@ If this objective is chosen, at the end of the battle the player with this objec
 | >80% | 15 |
 
 ### Priority Assignment
-*"Fools. Their petty minds cannot comprehend the true extent of our goals."*
-
-*Princeps Zine, Breaker of Angels, Legio Kulisaetai*
 
 If this objective is chosen, after both players have finished deploying, the player with this objective must secretly choose two of their units; one must be designated as Shield and the other Spear. In addition, one of the chosen units must be designated as Alpha and the other as Beta.
 
@@ -539,9 +481,6 @@ If enough units cannot be chosen (e.g., due to the enemy battlegroup not having 
 **Scoring Victory Points:** The unit designated as Alpha scores 9 VPs if it completed its objective as described above. The unit designated as Beta scores 6 VPs if it completed its objective as described above.
 
 ### A Matter of Honour
-*"Death is fleeting, shame everlasting."*
-
-*Princeps Narralriz, Pride Beyond Years, Legio Defensor*
 
 If this objective is chosen, after both players have finished deploying, the player with this objective must secretly choose two of their units, designating one as Alpha and the other as Beta. Once chosen, they must secretly pair the chosen units with enemy units of equal or higher Scale; note down which unit is paired with which enemy unit. If a unit controlled by the player cannot be paired in such a way (e.g., due to being of a larger Scale than all enemy units) then it must be paired with two enemy units of lower Scale. A unit cannot be paired if it has already been chosen as part of this objective.
 
@@ -555,10 +494,6 @@ If four units cannot be chosen (e.g., due to the enemy battlegroup having three 
 
 #### Break Through
 
-*"Find the foe's weakness and run them through."*
-
-*High Scion Lacer olet, House Mordred*
-
 If this objective is chosen, after both players have finished deploying, the player with this objective must secretly choose one of their Knight Lances - this is the Knight Lance that must break through the enemy line. Make a note of which Knight Lance is attempting to Break Through. In the End phase of any round, a Knight Banner from that Lance within 1" of their opponent's battlefield edge can breach the enemy line - remove that unit from the battlefield. That unit does not count as destroyed but plays no further part in the battle.
 
 **Scoring Victory Points:** At the end of the battle, if two or more Banners from the chosen Lance have breached the enemy line, the player with this objective scores 20 VPs. If only one Banner from the chosen Lance has breached the enemy line, they score 10 VPs. In addition, if the Seneschal's, High King's, or a High Scion's Banner is the one that has breached the enemy line then the player with this objective scores an additional 5 VPs.
@@ -567,19 +502,11 @@ If this objective is chosen, after both players have finished deploying, the pla
 
 #### Legacy of the Household
 
-*"All we can hope is that we are remembered as heroes who faced certain death with fire and fury."*
-
-*High Scion Nirvul Pollrae, House Vornherr*
-
 If this objective is chosen, after both players have finished deploying, the player with this objective must secretly choose three Knight Banners from their battlegroup; at least one of these Banners must be a Banner containing a Seneschal, High King or High Scion.
 
 **Scoring Victory Points:** At the end of the battle, the player with this objective scores 5 VPs for each chosen Knight Banner that has not been destroyed - Knight Banners that have left the battlefield due to another objective (e.g., Break Through) do not count as being destroyed for the purpose of scoring this objective. If a chosen target was not on the battlefield at the start of the battle (due to a Stratagem or special rule) and has not arrived on the battlefield by the end of the battle, they count as destroyed for the purpose of scoring this objective.
 
 #### Honour Duel
-
-*"I care not what happens to me, only that they lie dead before the day is done."*
-
-*Seneschal Gallauryn Vyronii, House Vyronii*
 
 If this objective is chosen, the player must destroy high-value targets within the enemy battlegroup.
 

@@ -52,27 +52,27 @@ In Doubles events the winner is decided as a team, meaning the highest ranked Do
 
 ### Reinforce the Vanguard
 
-*Even Titans rely upon vanguard elements to scout out potential threats and locate enemy forces in order to avoid deadly surprises. Ranging ahead of the main force, the vanguard is often the first to engage the foe, delaying their movement until their allies can move up in support.*
-
 <!-- Deployment map: book page 32; image to be added. -->
+
+![Reinforce the Vanguard](../media/matched_play_guide/reinforce_the_vanguard.jpg)
 
 ### Anchored Centre
 
-*The Collegia Titanica boasts engine classes tailored to nearly every conceivable method of warfare. Where the Warlords would often secure the centre of the battleline, dissuading their foe from pushing forward with devastating barrages, the faster Reavers and Warhounds would push down the flanks, aiming to encircle the enemy centre and wipe out their opponent.*
-
 <!-- Deployment map: book page 32; image to be added. -->
+
+![Anchored Centre](../media/matched_play_guide/anchored_centre.jpg)
 
 ### Flank Engagement
 
-*Though the Titans of the Collegia Titanica were rarely matched in strength, they were not without their faults. Large in scale, a battlegroup would often have difficulty navigating dense terrain, relying on Household Support to scout for threats. In such instances, the Titans would divert their movements around such areas, fighting their foe on the flanks while more manoeuvrable elements traversed the centre.*
-
 <!-- Deployment map: book page 33; image to be added. -->
+
+![Flank Engagement](../media/matched_play_guide/flank_engagement.jpg)
 
 ### Probing Assault
 
-*Rare was an assault where one side committed their full strength, for to wager all on a single blow was a foolish move often motivated by desperation. In most instances, a dedicated force would move to seize ground while a reserve would stay behind to defend territory already claimed and resist enemy assaults in turn.*
-
 <!-- Deployment map: book page 33; image to be added. -->
+
+![Probing Assault](../media/matched_play_guide/probing_assault.jpg)
 
 ## Narrative Events
 
