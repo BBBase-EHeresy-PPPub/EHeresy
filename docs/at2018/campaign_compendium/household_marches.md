@@ -1,5 +1,3 @@
-## The Household Marches
-
 *"Consider the scions and their Knight armours. Though they be far beneath the immortal gaze of a Titan, only the fool discounts their contribution to the titanic battlefield, for what they lack in stature, they more than make up for in courage and numbers."*
 
 *Ur-Nungan, Princeps Seniores, Legio Fortidus*

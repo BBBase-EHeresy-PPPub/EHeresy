@@ -369,7 +369,7 @@ Most weapons have one or more traits. These are special additional rules which e
 
 #### Barrage
 
-[Barrage] weapons can fire indirectly at a target to which they do not have line of sight, so long as the target is still within range and arc. Firing indirectly confers a -2 modifier on the Hit roll.
+Barrage weapons can fire indirectly at a target to which they do not have line of sight, so long as the target is still within range and arc. Firing indirectly confers a -2 modifier on the Hit roll.
 
 #### Blast (3"/5")
 
@@ -377,7 +377,7 @@ Most weapons have one or more traits. These are special additional rules which e
 
 #### Carapace
 
-Some Titans carry weapons high up on their carapace - usually long range support weapons with the firepower to level a hab-block in moments. [Carapace] weapons cannot target units that are within a number of inches equal to the firing unit's Scale, unless the target is at least the same Scale as the attacker. For example, a Reaver (Scale 8) cannot attack units within 8" with its carapace weapon, unless the target unit is of at least Scale 8.
+Some Titans carry weapons high up on their carapace - usually long range support weapons with the firepower to level a hab-block in moments. Carapace weapons cannot target units that are within a number of inches equal to the firing unit's Scale, unless the target is at least the same Scale as the attacker. For example, a Reaver (Scale 8) cannot attack units within 8" with its carapace weapon, unless the target unit is of at least Scale 8.
 
 #### Concussive
 
@@ -385,19 +385,19 @@ Some Titans carry weapons high up on their carapace - usually long range support
 
 #### Draining
 
-[Draining] weapons put a great strain on the plasma reactor of the Titan that fires them. Before attacking with a [Draining] weapon, the Titan's reactor must be pushed. A unit that does not have a plasma reactor cannot use a [Draining] weapon. Some weapons have (Draining) after another trait - this means that they do not have the trait by default, but if they push the plasma reactor before attacking with the weapon, it gains that trait for the duration of the attack.
+Draining weapons put a great strain on the plasma reactor of the Titan that fires them. Before attacking with a Draining weapon, the Titan's reactor must be pushed. A unit that does not have a plasma reactor cannot use a Draining weapon. Some weapons have (Draining) after another trait - this means that they do not have the trait by default, but if they push the plasma reactor before attacking with the weapon, it gains that trait for the duration of the attack.
 
 #### Firestorm
 
-[Firestorm] weapons unleash gouts of blazing promethium or some other volatile fuel. Instead of rolling To Hit with a [Firestorm] weapon, place the Flame template so that the narrowest part is touching the end of the firing weapon and the centre of the wide end is within the weapon's firing arc. It cannot be placed so that it is touching any friendly units. The closest model to the firing unit that is touched by the template suffers a number of hits equal to the weapon's Dice value; each other model that is touched by the template (except the firing model!) suffers one hit. Note that it is not necessary to make the Hit rolls - these hits are automatic. [Firestorm] weapons cannot make Targeted Attacks.
+Firestorm weapons unleash gouts of blazing promethium or some other volatile fuel. Instead of rolling To Hit with a Firestorm weapon, place the Flame template so that the narrowest part is touching the end of the firing weapon and the centre of the wide end is within the weapon's firing arc. It cannot be placed so that it is touching any friendly units. The closest model to the firing unit that is touched by the template suffers a number of hits equal to the weapon's Dice value; each other model that is touched by the template (except the firing model!) suffers one hit. Note that it is not necessary to make the Hit rolls - these hits are automatic. Firestorm weapons cannot make Targeted Attacks.
 
 #### Fusion
 
-[Fusion] weapons generate beams of incredible heat which cause even the thickest armour to run like wax at close quarters. If the target of a [Fusion] weapon is within Short range, roll a D10 rather than a D6 for the Armour roll.
+Fusion weapons generate beams of incredible heat which cause even the thickest armour to run like wax at close quarters. If the target of a Fusion weapon is within Short range, roll a D10 rather than a D6 for the Armour roll.
 
 #### Limited (X)
 
-Some weapons are so enormous or power-hungry that a Titan can only carry enough ammunition for a few shots. A [Limited] weapon can only be used a number of times equal to the number in brackets - after this it is expended and cannot be used to make any more attacks for the rest of the battle.
+Some weapons are so enormous or power-hungry that a Titan can only carry enough ammunition for a few shots. A Limited weapon can only be used a number of times equal to the number in brackets - after this it is expended and cannot be used to make any more attacks for the rest of the battle.
 
 #### Maximal Fire
 
@@ -405,11 +405,11 @@ Some weapons, especially those such as plasma weaponry, can draw additional powe
 
 #### Melee
 
-Titans are sometimes fitted with massive claws, fists or chainblades, allowing the Princeps to take matters into their own hands at close quarters. When attacking with a [Melee] weapon, the controlling player can always choose the target location (as though they were making a Targeted Attack, but without the To Hit modifier).
+Titans are sometimes fitted with massive claws, fists or chainblades, allowing the Princeps to take matters into their own hands at close quarters. When attacking with a Melee weapon, the controlling player can always choose the target location (as though they were making a Targeted Attack, but without the To Hit modifier).
 
 #### Ordnance
 
-[Ordnance] weapons fire high calibre explosive shells which can cause significant damage to an unshielded target. When attacking with an [Ordnance] weapon, Armour rolls of 1 can be re-rolled.
+Ordnance weapons fire high calibre explosive shells which can cause significant damage to an unshielded target. When attacking with an Ordnance weapon, Armour rolls of 1 can be re-rolled.
 
 #### Paired
 
@@ -417,23 +417,23 @@ Sometimes, a Titan will carry a pair of weapons, slaved to fire together at the 
 
 #### Quake
 
-[Quake] weapons strike their target with such force that the very ground ruptures and shakes. If a unit is hit by a Quake cannon and the hit is not deflected by its shields, it is caught in the seismic blastwave. Until the end of the following Movement phase, the target's default and boosted Speed values are halved (rounding down).
+Quake weapons strike their target with such force that the very ground ruptures and shakes. If a unit is hit by a Quake cannon and the hit is not deflected by its shields, it is caught in the seismic blastwave. Until the end of the following Movement phase, the target's default and boosted Speed values are halved (rounding down).
 
 #### Rapid
 
-[Rapid] weapons spit an overpowering stream of shots, saturating the target with weapons fire. For each Hit roll of 6 when attacking with a [Rapid] weapon, it causes 2 hits rather than 1. If a roll of 6 To Hit was required, this rule has no effect.
+Rapid weapons spit an overpowering stream of shots, saturating the target with weapons fire. For each Hit roll of 6 when attacking with a Rapid weapon, it causes 2 hits rather than 1. If a roll of 6 To Hit was required, this rule has no effect.
 
 #### Rending
 
-[Rending] weapons have the potential to cause horrific damage if they strike true. If the Armour roll for a [Rending] weapon is 6, roll a D3 and add it to the result.
+Rending weapons have the potential to cause horrific damage if they strike true. If the Armour roll for a Rending weapon is 6, roll a D3 and add it to the result.
 
 #### Shieldbane
 
-These weapons are capable of tearing clean through even the largest void shields. Any Shield saves made against [Shieldbane] weapons have a -1 modifier.
+These weapons are capable of tearing clean through even the largest void shields. Any Shield saves made against Shieldbane weapons have a -1 modifier.
 
 #### Voidbreaker (X)
 
-Although [Voidbreaker] weapons are unlikely to cause any physical damage to a target, this does not matter - their purpose is the disruption of void shields, pure and simple. If a [Voidbreaker] weapon hits a target with active void shields, the target's controlling player must make a number of additional saves as shown by the number in brackets after the trait.
+Although Voidbreaker weapons are unlikely to cause any physical damage to a target, this does not matter - their purpose is the disruption of void shields, pure and simple. If a Voidbreaker weapon hits a target with active void shields, the target's controlling player must make a number of additional saves as shown by the number in brackets after the trait.
 
 #### Vortex
 
@@ -459,20 +459,32 @@ Later in this book ([page 52](fighting_a_battle.md) onwards), there is a section
 
 ### Preparing for Battle
 
-**Forces.** Each player chooses up to three Titans. They can all be of the same Class or they can be different Classes - this is up to each player. Each Titan requires a Command Terminal. Each player sets up their Command Terminals on the table in front of them and puts a Status marker in the first hole of each Status track as described on [page 27](the_rules.md#command-terminals).
+**Forces**
+
+Each player chooses up to three Titans. They can all be of the same Class or they can be different Classes - this is up to each player. Each Titan requires a Command Terminal. Each player sets up their Command Terminals on the table in front of them and puts a Status marker in the first hole of each Status track as described on [page 27](the_rules.md#command-terminals).
 
 Each player then totals up the Scale of the Titans in their force. For example, if they had a Warlord (Scale 10) and two Warhounds (Scale 6), their total would be 22.
 
-**The Battlefield.** This mission is best suited to a battlefield between 3'x3' and 4'x4' in size - any flat surface will do. Some terrain features can be set up to break up lines of sight and make the battlefield more interesting - the players should agree on a terrain set-up with which they are both happy. Full rules for battlefield terrain can be found on [page 63](fighting_a_battle.md#the-battlefield), but as a simple rule for this mission, a Titan can move across any terrain which is no more than half its height - anything taller blocks its movement.
+**The Battlefield**
+
+This mission is best suited to a battlefield between 3'x3' and 4'x4' in size - any flat surface will do. Some terrain features can be set up to break up lines of sight and make the battlefield more interesting - the players should agree on a terrain set-up with which they are both happy. Full rules for battlefield terrain can be found on [page 63](fighting_a_battle.md#the-battlefield), but as a simple rule for this mission, a Titan can move across any terrain which is no more than half its height - anything taller blocks its movement.
 
 Once the battlefield has been set up, the players roll off. The winner chooses whether they will take the Opus Titanica or give it to their opponent. The player with the Opus Titanica then divides the battlefield into two equal halves.
 
-**Deploying Forces.** The player with the Opus Titanica picks one of the halves of the battlefield to be their territory - the other is their opponent's territory. Then, starting with the same player, the players take turns setting up one of their Titans anywhere within their territory, at least 12" from their opponent's territory. Once one player has finished setting up their Titans, the other player sets up any Titans they have left.
+**Deploying Forces**
+
+The player with the Opus Titanica picks one of the halves of the battlefield to be their territory - the other is their opponent's territory. Then, starting with the same player, the players take turns setting up one of their Titans anywhere within their territory, at least 12" from their opponent's territory. Once one player has finished setting up their Titans, the other player sets up any Titans they have left.
 
 ### Fighting the Battle
 
-**Battle Begins.** The first round of the battle begins and plays through as described in the rules with one exception - the First Player is the player holding the Opus Titanica (there is no need to roll).
+**Battle Begins**
 
-**Battle Length.** The battle lasts for four rounds. At the end of the fourth round, check the Total Annihilation objective that follows to see who is victorious.
+The first round of the battle begins and plays through as described in the rules with one exception - the First Player is the player holding the Opus Titanica (there is no need to roll).
 
-**Objective: Total Annihilation.** The object of this battle is to eradicate the opposing force. For each enemy Titan that has been destroyed at the end of the battle, score Victory points equal to twice its Scale. For each enemy Titan that has not been destroyed, but which has been Structurally Compromised (see [page 35](#structurally-compromised-titans)), score Victory points equal to its Scale. The player with the lowest total Scale, as determined at the start of the battle, scores a number of bonus Victory points equal to the difference in total Scales.
+**Battle Length**
+
+The battle lasts for four rounds. At the end of the fourth round, check the Total Annihilation objective that follows to see who is victorious.
+
+**Objective: Total Annihilation**
+
+The object of this battle is to eradicate the opposing force. For each enemy Titan that has been destroyed at the end of the battle, score Victory points equal to twice its Scale. For each enemy Titan that has not been destroyed, but which has been Structurally Compromised (see [page 35](#structurally-compromised-titans)), score Victory points equal to its Scale. The player with the lowest total Scale, as determined at the start of the battle, scores a number of bonus Victory points equal to the difference in total Scales.

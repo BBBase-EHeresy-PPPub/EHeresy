@@ -1,5 +1,3 @@
-# Battlegroup Allegiances
-
 ## Loyalist Titan Legions
 
 (see Loyalist Titan Legions, [page 38 of the *Matched Play Guide*](../matched_play_guide/battlegroup_allegiances.md#loyalist-titan-legions))

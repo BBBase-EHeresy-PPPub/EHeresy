@@ -83,17 +83,11 @@ nav:
           - Forge Worlds: missions/forge_worlds.md
           - Hive Worlds: missions/hive_worlds.md
       - Open Engine War: missions/open_engine_war.md
-  - Campaigns:
-      - Campaigns: campaigns/index.md
-      - Knight Households in Campaigns: campaigns/knight_households_in_campaigns.md
-      - Sub-sector Map Campaigns: campaigns/sub_sector_map_campaigns.md
-      - Optional Campaign Rules: campaigns/optional_campaign_rules.md
-      - Planetary Traits: campaigns/planetary_traits.md
-      - Titan Upgrades: campaigns/titan_upgrades.md
   - Campaign Compendium:
       - Campaign Compendium: campaign_compendium/index.md
       - Creating a Titan Legion: campaign_compendium/creating_a_titan_legion.md
       - The Household Marches: campaign_compendium/household_marches.md
+      - Adeptus Titanicus Campaigns: campaign_compendium/adeptus_titanicus_campaigns.md
       - Hostile Battlefields: campaign_compendium/hostile_battlefields.md
   - Loyalist Legios:
       - Loyalist Legios: loyalist_legios/index.md

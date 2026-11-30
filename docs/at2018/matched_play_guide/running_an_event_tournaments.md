@@ -1,5 +1,3 @@
-# Running an Event: Tournaments
-
 Tournaments are competitive events aimed at matching players of equal skill against one another until one emerges as champion above all others. There are numerous ways to run a tournament and this section will present a recommended set of rules and suggestions for doing so. This section presumes the rules for Organised Play battles presented previously in this supplement are in use.
 
 The following pages will cover tournament rules, rules for scoring and tiebreakers, as well as suggestions for how to rank players against one another, the roles that need to be filled to ensure a tournament runs smoothly, their responsibilities, and other important things to consider when planning an event.

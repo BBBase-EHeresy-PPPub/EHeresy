@@ -1,5 +1,3 @@
-## Creating a Titan Legion
-
 *"We are the weapons of the Omnissiah, born in his forges and armed with his wrath. Worlds quake beneath our tread and none can stand before us, for we are the will of the Omnissiah and all will know his glory."*
 
 *Princeps Ultima Markus Jurrantur, Legio Gryphonicus*
@@ -232,7 +230,7 @@ Wargear represents those weapons and ordnance favoured by the Titan Legion or pe
 
 Any of the Legio's Titans can be upgraded to have Ablative Ceramite Plating for +30 points. At the start of the battle, a Titan equipped with Ablative Ceramite Plating can choose either its Body, Legs or Head. The Titan ignores the bonus to the attacker's armour roll as a result of damage already inflicted on the chosen location, as indicated by the Command Terminal (see the [Adeptus Titanicus rulebook](../rulebook/basic_rules.md#armour-rolls)).
 
-Additionally, if the Head is chosen, in a campaign the Titan's crew will always survive the destruction of their Titan on a 2+ (see [page 201](../campaigns/index.md#crew-survival)).
+Additionally, if the Head is chosen, in a campaign the Titan's crew will always survive the destruction of their Titan on a 2+ (see [page 201](adeptus_titanicus_campaigns.md#crew-survival)).
 
 #### Legio Specific Wargear: Armour Spikes
 

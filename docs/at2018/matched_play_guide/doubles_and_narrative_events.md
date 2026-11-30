@@ -1,5 +1,3 @@
-# Doubles Events & Narrative Events
-
 ## Doubles Events
 
 Doubles events involve players teaming up with a friend to do battle against another team, bringing new challenges and exciting experiences to games of Adeptus Titanicus. Being part of a team allows players to use their collective gaming experience and knowledge to play a game, develop friendly rivalries about whose Titans or Knight Banners can claim the most Engine Kills and test their mettle against other teams to see who is the best team out there.

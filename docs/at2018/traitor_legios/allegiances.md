@@ -1,5 +1,3 @@
-# Battlegroup Allegiances
-
 ## Traitor Titan Legion
 
 (see Traitor Titan Legion, [page 39 of the *Matched Play Guide*](../matched_play_guide/battlegroup_allegiances.md#traitor-titan-legion))

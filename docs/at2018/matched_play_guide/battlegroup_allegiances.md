@@ -1,5 +1,3 @@
-# Appendix: Battlegroup Allegiances
-
 In Organised Play, players must declare their battlegroup's allegiance on their battlegroup roster. The rules for battlegroup allegiances were first presented in the [Adeptus Titanicus: Defence of Ryza](#titan-legions-and-allegiance) supplement and are presented here for ease of reference.
 
 ## Titan Legions and Allegiance

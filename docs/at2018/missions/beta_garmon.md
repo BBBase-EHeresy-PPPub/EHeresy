@@ -1,6 +1,3 @@
-<span id="hammer-of-the-legio"></span>
-<span id="the-delta-garmon-beachhead"></span>
-
 ## Hammer of the Legio: The Delta-Garmon Beachhead
 
 **Battlegroups**

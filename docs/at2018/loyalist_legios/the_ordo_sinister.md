@@ -1,5 +1,3 @@
-## The Ordo Sinister
-
 ## Using Psi-Titans
 
 Players can include one or more Psi-Titans in their battlegroup. In Open Play (see the [Adeptus Titanicus rulebook](../rulebook/open_play.md)) using Psi-Titans is as simple as deciding which models from your collection you wish to include, taking a Command Terminal for each one and getting the battle started. In Matched Play and Narrative Play, the rules for using Psi-Titans in a battlegroup are a little more structured. A player can include one or more Psi-Titans with the following restrictions:

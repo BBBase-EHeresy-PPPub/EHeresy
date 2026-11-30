@@ -1,5 +1,3 @@
-# Organised Play
-
 The first section of this guide will look at Organised Play, which is a term used to describe Adeptus Titanicus events or games, often with a more competitive focus. These games can be anything from a single battle between friends at your local gaming club to hundreds of games fought at tournaments across the world, where each player battles to be crowned the best general.
 
 Organised Play events build upon the Matched Play rules provided in the [Adeptus Titanicus rulebook](../rulebook/matched_play.md) but present a number of changes. The Organised Play rules are intended to be the baseline rules set for Adeptus Titanicus tournaments, meaning all players with this guide are following the same rules.

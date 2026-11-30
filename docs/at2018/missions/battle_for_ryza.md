@@ -130,9 +130,6 @@ At the end of the battle, if both Repair Cradles have been destroyed, the Legio 
 
 ---
 
-<span id="death-of-salvation"></span>
-<span id="the-defiance-of-legio-crucius"></span>
-
 ## Death of Salvation: The Defiance of Legio Crucius
 
 **Battlegroups**

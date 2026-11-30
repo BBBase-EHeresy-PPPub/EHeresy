@@ -1,10 +1,8 @@
-# Meeting Engagement
-
 Meeting Engagement is the standard Matched Play mission for Adeptus Titanicus. The players will decide a Battle level and plan their battlegroups accordingly (or, alternatively, they could decide a Battle level based around the size of the battlegroups they have brought). The deployment method and objectives will vary each time the mission is played, and players can use a number of Stratagems to gain an edge over their opponent.
 
 The first step in fighting a Meeting Engagement is deciding the Battle level, which will determine the size of the battle, the number of Stratagem points available to each player and how long the battle will last (roughly), providing that it is between two players who have a good knowledge of the rules.
 
-Once the players have agreed on a Battle level, they will each need to assemble a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md#assembling-a-battlegroup), making sure to complete a Battlegroup roster. Each battlegroup's Battle Rating must fall within the range shown for the Battle level. For example, for a Skirmish, each battlegroup's Battle Rating would need to be between 700-1,250 points. Note that the two players can have rather different Battle Ratings - this is fine as any imbalance will be taken care of through the use of Stratagems as detailed later.
+Once the players have agreed on a Battle level, they will each need to assemble a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md), making sure to complete a Battlegroup roster. Each battlegroup's Battle Rating must fall within the range shown for the Battle level. For example, for a Skirmish, each battlegroup's Battle Rating would need to be between 700-1,250 points. Note that the two players can have rather different Battle Ratings - this is fine as any imbalance will be taken care of through the use of Stratagems as detailed later.
 
 ## Selecting Mission Objectives
 
@@ -81,7 +79,7 @@ In any End phase, the player with this objective can remove the Titan carrying t
 
 ## Choosing Stratagems
 
-Once each player has chosen their objective, the players spend their Stratagem points to purchase additional support, as described on [page 64](../rulebook/stratagems.md#choosing-stratagems). The Battle level determines the number of Stratagem points that each player has to spend, as shown on the table on [page 84](../rulebook/matched_play.md#battle-levels). The player with the lower Battle Rating can also gain additional Stratagem points, based on the chosen Battle level's Underdog Margin (see [page 84](../rulebook/matched_play.md#battle-levels)). For each full increment of the Underdog Margin that the other player's rating is higher than, the player gets 2 bonus Stratagem points. For example, at Confrontation level (with an Underdog margin of 200 points), if one player had a Battle Rating of 1,300 points and the other had a Battle Rating of 1,700 points, the first player would get 4 bonus Stratagem points.
+Once each player has chosen their objective, the players spend their Stratagem points to purchase additional support, as described on [page 64](../rulebook/stratagems.md#choosing-stratagems). The Battle level determines the number of Stratagem points that each player has to spend, as shown on the table on [page 84](../rulebook/matched_play.md#styles-of-matched-play). The player with the lower Battle Rating can also gain additional Stratagem points, based on the chosen Battle level's Underdog Margin (see [page 84](../rulebook/matched_play.md#styles-of-matched-play)). For each full increment of the Underdog Margin that the other player's rating is higher than, the player gets 2 bonus Stratagem points. For example, at Confrontation level (with an Underdog margin of 200 points), if one player had a Battle Rating of 1,300 points and the other had a Battle Rating of 1,700 points, the first player would get 4 bonus Stratagem points.
 
 ## Deployment
 

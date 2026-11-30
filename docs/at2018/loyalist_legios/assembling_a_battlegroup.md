@@ -1,5 +1,3 @@
-# Assembling a Battlegroup
-
 When playing Adeptus Titanicus, all of the units (i.e., individual Titans and Knight Banners) under a player's command are referred to as their "battlegroup". This is a loosely defined term which encompasses maniples of Titans, individual Titans acting as reinforcements, and any attached support units, such as Banners of Knights from allied Houses.
 
 ## Building a Battlegroup
