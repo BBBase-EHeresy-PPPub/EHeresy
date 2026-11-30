@@ -14,39 +14,39 @@ Unless otherwise stated, each battlefield is designed to be played on a 4'x4' ta
 
 | D6 | World |
 |---|---|
-| 1‑2 | Death World |
-| 3‑4 | Forge World |
-| 5‑6 | Hive World |
+| 1‑2 | [Death World](#death-world) |
+| 3‑4 | [Forge World](#forge-world) |
+| 5‑6 | [Hive World](#hive-world) |
 
 ### Death World
 
 | D6 | Mission |
 |---|---|
-| 1 | Stronghold |
-| 2 | Precipice |
-| 3 | Beast Nest |
-| 4 | Frozen Wasteland |
-| 5 | Blistering Sands |
+| 1 | [Stronghold](death_worlds.md#death-world-stronghold) |
+| 2 | [Precipice](death_worlds.md#death-world-precipice) |
+| 3 | [Beast Nest](death_worlds.md#death-world-beast-nest) |
+| 4 | [Frozen Wasteland](death_worlds.md#death-world-frozen-wasteland) |
+| 5 | [Blistering Sands](death_worlds.md#death-world-blistering-sands) |
 | 6 | The winner of a roll-off chooses a mission from one of the above |
 
 ### Forge World
 
 | D6 | Mission |
 |---|---|
-| 1 | Tunnel War |
-| 2 | Research Station |
-| 3 | Hell Forge |
-| 4 | Forge-fane |
-| 5 | Convoy Assault |
+| 1 | [Tunnel War](forge_worlds.md#forge-world-tunnel-war) |
+| 2 | [Research Station](forge_worlds.md#forge-world-research-station) |
+| 3 | [Hell Forge](forge_worlds.md#forge-world-hell-forge) |
+| 4 | [Forge-fane](forge_worlds.md#forge-world-forge-fane) |
+| 5 | [Convoy Assault](forge_worlds.md#forge-world-convoy-assault) |
 | 6 | The winner of a roll-off chooses a mission from one of the above |
 
 ### Hive World
 
 | D6 | Mission |
 |---|---|
-| 1 | Spearpoint |
-| 2 | Breakout |
-| 3 | Siege |
-| 4 | Crossroads |
-| 5 | No Man's Land |
+| 1 | [Spearpoint](hive_worlds.md#hive-world-spearpoint) |
+| 2 | [Breakout](hive_worlds.md#hive-world-breakout) |
+| 3 | [Siege](hive_worlds.md#hive-world-siege) |
+| 4 | [Crossroads](hive_worlds.md#hive-world-crossroads) |
+| 5 | [No Man's Land](hive_worlds.md#hive-world-no-mans-land) |
 | 6 | The winner of a roll-off chooses a mission from one of the above |

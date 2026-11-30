@@ -50,13 +50,7 @@ The Titan Legions have strode to war on every type of terrain, from frozen tundr
 
 **Deadly Terrain.** Deadly terrain includes ravines, sheer drops, roiling warp vortexes and anything else that would destroy anything foolish enough to wander into it. If a unit moves into Deadly terrain, it is destroyed (if it is a Titan, roll on the Catastrophic Damage table).
 
----
-
-**Designer's Note: Wobbly Model Syndrome**
-
-_As detailed as Adeptus Titanicus models may be, they have their limitations. If you find a situation where a model cannot be placed in the exact spot that you would like it to be, and which it would be able to reasonably stand in if it were poseable and did not have a base, place it as close as possible and agree with your opponent where it is actually standing. Move it and hold it in place as necessary to resolve lines of sight, fire arcs and so on, returning it to its temporary position whenever it is not necessary to know its actual location._
-
----
+> **Designer's Note: Wobbly Model Syndrome** *As detailed as Adeptus Titanicus models may be, they have their limitations. If you find a situation where a model cannot be placed in the exact spot that you would like it to be, and which it would be able to reasonably stand in if it were poseable and did not have a base, place it as close as possible and agree with your opponent where it is actually standing. Move it and hold it in place as necessary to resolve lines of sight, fire arcs and so on, returning it to its temporary position whenever it is not necessary to know its actual location.*
 
 ## The Plasma Reactor
 
@@ -120,13 +114,7 @@ Titans in a Squadron are activated as a group, i.e., at the same time. In other 
 
 When a Squadron is activated, each Titan in the Squadron is activated in turn, in an order chosen by the controlling player. The first must complete its activation before the second is activated, and so on. The controlling player can change the order in which units in a Squadron are activated each time they activate the Squadron. If a Titan in the Squadron cannot be activated, due to damage or an order, this does not prevent the rest of the Squadron from being activated.
 
----
-
-**Designer's Note: Wide Ranging Squadron**
-
-_If you have used vehicle squadrons in some of our other games, it might seem at first as though we've missed something - there's nothing about Titans in a Squadron having to stay within a certain distance of each other. This is fully intentional - Titans which are within a Squadron are still fully autonomous (they are, after all, Titans!), but still work to support each other._
-
----
+> **Designer's Note: Wide Ranging Squadron** *If you have used vehicle squadrons in some of our other games, it might seem at first as though we've missed something - there's nothing about Titans in a Squadron having to stay within a certain distance of each other. This is fully intentional - Titans which are within a Squadron are still fully autonomous (they are, after all, Titans!), but still work to support each other.*
 
 ### Squadron Orders
 

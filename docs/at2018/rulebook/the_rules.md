@@ -106,13 +106,7 @@ If the rules ever use the term "model", this always means a single miniature, ev
 
 Each model in Adeptus Titanicus is mounted on a round or an oval base, which serves a number of purposes within the rules. The size and shape of a model's base is taken into account in its rules, so if a player mounts their model on a base other than the one it was supplied with (to make an impressive scenic base, for instance), it still counts as being on its standard-sized base. Players who do this should keep a standard base ready for use during gameplay as a point of reference.
 
----
-
-**Designer's Note: Marking Bases**
-
-_During playtesting, some players marked the edges of their Titans' bases in 45° increments, to assist with determining arcs and making turns (as described later). It's up to you whether you do this; it will make your model look a little less realistic and more obviously like a gaming piece, but it will definitely speed things up!_
-
----
+> **Designer's Note: Marking Bases** *During playtesting, some players marked the edges of their Titans' bases in 45° increments, to assist with determining arcs and making turns (as described later). It's up to you whether you do this; it will make your model look a little less realistic and more obviously like a gaming piece, but it will definitely speed things up!*
 
 #### Measuring Distances
 

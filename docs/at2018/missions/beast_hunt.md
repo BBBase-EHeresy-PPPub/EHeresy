@@ -1,14 +1,14 @@
-*Knight hunting expeditions were common on Molech before the Warmaster's invasion. Sometimes these hunts would become contests between the Houses for honour and bragging rights, the Scions themselves testing their battle skills against not just the beasts but their rivals as well.*
+# Beast Hunt
 
-## Choosing Forces
+**Choosing Forces**
 
 Each player should build a Knight Household (see [The Household Marches](../campaign_compendium/household_marches.md)) with a Battle Rating up to 250 points. For the duration of the Beast Hunt, each Knight is considered to be a Knight Banner of one model and so may move independently, and is activated independently, of the other Knights in its Household. After both sides have selected their Knights, add up the combined Scale of each Knight Household. The mission should include a combination of Beasts (see the [Beast profiles presented below](#azhdarchid)) with a combined Scale equal to the larger Knight Household.
 
-## The Battlefield
+**Battlefield**
 
 The Beast Hunt mission should be played on a 3'×3' board with a heavy density of terrain, such as rocky outcrops, copses of trees, jungle thickets and similar line of sight-blocking terrain pieces.
 
-## The Beasts
+**The Beasts**
 
 For the Beast Hunt mission, players will need to represent the Beasts using models. Players can use whatever appropriate models they have in their collections, though ideally each Beast should be roughly the same size as a Questoris Knight and mounted on a 40mm round base. If the players do not have access to any appropriate models, they can use bases or tokens instead, treating these in all respects as models.
 
@@ -16,7 +16,7 @@ In a Beast Hunt, the Beasts begin the game hiding in terrain features and do not
 
 At the end of each End phase, any Beasts on the board will either attack or go back into hiding. Work out the actions of each Beast one at a time. If a Beast is close enough to a Knight to move up to its Speed and then make an attack, it will do so immediately. If there is no Knight close enough to move and attack, the Beast will instead move towards the nearest piece of terrain. A Beast that ends its move within 2" of a piece of terrain is removed from the board. The Beast may then appear in subsequent rounds healed of any damage it might have suffered, using the guidelines above.
 
-## Winning the Scenario
+**Winning the Scenario**
 
 The game ends after six rounds have been played. At the end of the game, both players add up the Scale of the Beasts that they have killed, and the player with the highest total is the winner.
 

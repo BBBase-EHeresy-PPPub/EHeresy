@@ -71,16 +71,17 @@ nav:
       - Meeting Engagement: missions/meeting_engagement.md
       - The Iron Crusade: missions/iron_crusade.md
       - The Battle of Molech: missions/battle_of_molech.md
-      - Beast Hunt: missions/beast_hunt.md
-      - White Dwarf: missions/white_dwarf.md
       - The Cataclysm of Iron: missions/cataclysm_of_iron.md
       - The Battle for Ryza: missions/battle_for_ryza.md
       - The War for Beta-Garmon: missions/beta_garmon.md
+      - Beast Hunt: missions/beast_hunt.md
+      - White Dwarf: missions/white_dwarf.md
       - The Siege of Kado: missions/siege_of_kado.md
-      - Echoes of Glory: missions/echoes_of_glory.md
-      - Death Worlds: missions/death_worlds.md
-      - Forge Worlds: missions/forge_worlds.md
-      - Hive Worlds: missions/hive_worlds.md
+      - Echoes of Glory:
+          - Overview: missions/echoes_of_glory.md
+          - Death Worlds: missions/death_worlds.md
+          - Forge Worlds: missions/forge_worlds.md
+          - Hive Worlds: missions/hive_worlds.md
       - Open Engine War: missions/open_engine_war.md
   - Campaigns:
       - Campaigns: campaigns/index.md

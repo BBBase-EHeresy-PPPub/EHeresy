@@ -12,13 +12,7 @@ Whenever two players get together for a game of Adeptus Titanicus, they are agre
 
 Selecting a mission is a simple matter - the most important question that two players planning a game need to agree on is which of the three ways of playing they wish to use. Having determined which suits them best, they can then either agree on a suitable mission to play or roll a dice to select one of the missions randomly. If playing as part of an ongoing campaign, the mission may even be pre-determined, and this is explored in more detail later on in this section.
 
----
-
-**Designer's Note: Designing your own Missions**
-
-_The following pages feature several missions, but you shouldn't feel restricted to what is currently in print. Coming up with your own missions is a highly rewarding experience, and could be as simple as combining different elements of existing missions, or as complex as you like. If you'd like to get some inspiration for your own missions, there is a variety of sources - you could look at Black Library novels, Horus Heresy campaign books, other games (such as the original Adeptus Titanicus) and even military history books. The sky is the limit!_
-
----
+> **Designer's Note: Designing your own Missions** *The following pages feature several missions, but you shouldn't feel restricted to what is currently in print. Coming up with your own missions is a highly rewarding experience, and could be as simple as combining different elements of existing missions, or as complex as you like. If you'd like to get some inspiration for your own missions, there is a variety of sources - you could look at Black Library novels, Horus Heresy campaign books, other games (such as the original Adeptus Titanicus) and even military history books. The sky is the limit!*
 
 ## The Battlefield
 
@@ -26,13 +20,7 @@ The Horus Heresy was a galaxy-spanning civil war fought across worlds the length
 
 The surface on which a game of Adeptus Titanicus takes place is referred to as "the battlefield". This can be any flat surface which is of at least 3' square, but we recommend a battlefield that is 4' x 4'. All of the missions in Adeptus Titanicus are written with the assumption that the battle will be taking place over a battlefield of this size. So if players wish to play on a smaller (or indeed, larger) battlefield, they will need to adjust any measurements accordingly.
 
----
-
-**Designer's Note: Ample Space**
-
-_Most of the games produced by Games Workshop are targeted at a 6'x4' battlefield, so why is Adeptus Titanicus written for something smaller? Easy answer - we wanted to make sure that players had somewhere to lay out their Command Terminals without having to squeeze them into their deployment zone, or add a second table. We made an educated guess that most existing players will have access to a 6'x4' gaming table, or something like it, which means they can lay out a full-size Adeptus Titanicus battle and still have room for all the necessary Command Terminals. Of course, if you've got enough space, you should feel free to expand the size of your battlefield accordingly!_
-
----
+> **Designer's Note: Ample Space** *Most of the games produced by Games Workshop are targeted at a 6'x4' battlefield, so why is Adeptus Titanicus written for something smaller? Easy answer - we wanted to make sure that players had somewhere to lay out their Command Terminals without having to squeeze them into their deployment zone, or add a second table. We made an educated guess that most existing players will have access to a 6'x4' gaming table, or something like it, which means they can lay out a full-size Adeptus Titanicus battle and still have room for all the necessary Command Terminals. Of course, if you've got enough space, you should feel free to expand the size of your battlefield accordingly!*
 
 **Battlefield Terrain.** There are very few battles that take place over a wide, open plain, devoid of features. Although Adeptus Titanicus can be played without any battlefield terrain, the addition of even a few pieces makes for a much more interesting game. As part of the preparation for a battle, players will need to set up their battlefield terrain. This can be done in a number of ways:
 

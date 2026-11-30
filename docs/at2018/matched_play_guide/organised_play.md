@@ -163,7 +163,7 @@ A player's Stratagem Hand and Stratagem Pool are refreshed at the start of each 
 
 ## Matched Play Objectives and Deployment Maps
 
-Matched Play games use their own set of objectives and Deployment Maps during battles that are different to those presented as part of the Meeting Engagement rules in the [Adeptus Titanicus rulebook](../rulebook/matched_play.md). The intention behind this change is to create a competitive system that rewards shrewd tactics and player skill while retaining the asymmetric objective system of *Adeptus Titanicus*.
+Matched Play games use their own set of objectives and Deployment Maps during battles that are different to those presented as part of the Meeting Engagement rules in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md). The intention behind this change is to create a competitive system that rewards shrewd tactics and player skill while retaining the asymmetric objective system of *Adeptus Titanicus*.
 
 These rules are designed for both one-off games and events, meaning they can be used regardless of setting. Before each game players should agree on a Battle Rating, which will decide the number of points each player has to build their battlegroup and how many base Stratagem points each player has access to; at an event the Battle Rating will most likely have been predetermined. Players should build their battlegroups according to the rules presented previously in this book.
 
@@ -238,7 +238,7 @@ Certain objectives mention a battlefield edge. Each Deployment Map highlights th
 
 ## Matched Play Objectives
 
-The Meeting Engagement objectives presented in the [Adeptus Titanicus rulebook](../rulebook/matched_play.md) provide one way to play Adeptus Titanicus. This section presents new Matched Play objectives that expand upon the ideas given there. If in use, then only these Primary and Secondary Objectives are used and the ones in the rulebook are ignored.
+The Meeting Engagement objectives presented in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md#meeting-engagement-objectives) provide one way to play Adeptus Titanicus. This section presents new Matched Play objectives that expand upon the ideas given there. If in use, then only these Primary and Secondary Objectives are used and the ones in the rulebook are ignored.
 
 ### Game Length
 
@@ -268,7 +268,7 @@ Many objectives call for the placement of one or more objective markers. An obje
 
 Players generate their Primary and Secondary Objectives from the tables below, rolling two D10 for Primary Objectives and two D6 for Secondary Objectives, re-rolling duplicates. Players then choose one of the two Primary and one of the two Secondary Objectives available to them, as determined by the rolls. Alternative methods for choosing objectives are presented later in this supplement.
 
-It should be noted that some objectives have the same names as the Meeting Engagement objectives presented in the [Adeptus Titanicus rulebook](../rulebook/matched_play.md). However, all objectives have been changed to fit the Matched Play rules presented here and are markedly different; these versions presented here take precedence over those in the rulebook when playing Matched Play games.
+It should be noted that some objectives have the same names as the Meeting Engagement objectives presented in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md#meeting-engagement-objectives). However, all objectives have been changed to fit the Matched Play rules presented here and are markedly different; these versions presented here take precedence over those in the rulebook when playing Matched Play games.
 
 After determining the objectives available to them, each player secretly chooses which of these available Primary and Secondary Objectives they wish to attempt - the others are discarded. Once both players have selected their objectives, they reveal their Primary and Secondary Objectives.
 

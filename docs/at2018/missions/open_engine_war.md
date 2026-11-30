@@ -28,39 +28,39 @@ Battlefield effects represent the unique challenges offered by the countless dif
 
 ### Chance Engagement
 
-![Chance Engagement](../media/open_engine_war/deployment_maps_chance_engagement.png){ width=538 height=803 }
+![Chance Engagement](../media/missions/deployment_maps_chance_engagement.png){ width=538 height=803 }
 
 ### Confrontation
 
-![Confrontation](../media/open_engine_war/deployment_maps_confrontation.png){ width=545 height=815 }
+![Confrontation](../media/missions/deployment_maps_confrontation.png){ width=545 height=815 }
 
 ### Flank Engagement
 
-![Flank Engagement](../media/open_engine_war/deployment_maps_flank_engagement.png){ width=541 height=792 }
+![Flank Engagement](../media/missions/deployment_maps_flank_engagement.png){ width=541 height=792 }
 
 ### Fortified Position
 
-![Fortified Position](../media/open_engine_war/deployment_maps_fortified_position.png){ width=527 height=794 }
+![Fortified Position](../media/missions/deployment_maps_fortified_position.png){ width=527 height=794 }
 
 ### Line of Battle
 
-![Line of Battle](../media/open_engine_war/deployment_maps_line_of_battle.png){ width=535 height=804 }
+![Line of Battle](../media/missions/deployment_maps_line_of_battle.png){ width=535 height=804 }
 
 ### Scattered Front
 
-![Scattered Front](../media/open_engine_war/deployment_maps_scattered_front.png){ width=535 height=803 }
+![Scattered Front](../media/missions/deployment_maps_scattered_front.png){ width=535 height=803 }
 
 ### Spearhead
 
-![Spearhead](../media/open_engine_war/deployment_maps_spearhead.png){ width=531 height=801 }
+![Spearhead](../media/missions/deployment_maps_spearhead.png){ width=531 height=801 }
 
 ### Staggered Front
 
-![Staggered Front](../media/open_engine_war/deployment_maps_staggered_front.png){ width=533 height=814 }
+![Staggered Front](../media/missions/deployment_maps_staggered_front.png){ width=533 height=814 }
 
 ### Strengthened Flank
 
-![Strengthened Flank](../media/open_engine_war/deployment_maps_strengthened_flank.png){ width=540 height=802 }
+![Strengthened Flank](../media/missions/deployment_maps_strengthened_flank.png){ width=540 height=802 }
 
 ## Primary Objectives
 

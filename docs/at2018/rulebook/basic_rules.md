@@ -36,13 +36,7 @@ In the Basic Rules, the Strategy phase has only one step, during which the playe
 
 The players roll off (see [page 24](the_rules.md#rolling-off)). The winner decides whether they will be the First Player this round, or whether they will let their opponent be First Player. The Opus Titanica emblem, found on the plastic sprue, is used to show who is the current First Player.
 
----
-
-**Designer's Note: Patience is its Own Reward**
-
-_It might seem strange to give your opponent the chance to be First Player - after all, why wouldn't you take the opportunity to attack first? However, as you play more games, you will realise that there are times when you will want to wait in order to see what your opponent does before reacting accordingly._
-
----
+> **Designer's Note: Patience is its Own Reward** *It might seem strange to give your opponent the chance to be First Player - after all, why wouldn't you take the opportunity to attack first? However, as you play more games, you will realise that there are times when you will want to wait in order to see what your opponent does before reacting accordingly.*
 
 ### Making a Command Check
 
@@ -343,13 +337,7 @@ Some game effects take place during the End phase. For example, if a Warlord Tit
 
 If a player has multiple effects that must be resolved in the End phase, they can choose the order in which to resolve them. If both players have effects that are resolved in the End phase, the First Player resolves all of theirs first then the other player resolves theirs.
 
----
-
-**Designer's Note: Don't Forget the End Phase!**
-
-_Although it might not look like the End phase does much, be careful not to forget it! A lot of rules are triggered in this phase, especially once you start using the Advanced Rules. For example, any Order dice that are on Command Terminals are removed in the End phase._
-
----
+> **Designer's Note: Don't Forget the End Phase!** *Although it might not look like the End phase does much, be careful not to forget it! A lot of rules are triggered in this phase, especially once you start using the Advanced Rules. For example, any Order dice that are on Command Terminals are removed in the End phase.*
 
 ## Titanic Weaponry
 

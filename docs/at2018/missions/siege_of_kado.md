@@ -40,7 +40,7 @@ The battle lasts for six rounds, after which one force withdraws to tend to thei
 
 At the end of the battle, calculate the total points value of both players' models (including individual Knights rather than the entire Banner) within 6" of each facility. Titans that are Critically Damaged count as half of their total points value for this purpose. A facility is controlled by the player with the highest total points value within 6" of it. If the total points value of both players' models is equal then no player controls it. The player who controls the most research facilities is the victor - if both players control the same number of facilities, the game is a draw.
 
-![](../media/siege_of_kado/battle_of_the_amethyst_plains.jpg)
+![](../media/missions/battle_of_the_amethyst_plains.jpg)
 
 ---
 
@@ -84,7 +84,7 @@ The battle lasts for seven rounds, after which the Loyalists have either secured
 
 At the end of the battle, calculate the total points value of both players' models (including individual Knights rather than the entire Banner) within 6" of the Delta Breach. Titans that are Structurally Compromised count as half of their total points value for this purpose. The player with the highest total points value within 6" of the Delta Breach has secured it and is victorious. If the total points value of both players' models is equal, no player controls it and the game is a draw.
 
-![](../media/siege_of_kado/the_delta_breach.jpg)
+![](../media/missions/the_delta_breach.jpg)
 
 ---
 
@@ -136,4 +136,4 @@ At the end of the battle, calculate the total number of points the Loyalist play
 
 If at least 75% of the total points value of the Traitor forces has been destroyed, the Loyalist player claims victory. If less than 75%, but at least 60%, of the total points value of the Traitor force has been destroyed, the battle is a draw. If less than 60% of the total points value of the Traitor force has been destroyed, the Traitor player claims victory.
 
-![](../media/siege_of_kado/a_sinister_march.jpg)
+![](../media/missions/a_sinister_march.jpg)

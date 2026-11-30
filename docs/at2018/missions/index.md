@@ -1,8 +1,3 @@
-## Core Rulebook Missions
-
-- [Core Rulebook Narrative Missions](rulebook_narrative_missions.md)
-- [Meeting Engagement](meeting_engagement.md)
-
 ## Narrative Missions
 
 The Age of Darkness is replete with tales of betrayal and desperation, heroism and savagery. Many of the innumerable conflicts fought during the Horus Heresy are doomed to be forgotten, nameless wars fought on distant worlds. Yet the march of god-engines is not a thing of silence and where the Titan Legions walked, all quaked beneath their tread. The Titan Legions were the hammer that broke worlds, an unrelenting force wielded by Loyalist and Traitor alike to shatter any who would oppose them. In their wake was left rubble and ash, for temperance was not a weapon the Titan Legions wielded. From the basalt plains of Isstvan V, where revelations of treachery were fresh and the Legio Atarus walked against Legio Mortis, to before the walls of Terra itself, the Titan Legions proved decisive, scattering lesser forces before them. The tales presented here represent some of the grandest conflicts in which the Titan Legions fought, be it because of the brutality of the conflict or the sheer number of god-engines fielded and the destruction wrought by the gathering of such might.
@@ -50,7 +45,7 @@ The following scenarios can be fought to reflect the events of the Battle of Ryz
 - [The Battle for Ryza Secundus](battle_for_ryza.md#the-battle-for-ryza-secundus-last-stand)
 - [The Treachery of House Ioeden](battle_for_ryza.md#the-treachery-of-house-ioeden-ambush)
 - [A Road Less Travelled](battle_for_ryza.md#a-road-less-travelled-assault-upon-the-fortress)
-- [Death of Salvation](battle_for_ryza.md#death-of-salvation)
+- [Death of Salvation](battle_for_ryza.md#death-of-salvation-the-defiance-of-legio-crucius)
 - [Honour and Glory](battle_for_ryza.md#honour-and-glory-the-relief-of-endeavour)
 - [Conveyance Terminus Nine-Omega](battle_for_ryza.md#conveyance-terminus-nine-omega-to-the-death)
 
@@ -58,7 +53,7 @@ The following scenarios can be fought to reflect the events of the Battle of Ryz
 
 The following scenarios can be fought to reflect the events of the Titandeath:
 
-- [Hammer of the Legio](beta_garmon.md#hammer-of-the-legio)
+- [Hammer of the Legio](beta_garmon.md#hammer-of-the-legio-the-delta-garmon-beachhead)
 - [Second Battle of Nyrcon City](beta_garmon.md#second-battle-of-nyrcon-city-holding-the-line)
 - [On the Edge of the Void](beta_garmon.md#on-the-edge-of-the-void-war-in-theta-garmon)
 - [The Titandeath](beta_garmon.md#the-titandeath-tipping-point-on-beta-garmon-ii)
@@ -74,12 +69,6 @@ The following scenarios were originally published in *White Dwarf* magazine:
 - [The Red Planet Aflame](white_dwarf.md#the-red-planet-aflame)
 - [The Siege of Travo'anor](white_dwarf.md#the-siege-of-travoanor)
 
----
-
-**Designer's Note: Loyalists and Traitors**
-
-_Narrative missions focus on specific battles or engagements and often include the major Titan Legions who were present at the time. These Titan Legions were not the only forces present and smaller contingents of both Loyalist and Traitor Titan Legions could easily have been drawn into the escalating conflict._
-
-_When playing any of these missions players should feel free to substitute their own Legio for those that follow, choosing one side to represent the Traitors and the other the Loyalists. In the case of missions pitting Knights against Titans, players can alter them so that both sides are fielding Knights or both sides are fielding Titans should they desire._
-
----
+> **Designer's Note: Loyalists and Traitors** *Narrative missions focus on specific battles or engagements and often include the major Titan Legions who were present at the time. These Titan Legions were not the only forces present and smaller contingents of both Loyalist and Traitor Titan Legions could easily have been drawn into the escalating conflict.*
+>
+> *When playing any of these missions players should feel free to substitute their own Legio for those that follow, choosing one side to represent the Traitors and the other the Loyalists. In the case of missions pitting Knights against Titans, players can alter them so that both sides are fielding Knights or both sides are fielding Titans should they desire.*

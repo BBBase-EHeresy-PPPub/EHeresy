@@ -2,13 +2,7 @@
 
 The battles of the Horus Heresy raged across every environment possible, the void shields and hardened armour of god-engines enabling them to battle on worlds lesser beings could not. To recreate these unique battlefields, the following pages present rules for Hostile Battlefields that allow players to tailor their games to specific environments. These can be used to reflect the varying planets on which the narrative missions take place or to add additional challenges to their Matched Play games. The rules are broken down into rule sets, which include three battlefield effects. Each set is tied to a specific planet in the narrative and can be matched up to particular narrative missions (e.g., the Ryza battlefield rules for the Defence of Ryza narrative missions) if all players agree. They can also be used to represent a similar world elsewhere in the galaxy that the players' battlegroups are fighting over.
 
----
-
-**Designer's Note: Using Hostile Battlefield Effects**
-
-_As a general guideline, both players should agree before the game whether or not they wish to use the rules for Hostile Battlefields as, while they are a lot of fun, they can have a significant impact on the course of the battle. Players may also choose to use just some of the rules rather than all of them, so, for example, if playing a game on Alpha-Garmon IX, they might decide to use the rules for Solar Interference to limit their communications, but not the ones for Radiation Barrage or Skies on Fire, thus limiting the environment's effect on their game._
-
----
+> **Designer's Note: Using Hostile Battlefield Effects** *As a general guideline, both players should agree before the game whether or not they wish to use the rules for Hostile Battlefields as, while they are a lot of fun, they can have a significant impact on the course of the battle. Players may also choose to use just some of the rules rather than all of them, so, for example, if playing a game on Alpha-Garmon IX, they might decide to use the rules for Solar Interference to limit their communications, but not the ones for Radiation Barrage or Skies on Fire, thus limiting the environment's effect on their game.*
 
 ### Alpha-Garmon IX
 
