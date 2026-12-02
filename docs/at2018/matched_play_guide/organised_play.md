@@ -200,39 +200,27 @@ Certain objectives mention a battlefield edge. Each Deployment Map highlights th
 
 #### Line of Battle
 
-<!-- Deployment map: book page 13; image to be added. -->
-
-![Line of Battle](../media/matched_play_guide/line_of_battle.jpg)
+![](../media/matched_play_guide/line_of_battle.jpg){ width=980 height=904 }
 
 #### Fortified Position
 
-<!-- Deployment map: book page 13; image to be added. -->
-
-![Fortified Position](../media/matched_play_guide/fortified_position.jpg)
+![](../media/matched_play_guide/fortified_position.jpg){ width=902 height=1069 }
 
 #### Chance Engagement
 
-<!-- Deployment map: book page 14; image to be added. -->
-
-![Chance Engagement](../media/matched_play_guide/chance_engagement.jpg)
+![](../media/matched_play_guide/chance_engagement.jpg){ width=918 height=920 }
 
 #### Staggered Front
 
-<!-- Deployment map: book page 14; image to be added. -->
-
-![Staggered Front](../media/matched_play_guide/staggered_front.jpg)
+![](../media/matched_play_guide/staggered_front.jpg){ width=918 height=1053 }
 
 #### Confrontation
 
-<!-- Deployment map: book page 15; image to be added. -->
-
-![Confrontation](../media/matched_play_guide/confrontation.jpg)
+![](../media/matched_play_guide/confrontation.jpg){ width=1095 height=1049 }
 
 #### Strengthened Flank
 
-<!-- Deployment map: book page 15; image to be added. -->
-
-![Strengthened Flank](../media/matched_play_guide/strengthened_flank.jpg)
+![](../media/matched_play_guide/strengthened_flank.jpg){ width=1096 height=1057 }
 
 ## Matched Play Objectives
 

@@ -1,3 +1,5 @@
+(see Matched Play Objectives and Deployment Maps, [pages 12-23 of the *Matched Play Guide*](../matched_play_guide/organised_play.md#matched-play-objectives-and-deployment-maps))
+
 Meeting Engagement is the standard Matched Play mission for Adeptus Titanicus. The players will decide a Battle level and plan their battlegroups accordingly (or, alternatively, they could decide a Battle level based around the size of the battlegroups they have brought). The deployment method and objectives will vary each time the mission is played, and players can use a number of Stratagems to gain an edge over their opponent.
 
 The first step in fighting a Meeting Engagement is deciding the Battle level, which will determine the size of the battle, the number of Stratagem points available to each player and how long the battle will last (roughly), providing that it is between two players who have a good knowledge of the rules.
@@ -97,7 +99,7 @@ Following the rules described for the chosen deployment method, both battlegroup
 
 ## Lines of Battle
 
-![](../media/missions/lines_of_battle.jpg)
+![](../media/missions/lines_of_battle.jpg){ width=725 height=717 }
 
 The players roll off, with the winner deciding if they will seize command of the battlefield or grant it to their opponent.
 
@@ -109,7 +111,7 @@ In the Strategy phase of the first round, the player who was last to finish sett
 
 ## Stand-Off
 
-![](../media/missions/stand_off.jpg)
+![](../media/missions/stand_off.jpg){ width=776 height=717 }
 
 The players roll off, with the winner deciding if they will seize command of the battlefield or grant it to their opponent.
 
@@ -119,7 +121,7 @@ Then, the player with command of the battlefield sets up half of their units (ro
 
 ## Chance Engagement
 
-![](../media/missions/chance_engagement.jpg)
+![](../media/missions/chance_engagement.jpg){ width=726 height=717 }
 
 The players roll off, and the winner chooses to either seize command of the battlefield or grant it to their opponent. The battlefield contains two 6" deep areas, each of which is divided into four sectors, as shown on the map. The player with command of the battlefield takes one area as their deployment zone, and their opponent takes the other.
 
@@ -129,7 +131,7 @@ In the Strategy phase of the first battle round, the player who was last to fini
 
 ## Close Quarters
 
-![](../media/missions/close_quarters.jpg)
+![](../media/missions/close_quarters.jpg){ width=782 height=710 }
 
 The players roll off, with the winner deciding if they will seize command of the battlefield or grant it to their opponent.
 

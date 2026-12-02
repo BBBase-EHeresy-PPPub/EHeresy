@@ -34,7 +34,7 @@ The battle lasts for five rounds, after which either the House Vornherr player h
 
 At the end of the battle, calculate which player controls each section of the central control station area. Whoever controls the most sections claims victory. If both players control the same amount of sections, the game is a draw.
 
-![](../media/missions/the_battle_for_ryza_secundus.jpg)
+![](../media/missions/the_battle_for_ryza_secundus.jpg){ width=634 height=632 }
 
 ---
 
@@ -78,7 +78,7 @@ At the end of the battle, calculate the total points value of Legio Honorum Tita
 
 If the battle ends because all of the House Ioeden's units have been destroyed, the Legio Honorum player needs only have 25% of their total starting Battle Rating within 12" of the escape route board edge to claim victory.
 
-![](../media/missions/the_treachery_of_house_ioeden.jpg)
+![](../media/missions/the_treachery_of_house_ioeden.jpg){ width=973 height=673 }
 
 ---
 
@@ -126,7 +126,7 @@ The battle lasts for six turns, after which either Legio Vulturum has destroyed 
 
 At the end of the battle, if both Repair Cradles have been destroyed, the Legio Vulturum player claims victory. If one Repair Cradle has been destroyed and the other has 4 or fewer Structure points remaining, the game is a draw. Otherwise, the Legio Crucius player claims victory.
 
-![](../media/missions/a_road_less_travelled.jpg)
+![](../media/missions/a_road_less_travelled.jpg){ width=824 height=707 }
 
 ---
 
@@ -168,7 +168,7 @@ The battle lasts for seven rounds, after which either Legio Crucius still stands
 
 At the end of the battle, if all Legio Crucius units are destroyed the Traitor player claims victory. Otherwise, the Legio Crucius player claims victory.
 
-![](../media/missions/death_of_salvation.jpg)
+![](../media/missions/death_of_salvation.jpg){ width=511 height=840 }
 
 ---
 
@@ -208,7 +208,7 @@ The battle lasts for six rounds, after which either Legio Osedax has broken thro
 
 At the end of the battle, if any Loyalist Titan has moved off the battlefield, the Loyalist player claims victory. Otherwise, the Traitor player claims victory.
 
-![](../media/missions/honour_and_glory.jpg)
+![](../media/missions/honour_and_glory.jpg){ width=689 height=664 }
 
 ---
 
@@ -246,4 +246,4 @@ The battle lasts for six turns, after which one side will have emerged victoriou
 
 At the end of the battle, total up the amount of points each player has remaining on the battlefield. Structurally Compromised units or Banners below half strength give half their points. The side with the most points remaining claims victory. If both players have the same number of points remaining, the game is a draw.
 
-![](../media/missions/conveyance_terminus_nine_omega.jpg)
+![](../media/missions/conveyance_terminus_nine_omega.jpg){ width=653 height=928 }

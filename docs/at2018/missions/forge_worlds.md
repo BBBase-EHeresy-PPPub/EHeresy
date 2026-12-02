@@ -26,7 +26,7 @@ At the end of the battle, each player calculates the total points value of enemy
 
 The player who has destroyed the highest total amount of points claims victory. If both players have destroyed the same total amount of points, the game is a draw instead.
 
-![](../media/missions/forge_world_tunnel_war.jpg)
+![](../media/missions/forge_world_tunnel_war.jpg){ width=696 height=578 }
 
 ---
 
@@ -54,7 +54,7 @@ At the end of the battle, each player calculates the total Scale of their units 
 
 The player who controls the most research facilities claims victory. If both players control the same number of research facilities, the game is a draw.
 
-![](../media/missions/forge_world_research_station.jpg)
+![](../media/missions/forge_world_research_station.jpg){ width=688 height=579 }
 
 ---
 
@@ -87,7 +87,7 @@ The defender deploys their forces anywhere within their deployment zone. The att
 
 If at any point the Hell Forge is destroyed, the battle ends. At the end of the battle, if the Hell Forge has been destroyed the attacker claims victory. Otherwise, the defender claims victory.
 
-![](../media/missions/forge_world_hell_forge.jpg)
+![](../media/missions/forge_world_hell_forge.jpg){ width=694 height=614 }
 
 ---
 
@@ -119,7 +119,7 @@ At the end of the battle, the attacker calculates the total points value of enem
 
 If the attacker has a greater total Scale than the defender in the defender's deployment zone but has not destroyed 50% of the total points value, the game is a draw. Otherwise, the defender claims victory.
 
-![](../media/missions/forge_world_forge_fane.jpg)
+![](../media/missions/forge_world_forge_fane.jpg){ width=578 height=577 }
 
 ---
 
@@ -147,4 +147,4 @@ The defender places a 60mm round base (or appropriate model) upon the road to re
 
 The battle lasts for seven rounds. If the convoy escapes, the defender is victorious. Otherwise, the attacker is victorious.
 
-![](../media/missions/forge_world_convoy_assault.jpg)
+![](../media/missions/forge_world_convoy_assault.jpg){ width=695 height=578 }

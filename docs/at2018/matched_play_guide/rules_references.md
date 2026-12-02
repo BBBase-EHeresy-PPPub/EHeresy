@@ -286,7 +286,7 @@ If a Knight Banner is hit by a weapon with the [Warp] trait, a roll of a 1 cause
 
 #### Emergency Repairs
 
-![Emergency Repairs order](../media/matched_play_guide/emergency_repairs.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/emergency_repairs.jpg){ width=127 height=127 }
 
 *The Princeps grants the Titan's servitor clades priority access to weapons and motive systems, allowing them to redouble their efforts.*
 
@@ -294,7 +294,7 @@ As soon as an [Emergency Repairs] order is issued, make a Repair roll for the un
 
 #### First Fire
 
-![First Fire order](../media/matched_play_guide/first_fire.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/first_fire.jpg){ width=127 height=127 }
 
 *Locking its stabilisers and disengaging motive power, the Titan brings one of its mighty weapons to bear.*
 
@@ -302,7 +302,7 @@ When a unit acting under [First Fire] orders is activated in the Movement phase,
 
 #### Charge
 
-![Charge order](../media/matched_play_guide/charge.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/charge.jpg){ width=127 height=127 }
 
 *The crew brace themselves for impact as the Titan lunges forward, seeking to engage the foe at close quarters.*
 
@@ -310,7 +310,7 @@ In the Movement phase, a unit acting under [Charge] orders can only move within 
 
 #### Split Fire
 
-![Split Fire order](../media/matched_play_guide/split_fire.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/split_fire.jpg){ width=127 height=127 }
 
 *Sighting multiple threats within range, the Princeps takes direct command of the weapon systems and designates separate targets for each.*
 
@@ -318,7 +318,7 @@ A unit acting under [Split Fire] orders cannot make any turns in the Movement ph
 
 #### Full Stride
 
-![Full Stride order](../media/matched_play_guide/full_stride.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/full_stride.jpg){ width=127 height=127 }
 
 *The Princeps locks down armaments and calls for striding speed, intending to cover more ground or outmanoeuvre the enemy.*
 
@@ -326,7 +326,7 @@ A unit acting under [Full Stride] orders cannot attack in the Combat phase. Inst
 
 #### Shutdown
 
-![Shutdown order](../media/matched_play_guide/shutdown.jpg){ width=127 height=127 }
+![](../media/matched_play_guide/shutdown.jpg){ width=127 height=127 }
 
 *Knowing full well that it will leave them open to attack, the Princeps gives the order to shut down the plasma reactor in a last ditch attempt to prevent a critical overheat.*
 

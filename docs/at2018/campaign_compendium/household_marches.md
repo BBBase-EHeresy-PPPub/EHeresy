@@ -34,7 +34,7 @@ Players should record the details of their Household on a Household roster, whic
 
 #### Banner Command Terminals
 
-![Questoris Support Banner Command Terminal](../media/rulebook/banner_command_terminals.jpg){ width=611 height=558 }
+![](../media/rulebook/banner_command_terminals.jpg){ width=611 height=558 }
 
 Each Banner has a Command Terminal, in the same way as a Titan. Most of the information on the Command Terminal will be familiar (Class, Scale, Order space, Characteristics, and so on), but as Knights are much smaller than Titans, they do not have multiple Hit locations. Instead, they have a single Damage table and Structure Points Status track. As such, it is never necessary to roll the Location dice when attacking a Banner. Also, instead of void shields, Knights have ion shields, which are described on [page 177](#ion-shields) and summarised on their Command Terminal. Note that Knights do not have plasma reactors, so can never make Reactor rolls.
 

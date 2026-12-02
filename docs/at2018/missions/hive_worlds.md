@@ -18,7 +18,7 @@ At the end of the battle divide the battlefield into four equal sections (i.e., 
 
 The player who controls the most battlefield sections at the end of the battle claims victory. If both players control an equal amount of battlefield sections, the battle is a draw.
 
-![](../media/missions/hive_world_spearpoint.jpg)
+![](../media/missions/hive_world_spearpoint.jpg){ width=636 height=578 }
 
 ---
 
@@ -44,7 +44,7 @@ The attacker deploys their forces anywhere within their deployment zone. The def
 
 At the end of the battle, calculate the total points value of all of the defender's units that have escaped. If that total points value of units that have escaped is at least 40% of the total points value of the defender's starting units, the defender claims victory. Otherwise, the attacker is victorious.
 
-![](../media/missions/hive_world_breakout.jpg)
+![](../media/missions/hive_world_breakout.jpg){ width=671 height=578 }
 
 ---
 
@@ -74,7 +74,7 @@ The defender deploys their forces anywhere within their deployment zone. The att
 
 At the end of the battle, both players calculate the total Scale of their units within the defender's deployment zone. The player with the greatest total Scale in the defender's deployment zone claims victory. If both players have the same total Scale, the game is a draw.
 
-![](../media/missions/hive_world_siege.jpg)
+![](../media/missions/hive_world_siege.jpg){ width=694 height=578 }
 
 ---
 
@@ -98,7 +98,7 @@ At the end of the battle, each player calculates the total points value of enemy
 
 The player who has destroyed the highest total amount of points claims victory. If both players have destroyed the same total amount of points, the game is a draw instead.
 
-![](../media/missions/hive_world_crossroads.jpg)
+![](../media/missions/hive_world_crossroads.jpg){ width=636 height=578 }
 
 ---
 
@@ -128,4 +128,4 @@ At the end of the battle, each player calculates the total points value of enemy
 
 The player who has destroyed the highest total amount of points claims victory. If both players have destroyed the same total amount of points, the game is a draw instead.
 
-![](../media/missions/hive_world_no_mans_land.jpg)
+![](../media/missions/hive_world_no_mans_land.jpg){ width=697 height=579 }

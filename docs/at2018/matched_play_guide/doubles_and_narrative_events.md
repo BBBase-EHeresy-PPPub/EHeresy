@@ -50,27 +50,19 @@ In Doubles events the winner is decided as a team, meaning the highest ranked Do
 
 ### Reinforce the Vanguard
 
-<!-- Deployment map: book page 32; image to be added. -->
-
-![Reinforce the Vanguard](../media/matched_play_guide/reinforce_the_vanguard.jpg)
+![](../media/matched_play_guide/reinforce_the_vanguard.jpg){ width=933 height=1005 }
 
 ### Anchored Centre
 
-<!-- Deployment map: book page 32; image to be added. -->
-
-![Anchored Centre](../media/matched_play_guide/anchored_centre.jpg)
+![](../media/matched_play_guide/anchored_centre.jpg){ width=933 height=1063 }
 
 ### Flank Engagement
 
-<!-- Deployment map: book page 33; image to be added. -->
-
-![Flank Engagement](../media/matched_play_guide/flank_engagement.jpg)
+![](../media/matched_play_guide/flank_engagement.jpg){ width=1016 height=1072 }
 
 ### Probing Assault
 
-<!-- Deployment map: book page 33; image to be added. -->
-
-![Probing Assault](../media/matched_play_guide/probing_assault.jpg)
+![](../media/matched_play_guide/probing_assault.jpg){ width=924 height=1070 }
 
 ## Narrative Events
 

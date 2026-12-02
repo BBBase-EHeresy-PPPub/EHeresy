@@ -38,7 +38,7 @@ The battle lasts for five rounds, after which either the Legio Atarus player has
 
 At the end of the battle, if less than 33% of the total points value of the Legio Atarus force remains on the battlefield, the Legio Kulisaetai player is victorious. Otherwise, the Legio Atarus player is victorious.
 
-![](../media/missions/assault_upon_findari_prime.jpg)
+![](../media/missions/assault_upon_findari_prime.jpg){ width=638 height=631 }
 
 ---
 
@@ -80,7 +80,7 @@ The battle lasts for six rounds, after which the Legio Astraman player has broke
 
 At the end of the battle, if the Legio Astraman player has captured three of the Traitors' siege lines, or two of the Traitors' siege lines and destroyed over 50% of the Legio Kulisaetai player's starting points value, they are victorious. Otherwise, the Legio Kulisaetai player is victorious.
 
-![](../media/missions/the_relief_of_xiloci_ii.jpg)
+![](../media/missions/the_relief_of_xiloci_ii.jpg){ width=614 height=631 }
 
 ---
 
@@ -132,7 +132,7 @@ The battle lasts until one or more players have no units on the battlefield.
 
 At the end of the battle, the player who still has units remaining on the battlefield is victorious. If neither player has units remaining on the battlefield, the game is a draw.
 
-![](../media/missions/the_burning_of_malhanr.jpg)
+![](../media/missions/the_burning_of_malhanr.jpg){ width=691 height=634 }
 
 ---
 
@@ -170,4 +170,4 @@ The battle lasts for six rounds, after which the last resistance upon Urdesh has
 
 At the end of the battle, if all of the Legio Damicium player's units have been destroyed, the Loyalist player is victorious. If one or more Legio Damicium units remain on the battlefield but their total points value is less than 33% of the Legio Damicium force's starting points value, the game is a draw. Otherwise, the Legio Damicium player is victorious.
 
-![](../media/missions/the_censure_of_urdesh.jpg)
+![](../media/missions/the_censure_of_urdesh.jpg){ width=642 height=629 }

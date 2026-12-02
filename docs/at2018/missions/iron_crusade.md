@@ -40,7 +40,7 @@ The battle lasts for seven rounds, after which either the Legio Praesagius force
 
 At the end of the battle, if less than 25% of the total points value of the Legio Praesagius force remains on the battlefield, the game is a draw. If all the Legio Praesagius Titans have been destroyed, the Legio Suturvora player is victorious. Otherwise, the Legio Praesagius player is victorious.
 
-![](../media/missions/betrayal_at_ithraca.jpg)
+![](../media/missions/betrayal_at_ithraca.jpg){ width=971 height=664 }
 
 ---
 
@@ -80,7 +80,7 @@ The battle lasts for five rounds, as both sides tear each other apart in an effo
 
 At the end of the battle, both players total up the points value of enemy units they have destroyed. If either player has destroyed 500 points more than their opponent, they are victorious. Otherwise, the battle is a draw.
 
-![](../media/missions/a_midnight_realm.jpg)
+![](../media/missions/a_midnight_realm.jpg){ width=681 height=665 }
 
 ---
 
@@ -130,7 +130,7 @@ The battle lasts for six rounds, after which the Loyalists make their escape, wh
 
 At the start of the battle, both players should nominate one of their Princeps Seniores to be the battlegroup's leader. Both players are attempting to destroy their opponent's battlegroup leader. At the end of the battle, both players total up the points value of every enemy unit they have destroyed. If either player has destroyed 500 points more than their opponent, they are victorious. Otherwise, the battle is a draw. For the purpose of calculating points, the battlegroup's leader counts as twice their points value if destroyed.
 
-![](../media/missions/ambush_on_espandor.jpg)
+![](../media/missions/ambush_on_espandor.jpg){ width=682 height=664 }
 
 ---
 
@@ -170,7 +170,7 @@ The battle lasts for six rounds, after which either the forces of Legio Mordaxis
 
 At the end of the battle, calculate the total Scale of both player's units within 12" of the Atoll battlefield edge. If the Legio Lysanda player has at least double the Total Scale as the Legio Mordaxis player's Total Scale, they are victorious. Otherwise the Legio Mordaxis player is victorious. The Legio Mordaxis player is also victorious if all of the Legio Lysanda units are destroyed at any point.
 
-![](../media/missions/dark_waters.jpg)
+![](../media/missions/dark_waters.jpg){ width=681 height=665 }
 
 ---
 
@@ -217,4 +217,4 @@ The battle lasts for five rounds, after which either the Loyalists have destroye
 
 At the end of the battle, if the Loyalist player has destroyed the forge-fane they claim victory. Otherwise, the Traitor player claims victory.
 
-![](../media/missions/confrontation_on_drooth_ii.jpg)
+![](../media/missions/confrontation_on_drooth_ii.jpg){ width=676 height=617 }

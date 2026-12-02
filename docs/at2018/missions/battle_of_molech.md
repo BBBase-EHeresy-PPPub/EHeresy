@@ -40,7 +40,7 @@ The House Donar player scores Victory points equal to the Scale of each Legio Mo
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/balmorns_charge.jpg)
+![](../media/missions/balmorns_charge.jpg){ width=678 height=678 }
 
 ---
 
@@ -94,7 +94,7 @@ The Legio Fortidus player scores Victory points equal to the Scale of each Trait
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/fortidus_last_stand.jpg)
+![](../media/missions/fortidus_last_stand.jpg){ width=623 height=677 }
 
 ---
 
@@ -140,7 +140,7 @@ The Legio Crucius player scores Victory points equal to the Scale of each Legio 
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/fires_from_heaven.jpg)
+![](../media/missions/fires_from_heaven.jpg){ width=635 height=630 }
 
 ---
 
@@ -184,7 +184,7 @@ The Loyalist player scores Victory points equal to the Scale of each Traitor Tit
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/into_the_wolfs_jaws.jpg)
+![](../media/missions/into_the_wolfs_jaws.jpg){ width=971 height=680 }
 
 ---
 
@@ -224,7 +224,7 @@ The battle lasts for five rounds, after which the Traitors have forced their way
 
 At the end of the battle, both sides score Victory points equal to the Scale of each Titan within 12" of the marker. The player who scores the most Victory points claims victory. If both sides scored the same number of Victory points, the victor is determined by the side that destroyed the most enemy Titans. If both sides destroyed the same number of enemy Titans, the game is a draw.
 
-![](../media/missions/death_of_a_god.jpg)
+![](../media/missions/death_of_a_god.jpg){ width=635 height=627 }
 
 ---
 
@@ -268,4 +268,4 @@ At the end of the battle, both players score Victory points equal to the Scale o
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/devines_final_betrayal.jpg)
+![](../media/missions/devines_final_betrayal.jpg){ width=689 height=630 }

@@ -58,7 +58,7 @@ In the End phase of the first round, roll a D6. The marker that has the matching
 
 Repeat this in subsequent rounds, but roll a number of D6 equal to the round number to see which faultlines erupt. For example, in round three, roll 3D6. If a faultline erupts more than once in a round, models caught in the magma flow suffer an additional D6 Strength 8 hits for each additional eruption.
 
-![](../media/missions/the_martian_schism.jpg)
+![](../media/missions/the_martian_schism.jpg){ width=1117 height=741 }
 
 ---
 
@@ -118,7 +118,7 @@ At the end of the battle, each player scores Victory points equal to the Scale o
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/the_betrayal_at_calth.jpg)
+![](../media/missions/the_betrayal_at_calth.jpg){ width=1470 height=765 }
 
 ---
 
@@ -162,7 +162,7 @@ The battle lasts for six rounds or until one player has no units left on the bat
 
 If, by the end of the battle, all of the Loyalist units (not counting any Traitors) have been destroyed, the Traitor player wins. If the Loyalist player only has units remaining which are Structurally Compromised, or (in the case of Knight Banners) have fewer than half their starting models, the battle is a draw. Otherwise, the Loyalist player wins.
 
-![](../media/missions/the_battle_of_molech.jpg)
+![](../media/missions/the_battle_of_molech.jpg){ width=1416 height=1026 }
 
 ---
 
@@ -228,7 +228,7 @@ At the end of the battle, each player scores Victory points equal to the Scale o
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/the_scouring_of_tralsak.jpg)
+![](../media/missions/the_scouring_of_tralsak.jpg){ width=770 height=707 }
 
 ---
 
@@ -278,7 +278,7 @@ The battle lasts for six rounds. If all of the units controlled by one player ar
 
 At the end of the battle, the Legio Mortis player is victorious if all of the buildings have been dominated. Otherwise, roll a D6 at the end of the battle. If the result is equal to or lower than the number of buildings that have been dominated, the battle results in a draw; if it is higher, the Legio Defensor player is victorious.
 
-![](../media/missions/the_tarren_suppression.jpg)
+![](../media/missions/the_tarren_suppression.jpg){ width=1068 height=720 }
 
 ---
 
@@ -326,4 +326,4 @@ The Legio Astorum player scores Victory points equal to the Scale of each destro
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/the_battle_of_nyrcon.jpg)
+![](../media/missions/the_battle_of_nyrcon.jpg){ width=1404 height=757 }

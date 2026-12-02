@@ -22,7 +22,7 @@ The battle lasts for six rounds. At the end of the battle, both players should c
 
 The player with the highest total Scale within the defender's deployment zone claims victory. If both players have the same total Scale, the battle is a draw.
 
-![](../media/missions/death_world_stronghold.jpg)
+![](../media/missions/death_world_stronghold.jpg){ width=785 height=651 }
 
 ---
 
@@ -50,7 +50,7 @@ At the end of the battle, both players calculate the total points value of their
 
 The player with the highest total points value in the defender's deployment zone is victorious. If both players have the same total points value, the game is a draw.
 
-![](../media/missions/death_world_precipice.jpg)
+![](../media/missions/death_world_precipice.jpg){ width=783 height=648 }
 
 ---
 
@@ -80,7 +80,7 @@ At the end of the battle, each player calculates the total points value of enemy
 
 The player who has destroyed the highest total amount of points claims victory. If both players have destroyed the same total amount of points, the game is a draw instead.
 
-![](../media/missions/death_world_beast_nest.jpg)
+![](../media/missions/death_world_beast_nest.jpg){ width=698 height=577 }
 
 ---
 
@@ -112,7 +112,7 @@ At the end of the battle, each player calculates the total points value of enemy
 
 The player who has destroyed the highest total amount of points claims victory. If both players have destroyed the same total amount of points, the game is a draw instead.
 
-![](../media/missions/death_world_frozen_wasteland.jpg)
+![](../media/missions/death_world_frozen_wasteland.jpg){ width=698 height=578 }
 
 ---
 
@@ -142,4 +142,4 @@ The defender is attempting to hold out against the overwhelming forces of the at
 
 If at least 66% of the total points value of the defender's battlegroup has been destroyed, the attacker claims victory. Otherwise, the defender claims victory.
 
-![](../media/missions/death_world_blistering_sands.jpg)
+![](../media/missions/death_world_blistering_sands.jpg){ width=577 height=579 }

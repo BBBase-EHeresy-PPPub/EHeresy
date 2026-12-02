@@ -40,45 +40,11 @@ The player who scores the most Victory points claims victory.
 >
 > *During the Strategy phase, the First Player should roll 2D10. For the duration of the round, the number rolled, plus a unit's Scale, is the distance at which it can be targeted with ranged attacks. For example, if the 2D10 roll resulted in a total of 9, then a Warlord Titan, with a Scale of 10, could be targeted up to 19" away.*
 
-![](../media/missions/hammer_of_the_legio.jpg)
+![](../media/missions/hammer_of_the_legio.jpg){ width=676 height=658 }
 
 ---
 
 ## Second Battle of Nyrcon City: Holding the Line
-
-+++RANGE 1200 METRES AND CLOSING+++
-
-Traverse right five-five degrees,
-lock spinward gyro-cores, open autoloader feeds!
-
-+++RANGE 1000 METRES AND CLOSING+++
-
-Target the leader; I want the first shell
-right between that Traitor's eyes!
-
-+++RANGE 700 METRES AND CLOSING+++
-
-Hit! Direct Hit... no damage! Fire
-Free! Repeat - Fire Free!
-
-+++RANGE 500 METRES AND CLOSING+++
-
-Watch that incoming! Verdius is down!
-Cover his arcs - they can't reach the wall!
-
-+++RANGE 300 METRES AND CLOSING+++
-
-Get the gatling blaster back on-line, all power to the
-void shields, we can't take another hit like that!
-
-+++RANGE 100 METRES AND CLΩΣßØ+++
-
-Vent! Vent! Vent or we're de-
-
-END OF LOG
-
-*Terminus Log Scion of Terra Legio Astorum Reaver Titan,*
-*recovered M32, Ruins of Nyrcon*
 
 **Battlegroups**
 
@@ -120,7 +86,7 @@ The Loyalist player scores Victory points equal to the Scale of each Traitor uni
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/second_battle_of_nyrcon_city.jpg)
+![](../media/missions/second_battle_of_nyrcon_city.jpg){ width=927 height=670 }
 
 **Trenchworks**
 
@@ -170,7 +136,7 @@ In each End phase, the Loyalist player scores Victory points equal to the Scale 
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/on_the_edge_of_the_void.jpg)
+![](../media/missions/on_the_edge_of_the_void.jpg){ width=630 height=624 }
 
 ---
 
@@ -218,7 +184,7 @@ In addition, the Loyalist player scores Victory points equal to the Scale of eac
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/the_titandeath.jpg)
+![](../media/missions/the_titandeath.jpg){ width=927 height=672 }
 
 ---
 
@@ -271,7 +237,7 @@ The Loyalist player scores Victory points equal to the Scale of each Traitor uni
 
 The player who scores the most Victory points claims victory.
 
-![](../media/missions/a_hole_in_the_sky.jpg)
+![](../media/missions/a_hole_in_the_sky.jpg){ width=677 height=670 }
 
 ---
 
@@ -319,4 +285,4 @@ The player who scores the most Victory points claims victory.
 
 > **Designer's Note: A Scream into the Void** *The constant psychic screaming from the Diviner's Needle saturates the mountain top, clouding the minds of Princeps and making machine spirits restless. If both players feel like making this mission more challenging, they can use the rules for A Scream into the Void. This has the effect that Princeps find it more difficult to convey their orders and must roll two dice when making Command checks and choose the lower of the two results. In addition, machine spirits are more prone to rages. When rolling the Reactor dice, the blank side counts as the Awaken Machine Spirit symbol and risks awaking the machine spirit.*
 
-![](../media/missions/the_needle_breaks.jpg)
+![](../media/missions/the_needle_breaks.jpg){ width=629 height=624 }

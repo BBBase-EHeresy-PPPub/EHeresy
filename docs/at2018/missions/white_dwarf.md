@@ -34,7 +34,7 @@ The battle lasts for five rounds, after which one side will have emerged victori
 
 At the end of the battle, both players score a number of Victory points equal to the points value of each enemy Titan that has been destroyed; units that are Structurally Compromised award half their total points value (rounding down). The player who scores the most Victory points claims victory.
 
-![](../media/missions/the_invasion_of_paramar_v.jpg)
+![](../media/missions/the_invasion_of_paramar_v.jpg){ width=887 height=953 }
 
 ---
 
@@ -74,7 +74,7 @@ The battle lasts for five rounds, after which the Warp Runners have either decim
 
 At the end of the battle, calculate the total number of points of Legio Fureans Titans that have been destroyed, counting units that have been Structurally Compromised as half their points (rounding down). If the total is equal to or greater than 65% of the Legio Fureans' starting Battle Rating, the Legio Astorum player is victorious. Otherwise, the Legio Fureans player is victorious.
 
-![](../media/missions/scouring_of_the_ollanz_cluster.jpg)
+![](../media/missions/scouring_of_the_ollanz_cluster.jpg){ width=1331 height=952 }
 
 ---
 
@@ -110,7 +110,7 @@ At the end of the battle, both players calculate their Victory points (VPs). Pla
 
 The player with the most Victory points is victorious. If both players have the same number of VPs, the battle is a draw.
 
-![](../media/missions/the_red_planet_aflame.jpg)
+![](../media/missions/the_red_planet_aflame.jpg){ width=932 height=902 }
 
 ---
 
@@ -163,7 +163,7 @@ At the end of the battle, if less than half of the Loyalists' Warmaster Titans h
 
 *When playing in this way, it is worth keeping track of secondary victory conditions for added fun and bragging rights. Loyalist players should keep a running total of engine kills each Warmaster Titan makes during the battle, while Traitor players should track how many Warmaster Titans each separate battlegroup destroys. The Loyalist winner is the player who controls the Warmaster Titan that scored the greatest number of engine kills, and the Traitor winner is the player who controls the battlegroup that felled the most Warmaster Titans.*
 
-![](../media/missions/the_siege_of_travoanor.jpg)
+![](../media/missions/the_siege_of_travoanor.jpg){ width=962 height=644 }
 
 ---
 
