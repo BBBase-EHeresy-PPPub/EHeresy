@@ -64,7 +64,7 @@ During the phase, the players take turns activating a unit and moving it, starti
 
 Titans are powered by massive, unstable plasma reactors. Mechanicum law dictates that a Titan's reactors should never be pushed beyond its safe operating limits, but in the heat of battle, crews are often willing to transgress this.
 
-If the rules instruct a player to push a Titan's reactor, its Reactor Status marker is advanced by one hole. If the Status marker is in a hole with an orange or red indicator during the Damage Control phase, there is a chance it will cause an overload (see [page 43](../matched_play_guide/rules_references.md#reactor-overload-table)). If a Titan's Reactor Status marker is already in the last hole on the track, it cannot be voluntarily pushed. If a game effect causes the Reactor level to advance while it is in the last hole, the Titan suffers a Strength 9 hit to its Body, bypassing void shields.
+If the rules instruct a player to push a Titan's reactor, its Reactor Status marker is advanced by one hole. If the Status marker is in a hole with an orange or red indicator during the Damage Control phase, there is a chance it will cause an overload (see [page 43](advanced_rules.md#reactor-overload-table)). If a Titan's Reactor Status marker is already in the last hole on the track, it cannot be voluntarily pushed. If a game effect causes the Reactor level to advance while it is in the last hole, the Titan suffers a Strength 9 hit to its Body, bypassing void shields.
 
 The reactor can be pushed multiple times in the same turn, either for the same bonus effect or for different ones.
 
@@ -126,7 +126,7 @@ During the phase, the players take turns activating a unit and checking for reac
 
 If a Titan's Reactor Status marker is in a hole with an orange or red indicator when it is activated in this phase, it is at risk of a reactor overload. In the Basic Rules, the Titan will suffer a Strength 7 hit to the Body location if the marker is in an orange hole, or a Strength 10 hit to the Body location if the marker is in a red hole. These hits bypass void shields.
 
-If the Advanced Rules are being used, the Titan does not suffer the hit. Instead, roll on the Reactor Overload table as described on [page 43](../matched_play_guide/rules_references.md#reactor-overload-table).
+If the Advanced Rules are being used, the Titan does not suffer the hit. Instead, roll on the Reactor Overload table as described on [page 43](advanced_rules.md#reactor-overload-table).
 
 ### Make Repair Rolls
 
@@ -263,7 +263,7 @@ Targeted Attacks cannot be made for attacks that can potentially hit more than o
 
 ### Critical Damage
 
-Each of a Titan's locations has a Critical Damage track made up of three numbered holes, arranged in a triangle. The first time a Titan suffers Critical Damage, place a Status marker in the first (yellow) hole. If it suffers Critical Damage again, move the marker to the middle (orange) hole. If it suffers Critical Damage a third time, move the marker to the last (red) hole. If a location suffers Critical Damage while a Status marker is in the red Critical Damage hole, the Titan suffers Catastrophic Damage instead (see [page 36](../matched_play_guide/rules_references.md#catastrophic-damage-table)).
+Each of a Titan's locations has a Critical Damage track made up of three numbered holes, arranged in a triangle. The first time a Titan suffers Critical Damage, place a Status marker in the first (yellow) hole. If it suffers Critical Damage again, move the marker to the middle (orange) hole. If it suffers Critical Damage a third time, move the marker to the last (red) hole. If a location suffers Critical Damage while a Status marker is in the red Critical Damage hole, the Titan suffers Catastrophic Damage instead (see [page 36](#catastrophic-damage)).
 
 Each hole on the Critical Damage track has one or more damage effects, which are detailed as follows. While a hole has a Status marker within it, all of its damage effects apply.
 
@@ -299,7 +299,7 @@ If the attacking weapon has no line of sight to the chosen weapon, roll again to
 
 ### Catastrophic Damage
 
-Though many refuse to believe it, even a god-engine is not invincible. When a Titan receives enough Critical Damage, it will suffer Catastrophic Damage - roll a D10 on the [table below](../matched_play_guide/rules_references.md#catastrophic-damage-table). If the Titan's Reactor Status marker is in a hole with an orange indicator, add 1 to the result. If it is in a hole with a red indicator, add 3 to the result.
+Though many refuse to believe it, even a god-engine is not invincible. When a Titan receives enough Critical Damage, it will suffer Catastrophic Damage - roll a D10 on the [table below](#catastrophic-damage). If the Titan's Reactor Status marker is in a hole with an orange indicator, add 1 to the result. If it is in a hole with a red indicator, add 3 to the result.
 
 **Catastrophic Damage Table**
 

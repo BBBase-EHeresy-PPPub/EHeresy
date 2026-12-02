@@ -125,7 +125,7 @@ The player who scores the most Victory points claims victory.
 **Trenchworks**
 
 | Ballistic Skill/Weapon Skill | Firing Arc | Range (S) | Range (L) | Accuracy (S) | Accuracy (L) | Dice | Strength | Traits |
-|---|---|---:|---|---:|---|---:|---|---|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
 | 4+ | 360° | 6" | 12" | +1 | - | 4 | 5 | - |
 
 ---
@@ -243,7 +243,7 @@ Both players have 4 points to spend on any Stratagems they wish (see [page 64](.
     **Storm Table**
 
     | Storm Tokens | Effect |
-    |---|---|
+    |:---:|:---|
     | 1 | **Getting Darker:** *The air is thickening, reducing visibility to a few thousand metres.* Reduce the range of all weapons by 6", unless their range is already 6" or less. |
     | 2 | **Acid Rains:** *Heavy caustic rain pelts the battlefield.* When a Titan activates, it must immediately make a Void Shield save as if it had taken a single hit. If the Titan does not have functioning void shields, it loses 1 Structure point on a randomly determined location - note that this may disable weapons or cause Critical Damage. Knight Banners are affected in the same manner as Titans, though may make Ion Shield saves against Acid Rains, counting the rain as having a Strength of 8. |
     | 3 | **Toxic Fog:** *Banks of toxic fog roll across the battlefield.* In the Stratagem phase, each player, starting with the First Player, places three markers anywhere on the battlefield at least 12" from an already placed marker. Roll a Scatter dice for each marker. If Hit is rolled, leave it in place. Otherwise, move it D10" in the direction indicated and then place a 5" Blast marker centred on the marker. Units touched by the marker immediately suffer the effects of Acid Rain as detailed above. These markers remain in place for the remainder of the round and completely block line of sight drawn through them. |

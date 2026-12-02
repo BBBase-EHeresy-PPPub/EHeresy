@@ -1,66 +1,68 @@
-## Card Draw
+## How to Use the Open Engine War Cards
+
+**Card Draw**
 
 Divide the cards into separate decks (Deployment Maps, Primary Objectives, Secondary Objectives, Planetary Effects, and Battlefield Effects).
 
 Shuffle each pile and draw a single card from the Deployment Maps, Primary Objectives, Planetary Effects and Battlefield Effects. Each player then draws two Secondary Objective cards and chooses one of the two as their own.
 
-## Deployment Maps
+**Deployment Maps**
 
 Deployment Maps detail where players deploy their battlegroups on the battlefield. Players roll-off to determine who has control of the battlefield, with this player choosing one of the two shaded deployment zones to be their deployment zone. Each deployment map has a portion of the battlefield's edge highlighted in blue or green which represents the player's respective battlefield edge. Whichever player controls a deployment zone also controls the adjacent board edge.
 
-## Primary Objective Cards
+**Primary Objective Cards**
 
 Primary Objective cards detail the victory conditions for the game. Before battlegroups are deployed, place any Objective tokens as detailed on the Primary Objective card. Objective tokens should be represented by a token or base 32mm in diameter.
 
-## Secondary Objective Cards
+**Secondary Objective Cards**
 
 Secondary Objective cards represent the individual goals of each battlegroup. Both players reveal their Secondary Objectives at the same time. Some Secondary Objectives require a player to note down a unit or objective in secret. In these instances the Secondary Objective is revealed but not the specific target.
 
-## Planetary Cards
+**Planetary Cards**
 
 Planetary cards represent the diversity of worlds throughout the galaxy and the unique challenges they present. Some Planetary cards affect the way terrain is deployed and so a Planetary card should be drawn before the battlefield is set up.
 
-## Battlefield Effects
+**Battlefield Effects**
 
 Battlefield effects represent the unique challenges offered by the countless different battlefields fought upon by the Titan Legions. Each battlefield effect is a special rule that affects each player equally, forcing battlegroups to adapt their tactics in order to secure victory.
 
 ## Deployment Maps
 
-### Chance Engagement
+- ### Chance Engagement
 
-![Chance Engagement](../media/missions/deployment_maps_chance_engagement.png){ width=538 height=803 }
+    [![Chance Engagement](../media/missions/deployment_maps_chance_engagement.png)](../media/missions/deployment_maps_chance_engagement.png)
 
-### Confrontation
+- ### Confrontation
 
-![Confrontation](../media/missions/deployment_maps_confrontation.png){ width=545 height=815 }
+    [![Confrontation](../media/missions/deployment_maps_confrontation.png)](../media/missions/deployment_maps_confrontation.png)
 
-### Flank Engagement
+- ### Flank Engagement
 
-![Flank Engagement](../media/missions/deployment_maps_flank_engagement.png){ width=541 height=792 }
+    [![Flank Engagement](../media/missions/deployment_maps_flank_engagement.png)](../media/missions/deployment_maps_flank_engagement.png)
 
-### Fortified Position
+- ### Fortified Position
 
-![Fortified Position](../media/missions/deployment_maps_fortified_position.png){ width=527 height=794 }
+    [![Fortified Position](../media/missions/deployment_maps_fortified_position.png)](../media/missions/deployment_maps_fortified_position.png)
 
-### Line of Battle
+- ### Line of Battle
 
-![Line of Battle](../media/missions/deployment_maps_line_of_battle.png){ width=535 height=804 }
+    [![Line of Battle](../media/missions/deployment_maps_line_of_battle.png)](../media/missions/deployment_maps_line_of_battle.png)
 
-### Scattered Front
+- ### Scattered Front
 
-![Scattered Front](../media/missions/deployment_maps_scattered_front.png){ width=535 height=803 }
+    [![Scattered Front](../media/missions/deployment_maps_scattered_front.png)](../media/missions/deployment_maps_scattered_front.png)
 
-### Spearhead
+- ### Spearhead
 
-![Spearhead](../media/missions/deployment_maps_spearhead.png){ width=531 height=801 }
+    [![Spearhead](../media/missions/deployment_maps_spearhead.png)](../media/missions/deployment_maps_spearhead.png)
 
-### Staggered Front
+- ### Staggered Front
 
-![Staggered Front](../media/missions/deployment_maps_staggered_front.png){ width=533 height=814 }
+    [![Staggered Front](../media/missions/deployment_maps_staggered_front.png)](../media/missions/deployment_maps_staggered_front.png)
 
-### Strengthened Flank
+- ### Strengthened Flank
 
-![Strengthened Flank](../media/missions/deployment_maps_strengthened_flank.png){ width=540 height=802 }
+    [![Strengthened Flank](../media/missions/deployment_maps_strengthened_flank.png)](../media/missions/deployment_maps_strengthened_flank.png)
 
 ## Primary Objectives
 
@@ -80,7 +82,7 @@ At the end of the battle, the player in control of the Objective token gains 20 
 
 ### Conquest
 
-Both forces are attempting to seize control of their enemy's territory.
+*Both forces are attempting to seize control of their enemy's territory.*
 
 At the end of the battle, players earn Victory points as follows:
 
@@ -97,7 +99,7 @@ A player gains 10 Victory points for destroying 25% of the total starting points
 
 ### Seize and Hold
 
-**Both forces are attempting to seize control of key locations across the battlefield.**
+*Both forces are attempting to seize control of key locations across the battlefield.*
 
 After battlefield set-up, but before either player deploys any units, players take it in turns, starting with the player in control of the battlefield, to place four Objective tokens within 18" of the centre of the board and more than 6" from a previously deployed Objective token. At the end of the battle, both players calculate the total Scale of their units within 4" of each Objective token. The force with the greatest total Scale controls that Objective token. If the total Scale of both players' units is the same, the objective is contested.
 
@@ -105,17 +107,17 @@ Players earn 5 Victory points for each Objective token they control and an addit
 
 ### Wrath and Ruin
 
-**Both forces are attempting to oust their opponent from a fortified position.**
+*Both forces are attempting to oust their opponent from a fortified position.*
 
 After battlefield set-up, but before either player deploys any units, players take it in turns, starting with the player in control of the battlefield, to each deploy three Objective tokens anywhere within their own deployment zone more than 6" from an already deployed Objective token and more than 5" from a board edge.
 
-If, during the End phase of any round, a unit is within 1" of an Objective token deployed by the opposing player, they may destroy it-remove the token from the battlefield. At the end of the battle, each player gains 10 Victory points for each Objective token their force destroyed.
+If, during the End phase of any round, a unit is within 1" of an Objective token deployed by the opposing player, they may destroy it - remove the token from the battlefield. At the end of the battle, each player gains 10 Victory points for each Objective token their force destroyed.
 
 ## Secondary Objectives
 
 ### Cut off the Head
 
-**Your battlegroup has been tasked with eliminating the enemy commander.**
+*Your battlegroup has been tasked with eliminating the enemy commander.*
 
 After both forces have been deployed, secretly choose one of your opponent's Princeps Seniores. At the end of the battle, you gain 5 Victory points if the chosen Princeps Seniores' Titan has been destroyed and an additional 5 Victory points if the Princeps Seniores' Titan was destroyed in rounds one or two.
 
@@ -153,7 +155,7 @@ If your opponent is using a Knight Household force, instead nominate a single Ba
 
 ### Martial Pride
 
-Your battlegroup is tasked with proving the superiority of its martial skill.
+*Your battlegroup is tasked with proving the superiority of its martial skill.*
 
 At the end of the battle, you gain 3 Victory points for each enemy unit you destroyed with a Smash Attack or an attack made by a weapon with the [Melee] trait, to a maximum of 9 Victory points. An additional 1 Victory point is awarded if one or more of those destroyed units was a Princeps Seniores or was the Seneschal of a Knight Household force.
 
@@ -167,7 +169,7 @@ At the end of the battle, you gain 10 Victory points if the standard was planted
 
 ### Preserve the Past
 
-Your battlegroup has been tasked with guarding the life of an important leader...
+*Your battlegroup has been tasked with guarding the life of an important leader...*
 
 After both forces have been deployed, secretly choose one of your Princes Seniores. At the end of the battle, you gain 5 Victory points if that chosen Princes Seniores' Titan has not been destroyed but is Structurally Compromised or 10 Victory points if the Princes Seniores' Titan has not been destroyed and has not been Structurally Compromised.
 
@@ -183,7 +185,7 @@ If none of your Titans have an arm weapon without the [Melee] trait, you may dis
 
 ### Secure Ground
 
-**Your battlegroup is tasked with securing an important strategic location.**
+*Your battlegroup is tasked with securing an important strategic location.*
 
 After the battlefield has been set-up, but before any forces are deployed, choose a single terrain piece within your deployment zone - this is your Strategic Objective. At the end of the battle, you gain 10 Victory points if no enemy unit is within 12" of the Strategic Objective or 5 Victory points if the total Scale of your units within 12" of the Strategic Objective is greater than your opponent's.
 
@@ -197,7 +199,7 @@ After battlefield set-up, but before any forces have been deployed, divide the t
 
 ### Virulent Messenger
 
-**++ One of your Titans is carrying a viral payload designed to devastate enemy territory. ++**
+*++ One of your Titans is carrying a viral payload designed to devastate enemy territory. ++*
 
 After both forces have been deployed, secretly choose one of your Titans to carry the payload. At the end of the battle, you gain 5 Victory points if the Titan has been destroyed and a further 5 Victory points if the Titan was destroyed in your opponent's deployment zone. If the Titan was destroyed in your own deployment zone, you gain no Victory points.
 
@@ -207,25 +209,25 @@ If you are using a Knight Household force and have no Titans in your battlegroup
 
 ### Arctic World
 
-The battle takes place on a world shrouded in ice, its freezing winds deadly to exposed flesh.
+*The battle takes place on a world shrouded in ice, its freezing winds deadly to exposed flesh.*
 
 During the battle, Titans Vent Plasma on a 3+ rather than a 4+. However, Titans Repair Critical Damage on a 6+ rather than a 5+.
 
 ### Arid World
 
-The battle takes place on a world covered in burning deserts, the heat from its sun capable of placing great strain on a Titan's reactor.
+*The battle takes place on a world covered in burning deserts, the heat from its sun capable of placing great strain on a Titan's reactor.*
 
 During the battle, Titans Vent Plasma on a 5+ rather than a 4+. In addition, at the start of each End phase players roll a D6 for each of their Titans. On a 5+, increase the Titan's Reactor level by 1.
 
 ### Blighted World
 
-The battle takes place on a world forever changed by an apocalyptic event unleashed during the Horus Heresy.
+*The battle takes place on a world forever changed by an apocalyptic event unleashed during the Horus Heresy.*
 
 All units suffer a -2 modifier to any Command Check they make. In addition, at the start of every End phase each player must pick a single friendly unit. If the unit has active Void Shields, that unit must make D3+1 Void Shield saves. If the unit has no active Void Shields, or is a Knight Banner, they suffer a Critical Hit instead; randomly determine the location for a Titan.
 
 ### Death World
 
-The battle takes place on a world known for its dangerous flora and fauna.
+*The battle takes place on a world known for its dangerous flora and fauna.*
 
 The first time each unit attacks in a round, roll a D10 after resolving the attack. On a 1 or 2, the unit suffers a D3 S6 hits as if attacked by a weapon with the [Quake] trait; Void Shield and Ion Shield saves are allowed against these hits.
 
@@ -237,13 +239,13 @@ Both players get an additional 2 Stratagem points which they can spend on Battle
 
 ### Hive World
 
-**The battle takes place within a hive city.**
+*The battle takes place within a hive city.*
 
 The battlefield should contain a dense amount of urban terrain, with clear sections of the battlefield representing roads or plazas.
 
 ### Industrial World
 
-The battle takes place on a world turned over to industry, its surface criss-crossed with promethium pipes and the air thick with industrial gases.
+*The battle takes place on a world turned over to industry, its surface criss-crossed with promethium pipes and the air thick with industrial gases.*
 
 Increase the Strength and Dice Value of weapons with the [Firestorm] trait by 1. In addition, both players get an additional 1 Stratagem point which they can spend on Battlefield Assets.
 
@@ -257,7 +259,7 @@ The centre of the battlefield cannot be destroyed. If using the Wrath and Ruin o
 
 ### Toxic World
 
-The battle takes place on an inhospitable world, its corrosive air seeps through the smallest of cracks and eats away at anything it touches.
+*The battle takes place on an inhospitable world, its corrosive air seeps through the smallest of cracks and eats away at anything it touches.*
 
 At the start of each End phase, players roll a D6 for each Titan that has suffered Critical Damage. On a 6+, that Titan suffers another point of Critical Damage. If a Titan has more than one location that has suffered Critical Damage, randomly determine the location that suffers Critical Damage. In addition, roll a D6 for each Knight Banner. On a 6+, the Banner suffers D3 S7 hits, ignoring Ion Shields.
 
@@ -271,7 +273,7 @@ During the End phase of each round, each player rolls a D6. On a 2+, the player 
 
 ### Conflagration
 
-A raging firestorm consumes the battlefield, growing in size with each passing moment.
+*A raging firestorm consumes the battlefield, growing in size with each passing moment.*
 
 The player with control of the battlefield places a marker, representing the centre of the Conflagration, within 1" of the centre of the battlefield. Any Titan within 6" of this marker makes a Vent Plasma Action on a 6+ instead of a 4+. In addition, at the start of the first round's End Phase, Titans within 6" of the marker increase their Reactor level by 1.
 
@@ -279,18 +281,9 @@ At the start of each round, the distance at which units are affected by the Conf
 
 ### Corrosive Haze
 
-<+ CORROSIVE HAZE >
+*++ The battlefield is blanketed with a corrosive fog that seeps into every crack and decays metal with a voracious hunger. ++*
 
-++ The battlefield is blanketed with a corrosive
-fog that seeps into every crack and decays metal
-with a voracious hunger. ++
-
-Whenever a Titan is hit with an attack that targets
-a location that has already lost one or more
-Structure points, add 1 to the result of all Armour
-rolls. If targeting a Knight Banner, add 1 to the
-result of all Armour rolls if the Banner has lost
-one or more Structure points.
+Whenever a Titan is hit with an attack that targets a location that has already lost one or more Structure points, add 1 to the result of all Armour rolls. If targeting a Knight Banner, add 1 to the result of all Armour rolls if the Banner has lost one or more Structure points.
 
 ### Flooded Battlefield
 
@@ -302,7 +295,7 @@ In addition, if a Titan successfully Vents Plasma in the Damage Control phase, a
 
 ### Geysers
 
-**The battlefield is riddled with geysers that regularly erupt.**
+*The battlefield is riddled with geysers that regularly erupt.*
 
 At the start of each Strategy phase, both players, starting with the player who is not the First Player, may place a 5" Blast marker, representing a geyser eruption, anywhere on the battlefield. Any attack that draws line of sight through a geyser eruption suffers a -2 modifier to all Hit rolls.
 
@@ -312,11 +305,11 @@ All geyser eruption Blast markers are removed during the End phase.
 
 *The battlefield is shrouded in an electrical storm that disrupts active Void Shields and could damage unprotected Titans.*
 
-All weapons gain the [Voidbreaker] (1) trait or, if they already have the [Voidbreaker] (X) trait, increases the value in brackets by 1. In addition, at the start of every End phase roll a D5 for each Titan with a Void Shield level of X. On a 5+, the Titan is struck by lightning. Resolve a single S8 hit against the Titan's Body.
+All weapons gain the [Voidbreaker] (1) trait or, if they already have the [Voidbreaker] (X) trait, increases the value in brackets by 1. In addition, at the start of every End phase roll a D10 for each Titan with a Void Shield level of X. On a 5+, the Titan is struck by lightning. Resolve a single S8 hit against the Titan's Body.
 
 ### Mist
 
-The battlefield is cloaked in a dense mist that obscures combatants from enemy guns.
+*The battlefield is cloaked in a dense mist that obscures combatants from enemy guns.*
 
 Subtract 1 from the result of all Hit rolls made for attacks against a target more than 15" away from the attacking unit.
 
@@ -338,7 +331,7 @@ Each time a Titan within 3" of a Rad marker pushes its reactor, the controlling 
 
 ### Thick Smog
 
-The air is thick from smog belching from the local manufactoria, rendering most blind to all but the closest foes.
+*The air is thick from smog belching from the local manufactoria, rendering most blind to all but the closest foes.*
 
 Attacks made against a target by a unit that is further away than twice the target's Scale in inches automatically miss. If the attack was made with a weapon with the [Blast] (X) trait, nothing under the Blast marker is hit and the marker does not scatter.
 
@@ -356,6 +349,6 @@ If a unit rolls a natural 1 when making a Command check, the opposing player may
 
 ### Vox Screech
 
-**++ An unceasing screech of tortured binary echoes across the battlefield. ++**
+*++ An unceasing screech of tortured binary echoes across the battlefield. ++*
 
 Whenever the Machine Spirit symbol is rolled on the Reactor dice no Command check is made - the Machine Spirit always awakens. Psi-Titans and Corrupted Titans are unaffected by this rule.

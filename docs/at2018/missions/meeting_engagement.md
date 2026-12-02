@@ -11,7 +11,7 @@ Once each player has assembled their battlegroup, they will then each need to se
 Each player rolls two D6 and looks their result up on the table below to see which objectives are available - for example, if a player rolled a 3 and a 6 then Retrieval and Vital Cargo would be available to them. Re-roll any duplicates until each player has two different objectives available. Each player then secretly writes down which of their two available objectives they will be attempting - the other is discarded, presumably to be handled by a different battlegroup. The objectives are detailed on [page 85](#meeting-engagement-objectives) - players should read through each of their options before deciding which they will attempt. The players then reveal their chosen objectives simultaneously.
 
 | D6 | Mission Objective |
-|---|---|
+|:---:|:---|
 | 1‑2 | [Engage and Destroy](#engage-and-destroy) |
 | 3 | [Retrieval](#retrieval) |
 | 4 | [Glory and Honour](#glory-and-honour) |
@@ -31,7 +31,7 @@ Each Battle level has an Underdog Margin. If one player's Battle Rating is highe
 **Scoring Victory Points.** At the end of the battle, score Victory points for each enemy unit that is Structurally Compromised or completely destroyed. Structurally Compromised units grant a number of Victory points equal to their Scale. Destroyed units grant a number of Victory points as follows:
 
 | Scale | Victory Points |
-|---|---|
+|:---:|:---:|
 | 1‑3 | 4 |
 | 4‑6 | 6 |
 | 7‑9 | 10 |
@@ -86,7 +86,7 @@ Once each player has chosen their objective, the players spend their Stratagem p
 With Stratagems chosen, the battlegroups will now be deployed. The player with the lowest Battle Rating rolls a D6 and consults the table below to see which deployment method will be used.
 
 | D6 | Result |
-|---|---|
+|:---:|:---|
 | 1 | Lines of Battle (see [page 86](#lines-of-battle)) |
 | 2 | Chance Engagement (see [page 87](#chance-engagement)) |
 | 3 | Stand-off (see [page 87](#stand-off)) |

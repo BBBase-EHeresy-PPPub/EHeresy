@@ -2,7 +2,7 @@
 
 **Battlegroups**
 
-One player controls the forces of House Morbidia while their opponent controls those of House Vornherr. Each player selects a Knight Household force as described on [page 174](../matched_play_guide/organised_play.md#household-battlegroup). Both players' forces should have a Battle Rating of up to 1,250 points. Neither Household force may have supporting Titans.
+One player controls the forces of House Morbidia while their opponent controls those of House Vornherr. Each player selects a Knight Household force as described on [page 174](../campaign_compendium/household_marches.md#assembling-a-household-force). Both players' forces should have a Battle Rating of up to 1,250 points. Neither Household force may have supporting Titans.
 
 **Battlefield**
 
@@ -42,7 +42,7 @@ At the end of the battle, calculate which player controls each section of the ce
 
 **Battlegroups**
 
-One player controls forces of House Ioeden while their opponent controls those of Legio Honorum. The House Ioeden player selects a Knight Household force as described on [page 174](../matched_play_guide/organised_play.md#household-battlegroup). The Legio Honorum player selects a battlegroup as described in the [Adeptus Titanicus rulebook](../matched_play_guide/organised_play.md#building-a-battlegroup). The House Ioeden player should have a Battle Rating of up to 1,500 points, and cannot include any supporting Titans, while the Legio Honorum player should have a Battle Rating of up to 2,000 points, and cannot include any Knight Banners or Psi-Titans.
+One player controls forces of House Ioeden while their opponent controls those of Legio Honorum. The House Ioeden player selects a Knight Household force as described on [page 174](../campaign_compendium/household_marches.md#assembling-a-household-force). The Legio Honorum player selects a battlegroup as described in the [Adeptus Titanicus rulebook](../matched_play_guide/organised_play.md#building-a-battlegroup). The House Ioeden player should have a Battle Rating of up to 1,500 points, and cannot include any supporting Titans, while the Legio Honorum player should have a Battle Rating of up to 2,000 points, and cannot include any Knight Banners or Psi-Titans.
 
 **Battlefield**
 

@@ -13,7 +13,7 @@ Unless otherwise stated, each battlefield is designed to be played on a 4'x4' ta
 ### World Type
 
 | D6 | World |
-|---|---|
+|:---:|:---|
 | 1‑2 | [Death World](#death-world) |
 | 3‑4 | [Forge World](#forge-world) |
 | 5‑6 | [Hive World](#hive-world) |
@@ -21,7 +21,7 @@ Unless otherwise stated, each battlefield is designed to be played on a 4'x4' ta
 ### Death World
 
 | D6 | Mission |
-|---|---|
+|:---:|:---|
 | 1 | [Stronghold](death_worlds.md#death-world-stronghold) |
 | 2 | [Precipice](death_worlds.md#death-world-precipice) |
 | 3 | [Beast Nest](death_worlds.md#death-world-beast-nest) |
@@ -32,7 +32,7 @@ Unless otherwise stated, each battlefield is designed to be played on a 4'x4' ta
 ### Forge World
 
 | D6 | Mission |
-|---|---|
+|:---:|:---|
 | 1 | [Tunnel War](forge_worlds.md#forge-world-tunnel-war) |
 | 2 | [Research Station](forge_worlds.md#forge-world-research-station) |
 | 3 | [Hell Forge](forge_worlds.md#forge-world-hell-forge) |
@@ -43,7 +43,7 @@ Unless otherwise stated, each battlefield is designed to be played on a 4'x4' ta
 ### Hive World
 
 | D6 | Mission |
-|---|---|
+|:---:|:---|
 | 1 | [Spearpoint](hive_worlds.md#hive-world-spearpoint) |
 | 2 | [Breakout](hive_worlds.md#hive-world-breakout) |
 | 3 | [Siege](hive_worlds.md#hive-world-siege) |

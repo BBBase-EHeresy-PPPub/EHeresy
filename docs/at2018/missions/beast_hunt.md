@@ -21,13 +21,13 @@ The game ends after six rounds have been played. At the end of the game, both pl
 ## Azhdarchid
 
 | Scale | Ballistic Skill | Weapon Skill | Speed | Structure Points |
-|---|:---:|:---:|---|---:|
+|:---:|:---:|:---:|:---:|:---:|
 | 2 | 6+ | 4+ | 10" | 3 |
 
 ### Razor Jaws
 
 | Range | Dice | Strength | Traits |
-|---|---:|---|:---|
+|:---:|:---:|:---:|:---|
 | 2" | 2 | 5 | [Melee] |
 
 **Agile:** Beasts are not affected by Difficult terrain or Dangerous terrain.
@@ -45,13 +45,13 @@ The game ends after six rounds have been played. At the end of the game, both pl
 ## Xenosmilus
 
 | Scale | Ballistic Skill | Weapon Skill | Speed | Structure Points |
-|---|:---:|:---:|---|---:|
+|:---:|:---:|:---:|:---:|:---:|
 | 2 | 4+ | 5+ | 10" | 3 |
 
 ### Poison Spit
 
 | Range | Dice | Strength | Traits |
-|---|---:|---|:---|
+|:---:|:---:|:---:|:---|
 | 8" | 2 | 4 | [Rapid] |
 
 **Agile:** Beasts are not affected by Difficult terrain or Dangerous terrain.
@@ -69,13 +69,13 @@ The game ends after six rounds have been played. At the end of the game, both pl
 ## Mallahgra
 
 | Scale | Ballistic Skill | Weapon Skill | Speed | Structure Points |
-|---|:---:|:---:|---|---:|
+|:---:|:---:|:---:|:---:|:---:|
 | 3 | 6+ | 3+ | 8" | 4 |
 
 ### Massive Claws
 
 | Range | Dice | Strength | Traits |
-|---|---:|---|:---|
+|:---:|:---:|:---:|:---|
 | 2" | 4 | 7 | [Melee] |
 
 **Agile:** Beasts are not affected by Difficult terrain or Dangerous terrain.

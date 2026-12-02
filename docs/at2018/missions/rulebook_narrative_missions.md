@@ -2,7 +2,7 @@
 
 **Battlegroups**
 
-One player controls the forces of Legio Mortis, while their opponent controls those of Legio Tempestus. Each player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup). The Legio Mortis player's force should have a Battle Rating of 3,000-3,500 points, while the Legio Tempestus player's Battle Rating should be 2,000-2,500 points. Each force must consist of at least one maniple, plus any reinforcements.
+One player controls the forces of Legio Mortis, while their opponent controls those of Legio Tempestus. Each player selects a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md). The Legio Mortis player's force should have a Battle Rating of 3,000-3,500 points, while the Legio Tempestus player's Battle Rating should be 2,000-2,500 points. Each force must consist of at least one maniple, plus any reinforcements.
 
 **Battlefield**
 
@@ -22,7 +22,7 @@ The Legio Mortis player does not have access to any Stratagems in this battle; t
 
     * **Legio Mortis: Camulos - The Savage.** *A giant of a man whose manner and bearing seem more appropriate for a tribal chieftain than a Titan Legion Princeps, Camulos commands his Titan through force of character, cowing it into submission and bending its machine spirit to his will.*
 
-        The Legio Mortis player can always choose to pass or fail the Command check to see if the machine spirit of Camulos' Titan is awakened. If they choose to fail the check, they can pick a result from the Awakened Machine Spirit table rather than rolling (see [page 44](../matched_play_guide/rules_references.md#awakened-machine-spirit-table)).
+        The Legio Mortis player can always choose to pass or fail the Command check to see if the machine spirit of Camulos' Titan is awakened. If they choose to fail the check, they can pick a result from the Awakened Machine Spirit table rather than rolling (see [page 44](../rulebook/advanced_rules.md#awakened-machine-spirit-table)).
 
 * **Strike from Concealment.** At the start of the battle, Legio Tempestus forces are dug in around the outskirts of the Magma City, most of their number hidden from view.
 
@@ -66,7 +66,7 @@ Repeat this in subsequent rounds, but roll a number of D6 equal to the round num
 
 **Battlegroups**
 
-One player controls the forces of the Legio Praesagius, while their opponent controls those of Legio Suturvora. Each player selects a battlegroup (see [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup)). The Legio Suturvora battlegroup should have a Battle Rating of 2,000-2,500 points. The Legio Praesagius battlegroup is divided into two parts: the cordon force, which should have a Battle Rating of 1,000-1,500 points, and the relief force, which should have a Battle Rating of 2,000-2,500 points.
+One player controls the forces of the Legio Praesagius, while their opponent controls those of Legio Suturvora. Each player selects a battlegroup (see [page 53](../rulebook/assembling_a_battlegroup.md)). The Legio Suturvora battlegroup should have a Battle Rating of 2,000-2,500 points. The Legio Praesagius battlegroup is divided into two parts: the cordon force, which should have a Battle Rating of 1,000-1,500 points, and the relief force, which should have a Battle Rating of 2,000-2,500 points.
 
 **Battlefield**
 
@@ -90,7 +90,7 @@ The Legio Suturvora player has two Orbital Lance Strike Stratagems (even though 
 
     * **16+: Critical Hit.** The reactor loses a Structure point and suffers Critical Damage. If it has already lost 10 Structure points, it suffers Critical Damage twice.
 
-    The first time that the reactor suffers Critical Damage, roll a D6, adding 1 for each time it has already suffered Critical Damage during the battle. On a result of 8 or more, the *Arutan* is destroyed, along with any Titans that are still aboard. Each unit within 2D10" of the western edge of the battlefield is caught in the blast, as though they were within range of a Titan which has suffered a reactor meltdown (see [page 43](../matched_play_guide/rules_references.md#reactor-overload-table)).
+    The first time that the reactor suffers Critical Damage, roll a D6, adding 1 for each time it has already suffered Critical Damage during the battle. On a result of 8 or more, the *Arutan* is destroyed, along with any Titans that are still aboard. Each unit within 2D10" of the western edge of the battlefield is caught in the blast, as though they were within range of a Titan which has suffered a reactor meltdown (see [page 43](../rulebook/advanced_rules.md#reactor-overload-table)).
 
 * **The Doors Must Fall.** As the Titans of Legio Suturvora approach, a crowd of tech-adepts and servitors work at the buckled doors of the *Arutan*'s hold, attempting to get them free. In each End phase, the Legio Praesagius player rolls 2D6. Keep a running total, turn by turn. If the total exceeds 25, the doors have been breached!
 
@@ -126,7 +126,7 @@ The player who scores the most Victory points claims victory.
 
 **Battlegroups**
 
-One player controls the Loyalist Titan forces, while their opponent controls the Traitor force. Each player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup), each with a Battle Rating of 2,000-2,500 points. Ideally, the Loyalist player's force should contain at least one Banner of Knights, to represent the muster of House Devine.
+One player controls the Loyalist Titan forces, while their opponent controls the Traitor force. Each player selects a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md), each with a Battle Rating of 2,000-2,500 points. Ideally, the Loyalist player's force should contain at least one Banner of Knights, to represent the muster of House Devine.
 
 > **Designer's Note: Other People's Models** *Due to the nature of this mission, the Traitor player will take command of a portion of the Loyalist player's army partway through the battle. It's worth discussing how this will be handled before you decide to play this mission - some players are understandably cagey about other people handling their valuable, carefully painted miniatures. If the Loyalist player is one of them, you could get around this by having them move their Traitor forces (following the Traitor player's instruction, of course) or, if a large enough collection is available, allowing the Traitor player to substitute their own models when they turn Traitor. In either case, having a discussion about it before the game begins will make sure everyone's comfortable with what's going on.*
 
@@ -201,7 +201,7 @@ The player with the lower Battle Rating has 1 Stratagem point to spend for every
 Each unit has its own visual range, as shown on the table that follows. The forces of Legio Atarus, having planned for this attack and not suffering the same vox interference as their prey, have a slight advantage in this regard.
 
 |  | Legio Atarus | Legio Magna |
-|---|---|---:|
+|:---|:---:|:---:|
 | Knight Banners | 9" | 6" |
 | Scout Titans (Warhounds) | 15" | 12" |
 | Battle Titans (Reavers, Warlords) | 12" | 9" |
@@ -238,7 +238,7 @@ The player who scores the most Victory points claims victory.
 
 One player controls the forces of Legio Defensor, while their opponent controls the Legio Mortis force.
 
-Each player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup). Each player's force should have a Battle Rating of 2,000-2,500 points, and must consist of at least one maniple, plus any reinforcements.
+Each player selects a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md). Each player's force should have a Battle Rating of 2,000-2,500 points, and must consist of at least one maniple, plus any reinforcements.
 
 **Battlefield**
 
@@ -259,7 +259,7 @@ Each player has 3 Stratagem points. In addition, the player who has the lower Ba
 * **Insurgent Uprising.** As the Traitor forces regain control of the city, its citizens are motivated to seek revenge on the Loyalist invaders, making use of gunnery emplacements and seized army materiel. Once a building has been dominated, the Legio Mortis player can attack with it in the Enact Stratagems step of the Strategy phase, using the profile that follows:
 
     | Ballistic Skill/Weapon Skill | Firing Arc | Range (S) | Range (L) | Accuracy (S) | Accuracy (L) | Dice | Strength | Traits |
-    |---|---|---:|---|---:|---|---:|---|---|
+    |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
     | 5+ | 360° | 6" | 12" | +1 | - | 5 | 4 | - |
 
 **Deployment**
@@ -286,7 +286,7 @@ At the end of the battle, the Legio Mortis player is victorious if all of the bu
 
 **Battlegroups**
 
-One player controls the forces of Legio Astorum, while their opponent controls those of Legio Mortis. Each player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup). Each player's force should have a Battle Rating of 1,500-2,000 points. Each force must consist of at least one maniple, plus any reinforcements.
+One player controls the forces of Legio Astorum, while their opponent controls those of Legio Mortis. Each player selects a battlegroup as described on [page 53](../rulebook/assembling_a_battlegroup.md). Each player's force should have a Battle Rating of 1,500-2,000 points. Each force must consist of at least one maniple, plus any reinforcements.
 
 **Battlefield**
 

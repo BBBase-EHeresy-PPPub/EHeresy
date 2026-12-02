@@ -103,7 +103,7 @@ Both players have access to the Artillery Bombardment Stratagem, representing th
 This Stratagem can be played once in each Strategy phase of the game. When this Stratagem is played, place two markers anywhere on the table wholly within a piece of terrain (this does not need to be the same piece of terrain). Instead of activating a Titan or Knight Banner, a player may fire with these markers as if they were units, following all of the rules for making attacks and using the profile below. If more than one player has this Stratagem, players take turns when placing their markers, beginning with the First Player. If two opposing markers are placed in the same piece of terrain, immediately remove both markers.
 
 | BS/WS | Firing Arc | Range S | Range L | Accuracy S | Accuracy L | Dice | Strength | Traits |
-|---|---|---:|---|---:|---|---:|---|---|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
 | 5+ | 360° | 6" | 12" | +1 | - | 4 | 5 | - |
 
 **Mission Special Rules**
@@ -193,7 +193,7 @@ Both players have 4 Stratagem points to spend on their choice of Stratagems (see
 * **Destroy the Forge-fane:** Outnumbered and assailed by daemonic entities, the Loyalist forces know their only true chance of victory lies in the destruction of the forge-fane. The forge-fane is a towering structure shrouded in daemonic mist, represented by a 3" wide marker or appropriate terrain piece. Any unit can target the forge-fane as if it was an enemy unit. When targeting the forge-fane, the attacking unit rolls to hit, applying a -3 modifier if the attacking unit is more than 12" away, and resolves Armour rolls as normal, although no Location dice is rolled. The forge-fane has the following Damage table:
 
     | Armour Roll Result | Damage Effects |
-    |---|---|
+    |:---:|:---|
     | 12‑16 | The reactor loses 1 Structure point |
     | 17+ | The reactor loses 3 Structure points |
 

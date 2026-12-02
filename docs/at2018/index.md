@@ -30,7 +30,7 @@ The Opus Titanica emblem is used to show who is the First Player in each round, 
 
 **7. Blast Markers and Flame Template**
 
-These markers represent massive explosions, energy blasts or gouts of flame, and are used with weapons that have the [Blast] or [Firestorm] traits, as seen on pages [38](matched_play_guide/rules_references.md#blast-35) and [39](rulebook/basic_rules.md#firestorm).
+These markers represent massive explosions, energy blasts or gouts of flame, and are used with weapons that have the [Blast] or [Firestorm] traits, as seen on pages [38](rulebook/basic_rules.md#blast-35) and [39](rulebook/basic_rules.md#firestorm).
 
 **8. Status Markers**
 
@@ -62,7 +62,7 @@ Each player has a reference sheet featuring the most commonly used rules and tab
 
 **15. Mission and Stratagem Cards**
 
-Mission cards are used with the Matched Play rules (see [page 84](matched_play_guide/organised_play.md#matched-play-objectives-and-deployment-maps)), and Stratagems (see [page 64](rulebook/stratagems.md#choosing-stratagems)) give players access to battlefield support, devious tricks and certain other methods of evening out the odds. As both of these are part of the Advanced Rules, new players should set these cards aside until they have played some basic games.
+Mission cards are used with the Matched Play rules (see [page 84](rulebook/matched_play.md)), and Stratagems (see [page 64](rulebook/stratagems.md#choosing-stratagems)) give players access to battlefield support, devious tricks and certain other methods of evening out the odds. As both of these are part of the Advanced Rules, new players should set these cards aside until they have played some basic games.
 
 **(Optional) Pen and Paper**
 

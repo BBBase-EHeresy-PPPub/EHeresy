@@ -10,7 +10,7 @@ It takes more than weapons to win a battle. Stratagems represent the other eleme
 
 ### Noble Sacrifice (1)
 
-A player can enact this Stratagem during the Strategy phase. To do so, they pick a Titan from their force whose structure has been compromised and roll a D6. Add 1 to the result if its Reactor Status marker is in a hole with an orange indicator, or add 3 to the result if it is in a hole with a red indicator. The Titan suffers a Magazine Detonation on a result of 1-4, or a Catastrophic Meltdown on a result of 5-6 (see the Catastrophic Damage table on [page 36](../matched_play_guide/rules_references.md#catastrophic-damage-table)). At the end of the battle, the player loses a number of Victory points equal to the Titan's Scale.
+A player can enact this Stratagem during the Strategy phase. To do so, they pick a Titan from their force whose structure has been compromised and roll a D6. Add 1 to the result if its Reactor Status marker is in a hole with an orange indicator, or add 3 to the result if it is in a hole with a red indicator. The Titan suffers a Magazine Detonation on a result of 1-4, or a Catastrophic Meltdown on a result of 5-6 (see the Catastrophic Damage table on [page 36](basic_rules.md#catastrophic-damage)). At the end of the battle, the player loses a number of Victory points equal to the Titan's Scale.
 
 ### Outflank (X)
 

@@ -77,7 +77,7 @@ The defender deploys their forces anywhere within their deployment zone. The att
 * **Hell Forge:** The attackers are attempting to destroy the Hell Forge, a vast manufactorum from which march the deviant engines of the Traitor Mechanicum. The Hell Forge counts as a piece of Blocking Terrain with additional special rules (as follows). Any unit within the attacker's force can target the Hell Forge as if it was an enemy unit. When targeting the Hell Forge, the attacking unit rolls to hit and resolves Armour rolls as normal, although no Location dice is rolled. The Hell Forge has the following Damage table:
 
     | ARMOUR ROLL | DAMAGE EFFECTS |
-    |---|---|
+    |:---:|:---|
     | **15‑17** | The Hell Forge loses 1 Structure point |
     | **18+** | The Hell Forge loses 2 Structure points |
 

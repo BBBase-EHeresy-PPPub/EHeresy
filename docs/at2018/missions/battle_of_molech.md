@@ -2,7 +2,7 @@
 
 **Battlegroups**
 
-One player controls the Legio Mortis forces, while their opponent controls those of House Donar. The Legio Mortis player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup) of the *Adeptus Titanicus* rulebook, while the House Donar player selects a Knight Household as described on [page 174](../matched_play_guide/organised_play.md#household-battlegroup). Both players' forces should have a Battle Rating of up to 1,000 points. The Legio Mortis battlegroup cannot include any Knight Banners, while the House Donar Knight Household may not have any supporting Titans.
+One player controls the Legio Mortis forces, while their opponent controls those of House Donar. The Legio Mortis player selects a battlegroup as described on [page 53](../matched_play_guide/organised_play.md#building-a-battlegroup) of the *Adeptus Titanicus* rulebook, while the House Donar player selects a Knight Household as described on [page 174](../campaign_compendium/household_marches.md#assembling-a-household-force). Both players' forces should have a Battle Rating of up to 1,000 points. The Legio Mortis battlegroup cannot include any Knight Banners, while the House Donar Knight Household may not have any supporting Titans.
 
 **Battlefield**
 
@@ -67,7 +67,7 @@ The Traitor player has no Stratagems for this battle. The Legio Fortidus player 
 * **Avadon Burns:** Legio Fortidus must buy time for the refugees to escape Avadon. Depending on which round a Legio Fortidus Titan is destroyed determines how many Victory points it is worth to the Traitor force.
 
     | Round | Titan Victory Points |
-    |------:|----------------------|
+    |:---:|:---:|
     | 1 | 3 × Scale |
     | 2 | 2 × Scale |
     | 3 | 2 × Scale |
@@ -232,7 +232,7 @@ At the end of the battle, both sides score Victory points equal to the Scale of 
 
 **Battlegroups**
 
-One player controls the Knight House of Devine, while their opponent controls the other Molech Knightly Houses. Each player selects a Knight Household, as described on [page 174](../matched_play_guide/organised_play.md#household-battlegroup). The Devine player's force can only include House Devine Knight Banners, while their opponent's force can contain any mixture of Knight Houses, with the exception of House Devine. Both players should have a Battle Rating of up to 1,200 points.
+One player controls the Knight House of Devine, while their opponent controls the other Molech Knightly Houses. Each player selects a Knight Household, as described on [page 174](../campaign_compendium/household_marches.md#assembling-a-household-force). The Devine player's force can only include House Devine Knight Banners, while their opponent's force can contain any mixture of Knight Houses, with the exception of House Devine. Both players should have a Battle Rating of up to 1,200 points.
 
 **Battlefield**
 

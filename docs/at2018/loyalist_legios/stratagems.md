@@ -130,7 +130,7 @@ Play this Stratagem when activating a friendly Titan in the Combat phase. If the
 
 Play this Stratagem at the start of any Movement phase. Choose a friendly Titan to initiate Partial Shutdown. The chosen Titan is immediately issued [Shutdown] orders, replacing any Order previously given. The void shields of a Titan that has initiated a Partial Shutdown do not collapse. In addition, a Titan issued [Shutdown] orders as part of Partial Shutdown Stratagem reduces its Reactor level by 1 instead of 2 during the Damage Control phase and Reactor rolls can be made for the Titan if forced to do so. Barring these exceptions, a Partially Shutdown Titan follows all other normal rules for the [Shutdown] order as described in the [Adeptus Titanicus rulebook](../matched_play_guide/rules_references.md#shutdown) until the [Shutdown] orders issued by this Stratagem are discarded.
 
-Stratagem:Tactical Assessment (2) Play this at the end of the deployment phase, before rolling to see who is the First Player. The player may immediately discard their current objective and determine a new one by rolling two D6 on the Mission Objective table as described in the [Adeptus Titanicus rulebook](../matched_play_guide/organised_play.md#determining-objectives).
+Stratagem:Tactical Assessment (2) Play this at the end of the deployment phase, before rolling to see who is the First Player. The player may immediately discard their current objective and determine a new one by rolling two D6 on the Mission Objective table as described in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md#selecting-mission-objectives).
 
 ### Stratagem: Last Ditch Effort (1)
 

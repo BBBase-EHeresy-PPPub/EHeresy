@@ -18,7 +18,7 @@ In the Advanced Rules, the bulk of the Strategy phase is taken up by issuing ord
 
 In this step, the players take turns activating a unit and issuing an order to it, starting with the First Player. When one player runs out of units to activate or does not wish to activate any more units, the other player activates each of their remaining units in turn.
 
-When a unit is activated in this step, the controlling player chooses an order from the table on [page 42](../matched_play_guide/rules_references.md#orders), then makes a Command check. If the check is successful, an Order dice is placed on the "Order" space on the Titan's Command Terminal, with the chosen order showing. If the check is failed, the order is not received; the chosen unit does not receive an order, and the controlling player cannot issue any more orders this phase.
+When a unit is activated in this step, the controlling player chooses an order from the table on [page 42](#available-orders), then makes a Command check. If the check is successful, an Order dice is placed on the "Order" space on the Titan's Command Terminal, with the chosen order showing. If the check is failed, the order is not received; the chosen unit does not receive an order, and the controlling player cannot issue any more orders this phase.
 
 In the End phase, all orders (except [Shutdown] orders) come to an end and their dice are removed from any Command Terminals.
 
@@ -66,7 +66,7 @@ Note that if the Reactor Status marker is in a hole with a red indicator when it
 
 ### Reactor Overload
 
-When a Titan is activated in the Damage Control phase of each turn, and its Reactor Status marker is in a hole with an orange or red indicator, its reactor might overload. In the Basic Rules, the Titan would suffer a number of hits - in the Advanced Rules, the controlling player must instead roll on the [Reactor Overload table below](../matched_play_guide/rules_references.md#reactor-overload-table). If the marker is in an orange hole, roll a D6. If it is in a red hole, roll a D10.
+When a Titan is activated in the Damage Control phase of each turn, and its Reactor Status marker is in a hole with an orange or red indicator, its reactor might overload. In the Basic Rules, the Titan would suffer a number of hits - in the Advanced Rules, the controlling player must instead roll on the [Reactor Overload table below](#reactor-overload-table). If the marker is in an orange hole, roll a D6. If it is in a red hole, roll a D10.
 
 #### Reactor Overload Table
 
@@ -80,7 +80,7 @@ If a Reactor roll shows the Machine Spirit symbol, the Titan's anima is roused b
 
 If the Titan is currently performing an Action, its Action ends immediately. For example, if the Titan is currently moving and has pushed its reactor to power its locomotors or stabilisers, it cannot move or turn any more this phase. Similarly, if it is making an attack and has pushed its reactor to power one of its weapons, the attack ends immediately (it could continue attacking with any remaining weapons once the result from the table has been resolved). If the Titan is not currently performing an Action - for example, if the reactor is being pushed to power the Titan's void shields during an attack by another Titan - there is no effect and it still makes its Shield saves (with the benefit of having pushed the reactor).
 
-Then, roll a D6 and look up the result on the [Awakened Machine Spirit table that follows](../matched_play_guide/rules_references.md#awakened-machine-spirit-table).
+Then, roll a D6 and look up the result on the [Awakened Machine Spirit table that follows](#awakened-machine-spirit-table).
 
 #### Awakened Machine Spirit Table
 

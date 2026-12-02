@@ -367,13 +367,13 @@ The full rules for Matched Play can be found on [page 84](../matched_play_guide/
 
 This is the standard Matched Play mission for Adeptus Titanicus. The players will decide a Battle Rating and plan their forces accordingly, as described previously in this book for a Household force, or in the [Adeptus Titanicus rulebook](../matched_play_guide/organised_play.md#building-a-battlegroup) for a Titan battlegroup.
 
-The first step in fighting a Meeting Engagement is deciding the Battle Rating, which will determine the size of the battle, the number of Stratagem points available to each player and how long the battle will last, as described on [page 84](../matched_play_guide/organised_play.md#matched-play-objectives-and-deployment-maps) of the *Adeptus Titanicus* rulebook.
+The first step in fighting a Meeting Engagement is deciding the Battle Rating, which will determine the size of the battle, the number of Stratagem points available to each player and how long the battle will last, as described on [page 84](../missions/meeting_engagement.md) of the *Adeptus Titanicus* rulebook.
 
 ##### Selecting Mission Objectives
 
 Once each player has assembled their Household force or Titan battlegroup, they will then each need to select a mission objective. In a Meeting Engagement each side has its own objective, and players must aim to achieve their objective while stopping their opponent from doing the same.
 
-A player using a Household force rolls two D6 and looks their result up on the table below to see which objectives are available, re-rolling any duplicates until they have two different objectives available. The player then secretly writes down which of their two available objectives they will be attempting - the other is discarded, presumably to be handled by a different battlegroup. The objectives for Household forces are detailed as follows. The objectives for Titan battlegroups are detailed on [page 85](../matched_play_guide/organised_play.md#primary-objectives) of the *Adeptus Titanicus* rulebook.
+A player using a Household force rolls two D6 and looks their result up on the table below to see which objectives are available, re-rolling any duplicates until they have two different objectives available. The player then secretly writes down which of their two available objectives they will be attempting - the other is discarded, presumably to be handled by a different battlegroup. The objectives for Household forces are detailed as follows. The objectives for Titan battlegroups are detailed on [page 85](../missions/meeting_engagement.md#meeting-engagement-objectives) of the *Adeptus Titanicus* rulebook.
 
 The players then reveal their chosen objectives simultaneously, before choosing Stratagems and moving on to deployment.
 
