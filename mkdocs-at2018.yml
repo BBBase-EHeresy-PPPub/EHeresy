@@ -65,7 +65,10 @@ nav:
       - "Running an Event: Tournaments": matched_play_guide/running_an_event_tournaments.md
       - Doubles Events & Narrative Events: matched_play_guide/doubles_and_narrative_events.md
       - "Appendix: Battlegroup Allegiances": matched_play_guide/battlegroup_allegiances.md
-      - Rules References: matched_play_guide/rules_references.md
+      - Rules References:
+          - Rules References: matched_play_guide/rules_references.md
+          - Weapon Charts: matched_play_guide/weapon_charts.md
+          - Command Terminals: matched_play_guide/command_terminals.md
   - Missions:
       - Missions: missions/index.md
       - Narrative Missions: missions/rulebook_narrative_missions.md
