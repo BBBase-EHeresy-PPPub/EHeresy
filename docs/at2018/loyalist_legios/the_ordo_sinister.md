@@ -36,6 +36,8 @@ For ease of play, a Psi-Titan makes use of the standard Order dice to represent 
 
 (see Psi-Titan Psychic Manifestation Table, [page 56 of the *Matched Play Guide*](../matched_play_guide/rules_references.md#psi-titan-psychic-manifestation-table))
 
+---
+
 ## Warlord-Sinister Titans
 
 Any Warlord Titan can be designated as a Warlord-Sinister at a cost of +300 points. All Warlord-Sinister Titans are Psi-Titans and as such follow all rules that apply to Psi-Titans.

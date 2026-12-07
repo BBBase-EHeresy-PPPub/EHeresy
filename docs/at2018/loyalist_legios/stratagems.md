@@ -16,6 +16,8 @@ Once per battle, play this during the Strategy phase. Place the 3" Blast marker 
 
 Once per battle, play this during the Strategy phase. Pick a unit on the battlefield. Any attacks that target it or are made by it suffer a -2 To Hit penalty for the duration of the round.
 
+---
+
 ## Tricks and Tactics Stratagems
 
 ### Stratagem: Noble Sacrifice (1)
@@ -34,7 +36,9 @@ If a player's battlegroup contains any Squadrons, they can choose this Stratagem
 
 Play this Stratagem at the start of any phase. Pick an enemy unit which does not currently have [Shutdown] orders, remove its current Order (if any), then roll an Order dice - the unit immediately takes the Order shown. If it cannot be issued that Order, only its current Order is removed - no new Order is given.
 
-Stratagem:Thermal Mines (2) Play this Stratagem immediately after an enemy unit finishes moving or making a turn. Roll a D6. On a 2 or more, that unit suffers D3 Strength 8 hits; a Titan takes these hits to its Legs. Shield saves cannot be made against the hits. On a 1, nothing happens but the Stratagem is not discarded and can be played again in a subsequent round.
+### Stratagem: Thermal Mines (2)
+
+Play this Stratagem immediately after an enemy unit finishes moving or making a turn. Roll a D6. On a 2 or more, that unit suffers D3 Strength 8 hits; a Titan takes these hits to its Legs. Shield saves cannot be made against the hits. On a 1, nothing happens but the Stratagem is not discarded and can be played again in a subsequent round.
 
 ### Stratagem: Voidbreaker Field (2)
 
@@ -84,7 +88,9 @@ This Stratagem can be purchased by any Loyalist player. Play this Stratagem when
 
 This Stratagem can be purchased by any Loyalist player. Play this Stratagem in any Strategy phase. For the duration of the round, the player's Titans add 2 to Command checks when issuing [Charge] orders. In addition, when moving under [Charge] orders the player's Titans count as moving 6" further than they actually moved for the purposes of working out additional Attack dice.
 
-Stratagem:The Long Retreat (1) This Stratagem can be purchased by any Loyalist player. Play this Stratagem in any Strategy phase. For the duration of this round, the player's Titans do not halve their Speed when moving outside of their Front arc.
+### Stratagem: The Long Retreat (1)
+
+This Stratagem can be purchased by any Loyalist player. Play this Stratagem in any Strategy phase. For the duration of this round, the player's Titans do not halve their Speed when moving outside of their Front arc.
 
 ### Stratagem: Martian Servitor Clades (3)
 
@@ -130,13 +136,21 @@ Play this Stratagem when activating a friendly Titan in the Combat phase. If the
 
 Play this Stratagem at the start of any Movement phase. Choose a friendly Titan to initiate Partial Shutdown. The chosen Titan is immediately issued [Shutdown] orders, replacing any Order previously given. The void shields of a Titan that has initiated a Partial Shutdown do not collapse. In addition, a Titan issued [Shutdown] orders as part of Partial Shutdown Stratagem reduces its Reactor level by 1 instead of 2 during the Damage Control phase and Reactor rolls can be made for the Titan if forced to do so. Barring these exceptions, a Partially Shutdown Titan follows all other normal rules for the [Shutdown] order as described in the [Adeptus Titanicus rulebook](../matched_play_guide/rules_references.md#shutdown) until the [Shutdown] orders issued by this Stratagem are discarded.
 
-Stratagem:Tactical Assessment (2) Play this at the end of the deployment phase, before rolling to see who is the First Player. The player may immediately discard their current objective and determine a new one by rolling two D6 on the Mission Objective table as described in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md#selecting-mission-objectives).
+### Stratagem: Tactical Assessment (2)
+
+Play this at the end of the deployment phase, before rolling to see who is the First Player. The player may immediately discard their current objective and determine a new one by rolling two D6 on the Mission Objective table as described in the [Adeptus Titanicus rulebook](../missions/meeting_engagement.md#selecting-mission-objectives).
 
 ### Stratagem: Last Ditch Effort (1)
 
 Play this Stratagem when a friendly Titan falls due to the Laid Low or Wild Fire Catastrophic Damage effect. The controlling player may choose the direction the Titan falls, rather than determining it by rolling a Scatter dice. If, for whatever reason, both players are allowed to choose the direction the Titan falls, randomly determine the direction as normal and discard this Stratagem.
 
-Desperate Measures Stratagems Stratagem: Iron Resolve (1) This Stratagem can be purchased by any Loyalist player. Play this Stratagem when a Titan fails a Command check during the Strategy phase or when a Knight Banner fails a Command check to see if they become Shaken in any phase. That check is passed instead. This Stratagem can be purchased multiple times.
+---
+
+## Desperate Measures Stratagems
+
+### Stratagem: Iron Resolve (1)
+
+This Stratagem can be purchased by any Loyalist player. Play this Stratagem when a Titan fails a Command check during the Strategy phase or when a Knight Banner fails a Command check to see if they become Shaken in any phase. That check is passed instead. This Stratagem can be purchased multiple times.
 
 ### Stratagem: EMP Discharge (2)
 
@@ -157,6 +171,8 @@ This Stratagem can be purchased by any Loyalist player. Play this Stratagem duri
 ### Stratagem: Sacrificial Lock-on (2)
 
 This Stratagem can be purchased by any Loyalist player. Play this at the start of any Combat phase. Place the 5" Blast marker so that the central hole is entirely over a friendly model's base. Any unit touched by the marker suffers D3 Strength 10 hits, or 2D3 Strength 10 hits if the central hole of the Blast marker is entirely over its base. This attack does not ignore void shields, even if the friendly model the marker is centred over is within 2" of a Titan with active shields.
+
+---
 
 ## Tactical Support Stratagems
 
@@ -180,7 +196,11 @@ When this Stratagem is chosen, the player chooses one of their Titans that is no
 
 Play this Stratagem immediately after an enemy Titan has finished moving or making a turn. That unit suffers D3 S5 hits to its Legs. Shield saves cannot be made against these hits. If that unit suffers any Direct, Devastating or Critical Hits from this Stratagem, the unit discards any Order it has and is immediately issued a [Shutdown] order. This [Shutdown] order is removed in the End phase of that round.
 
-Stratagem:Tracer Cloud (1) Play this Stratagem at the start of any Strategy phase. Place the 5" Blast marker anywhere on the battlefield. A player may re- roll Hit rolls for attacks made against any unit underneath the marker. Remove the Blast marker at the end of the round.
+### Stratagem: Tracer Cloud (1)
+
+Play this Stratagem at the start of any Strategy phase. Place the 5" Blast marker anywhere on the battlefield. A player may re-roll Hit rolls for attacks made against any unit underneath the marker. Remove the Blast marker at the end of the round.
+
+---
 
 ## Experimental Warfare Stratagems
 

@@ -24,7 +24,7 @@
 
 **Special Rules**
 
-* **Squadron.** Warhound Titans can be formed into Squadrons of 2-3 Titans.
+* **Squadron:** Warhound Titans can be formed into Squadrons of 2-3 Titans.
 
 </div>
 
@@ -80,7 +80,7 @@
 
 **Special Rules**
 
-* **Ardex-Defensor Cannon.** When the Titan is activated in the Combat phase, each enemy unit that is within its Front or Rear arc, and within 6", suffers D3 Strength 5 hits.
+* **Ardex-Defensor Cannon:** When the Titan is activated in the Combat phase, each enemy unit that is within its Front or Rear arc, and within 6", suffers D3 Strength 5 hits.
 
 </div>
 
@@ -191,9 +191,9 @@
 
 **Special Rules**
 
-* **Lord Scion.** While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.
+* **Lord Scion:** While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.
 
-* **Agile.** Questoris Knights are not affected by Difficult terrain or Dangerous terrain.
+* **Agile:** Questoris Knights are not affected by Difficult terrain or Dangerous terrain.
 
 </div>
 
@@ -232,11 +232,11 @@
 
 **Special Rules**
 
-* **Lord Scion.** While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.
+* **Lord Scion:** While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.
 
-* **Agile.** Cerastus Knights are not affected by Difficult terrain or Dangerous terrain.
+* **Agile:** Cerastus Knights are not affected by Difficult terrain or Dangerous terrain.
 
-* **Knight Lancer Ion Gauntlet Shield.** If the Banner contains one or more Cerastus Knight Lancers, improve the Banner's Ion Shield save roll by 1.
+* **Knight Lancer Ion Gauntlet Shield:** If the Banner contains one or more Cerastus Knight Lancers, improve the Banner's Ion Shield save roll by 1.
 
 </div>
 
@@ -275,9 +275,9 @@
 
 **Special Rules**
 
-* **Macro-Extinction Protocols.** A Knight Atrapos may re-roll Hit rolls of a 1 when targeting units with a Scale 7 of higher.
+* **Macro-Extinction Protocols:** A Knight Atrapos may re-roll Hit rolls of a 1 when targeting units with a Scale 7 of higher.
 
-* **Blessed Autosimulacra.** During the Damage Control phase, roll a D6 for each Knight Atrapos within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
+* **Blessed Autosimulacra:** During the Damage Control phase, roll a D6 for each Knight Atrapos within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
 
 </div>
 
@@ -317,7 +317,7 @@
 
 **Special Rules**
 
-* **Acastus Knight Artillery.** If an Acastus Knight Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.
+* **Acastus Knight Artillery:** If an Acastus Knight Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.
 
 </div>
 
@@ -355,9 +355,9 @@
 
 **Special Rules**
 
-* **Acastus Knight Artillery.** If an Acastus Knight Asterius Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.
+* **Acastus Knight Artillery:** If an Acastus Knight Asterius Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.
 
-* **Blessed Autosimulacra.** During the Damage Control phase, roll a D6 for each Knight Asterius within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
+* **Blessed Autosimulacra:** During the Damage Control phase, roll a D6 for each Knight Asterius within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
 
 </div>
 
@@ -396,9 +396,9 @@
 
 **Special Rules**
 
-* **Blessed Autosimulacra.** During the Damage Control phase, roll a D6 for each Knight Styrix within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
+* **Blessed Autosimulacra:** During the Damage Control phase, roll a D6 for each Knight Styrix within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
 
-* **Ionic Flare Shield.** Decrease the Strength of all attacks made by a weapon with the [Blast] trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.
+* **Ionic Flare Shield:** Decrease the Strength of all attacks made by a weapon with the [Blast] trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.
 
 </div>
 
@@ -437,9 +437,9 @@
 
 **Special Rules**
 
-* **Blessed Autosimulacra.** During the Damage Control phase, roll a D6 for each Knight Magaera within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
+* **Blessed Autosimulacra:** During the Damage Control phase, roll a D6 for each Knight Magaera within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.
 
-* **Ionic Flare Shield.** Decrease the Strength of all attacks made by a weapon with the [Blast] trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.
+* **Ionic Flare Shield:** Decrease the Strength of all attacks made by a weapon with the [Blast] trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.
 
 </div>
 
@@ -639,13 +639,7 @@
 
 ---
 
-## Titans of Legend
-
-[Battlegroup Allegiances](battlegroup_allegiances.md)
-
----
-
-**Loyalist Titans of Legend**
+## Loyalist Titans of Legend
 
 <div class="unitCard" markdown>
 
@@ -660,11 +654,11 @@
 
 **[Weapons](weapon_charts.md#warlord-battle-titan-385-points-weapons)**
 
-**Arms.** Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.
+**Arms:** Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.
 
 **Special Rules**
 
-* **Marital Pride.** During the Combat phase, the Titan may push the reactor to re-roll any Hit rolls for a single weapon.
+* **Marital Pride:** During the Combat phase, the Titan may push the reactor to re-roll any Hit rolls for a single weapon.
 
 </div>
 
@@ -685,7 +679,7 @@
 
 **Special Rules**
 
-* **Advanced Reactor.** Advance the Reactor marker once when two reactor symbols are rolled on the Reactor Dice. If Machine Spirit is awakened, 'Wrathful' automatically applies.
+* **Advanced Reactor:** Advance the Reactor marker once when two reactor symbols are rolled on the Reactor Dice. If Machine Spirit is awakened, 'Wrathful' automatically applies.
 
 </div>
 
@@ -704,9 +698,9 @@
 
 **[Weapons](weapon_charts.md#reaver-battle-titan-250-points-weapons)**
 
-**Arms.** Gatling Blaster, Laser Blaster.
+**Arms:** Gatling Blaster, Laser Blaster.
 
-**Carapace.** Apocalypse Missile Launcher.
+**Carapace:** Apocalypse Missile Launcher.
 
 **Special Rules**
 
@@ -731,7 +725,7 @@
 
 **Special Rules**
 
-* **Will to Survive.** Add one to all Repair rolls made by this Titan.
+* **Will to Survive:** Add one to all Repair rolls made by this Titan.
 
 </div>
 
@@ -752,13 +746,13 @@
 
 **Special Rules**
 
-* **Beseech the Emperor.** In the Movement phase, this Titan can forgo its activation, doing nothing for that phase but counting as one of the player's activations. If you do so, restore the Titan's Void Shield level by D3, or 1 if the shields are collapsed. This cannot be used if the Titan has the VSG Burnout Damage Effect.
+* **Beseech the Emperor:** In the Movement phase, this Titan can forgo its activation, doing nothing for that phase but counting as one of the player's activations. If you do so, restore the Titan's Void Shield level by D3, or 1 if the shields are collapsed. This cannot be used if the Titan has the VSG Burnout Damage Effect.
 
 </div>
 
 ---
 
-**Traitor Titans of Legend**
+## Traitor Titans of Legend
 
 <div class="unitCard" markdown>
 
@@ -773,11 +767,11 @@
 
 **[Weapons](weapon_charts.md#warlord-battle-titan-385-points-weapons)**
 
-**Arms.** Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.
+**Arms:** Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.
 
 **Special Rules**
 
-* **Fuelled by Rage.** When using the Maximal Fire trait, 1s do not increase the reactor level. The first time the Titan suffers a Critical Hit, return the Reactor marker to the leftmost hole.
+* **Fuelled by Rage:** When using the Maximal Fire trait, 1s do not increase the reactor level. The first time the Titan suffers a Critical Hit, return the Reactor marker to the leftmost hole.
 
 </div>
 
@@ -796,13 +790,13 @@
 
 **[Weapons](weapon_charts.md#warlord-battle-titan-385-points-weapons)**
 
-**Arms.** Arioch Titan Power Claw, Sunfury Plasma Annihilator.
+**Arms:** Arioch Titan Power Claw, Sunfury Plasma Annihilator.
 
-**Carapace.** Paired Laser Blaster.
+**Carapace:** Paired Laser Blaster.
 
 **Special Rules**
 
-* **Towering Exemplar.** Friendly Titans within 12" add 1 to all Command checks and can re-roll rolls of 1 To Hit with weapons with the Melee trait. If Machine Spirit is awakened, 'Haughty' automatically applies.
+* **Towering Exemplar:** Friendly Titans within 12" add 1 to all Command checks and can re-roll rolls of 1 To Hit with weapons with the Melee trait. If Machine Spirit is awakened, 'Haughty' automatically applies.
 
 </div>
 
@@ -823,7 +817,7 @@
 
 **Special Rules**
 
-* **Kingslayer.** The Titan has the Hunting Auspex upgrade at no extra cost. Add 2 to Armour rolls for attacks made against Titans Scale 10 or larger.
+* **Kingslayer:** The Titan has the Hunting Auspex upgrade at no extra cost. Add 2 to Armour rolls for attacks made against Titans Scale 10 or larger.
 
 </div>
 
@@ -844,7 +838,7 @@
 
 **Special Rules**
 
-* **Ironclad.** When this Titan suffers a Devastating Hit, roll a D6. On a 6, the Titan loses 1 Structure point instead of 2.
+* **Ironclad:** When this Titan suffers a Devastating Hit, roll a D6. On a 6, the Titan loses 1 Structure point instead of 2.
 
 </div>
 
@@ -865,6 +859,6 @@
 
 **Special Rules**
 
-* **Solitary Hunter.** Cannot be part of a squadron. When issued a First Fire order, it may fire all weapons.
+* **Solitary Hunter:** Cannot be part of a squadron. When issued a First Fire order, it may fire all weapons.
 
 </div>

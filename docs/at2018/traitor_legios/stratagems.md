@@ -1,4 +1,4 @@
-Then ext few pages list Stratagems available to any battlegroup and those available exclusively to Traitor battlegroups. A Traitor battlegroup can select their Stratagems from any of those listed in this section as well as any Legio Specific Stratagems; further generic or Traitor specific Stratagems may be published in future supplements.
+The next few pages list Stratagems available to any battlegroup and those available exclusively to Traitor battlegroups. A Traitor battlegroup can select their Stratagems from any of those listed in this section as well as any Legio Specific Stratagems; further generic or Traitor specific Stratagems may be published in future supplements.
 
 All Stratagems shown here have previously been published in an Adeptus Titanicus supplement, however, some may have been adjusted to reflect player feedback or rules changes. As such, the rules published here take precedence over any presented in earlier Adeptus Titanicus supplements, and should be used in place of those.
 
@@ -15,6 +15,8 @@ Once per battle, play this during the Strategy phase. Place the 3" Blast marker 
 ### Stratagem: Blind Barrage (1)
 
 Once per battle, play this during the Strategy phase. Pick a unit on the battlefield. Any attacks that target it or are made by it suffer a -2 To Hit penalty for the duration of the round.
+
+---
 
 ## Tricks and Tactics Stratagems
 
@@ -82,7 +84,7 @@ Play this Stratagem in the first Strategy phase of the game. The battlefield is 
 
 Play this Stratagem in any Strategy phase. The Strategy phase immediately ends and all Orders are removed, with the exception of [Shutdown] orders.
 
-### Stratagem: Auspex Bafflers(2)
+### Stratagem: Auspex Bafflers (2)
 
 Play this Stratagem in any Strategy phase. The player chooses one of their Titans or Knight Banners. Until the end of the round, the chosen unit increases the To Hit roll penalty for being obscured by 1, i.e., -2 To Hit if at least 25% of the unit is obscured, or -3 To Hit if at least 50% of the unit is obscured.
 
@@ -142,6 +144,8 @@ Play this at the end of the deployment phase, before rolling to see who is the F
 
 Play this Stratagem when a friendly Titan falls due to the Laid Low or Wild Fire Catastrophic Damage effect. The controlling player may choose the direction the Titan falls, rather than determining it by rolling a Scatter dice. If, for whatever reason, both players are allowed to choose the direction the Titan falls, randomly determine the direction as normal and discard this Stratagem.
 
+---
+
 ## Warp Trickery Stratagems
 
 ### Stratagem: Localised Warp Storm (3)
@@ -167,6 +171,8 @@ This Stratagem can be purchased by any Traitor player. Play this Stratagem in th
 ### Stratagem: Aetheric Infusion (2)
 
 This Stratagem can be purchased by any Traitor player. Play this Stratagem in any phase. The player chooses one of their Titans and rolls a D10. On a 3+, immediately make a Repair roll for the Titan, adding 2 to their Servitor Clades for that roll. On a 2, the Titan takes D3 Devastating Hits to its Body. On a 1, the Titan immediately suffers Catastrophic Damage.
+
+---
 
 ## Tactical Support Stratagems
 
@@ -194,6 +200,8 @@ Play this Stratagem immediately after an enemy Titan has finished moving or maki
 
 Play this Stratagem at the start of any Strategy phase. Place the 5" Blast marker anywhere on the battlefield. A player may re- roll Hit rolls for attacks made against any unit underneath the marker. Remove the Blast marker at the end of the round.
 
+---
+
 ## Experimental Warfare Stratagems
 
 ### Stratagem: Homing Warheads (2)
@@ -215,6 +223,8 @@ Play this Stratagem in the first Strategy phase of the game. The player chooses 
 ### Stratagem: Override Signal (1)
 
 Play this Stratagem when a Titan (friend or foe) within 12" of a friendly Titan suffers Catastrophic Damage, before rolling on the Catastrophic Damage table. When rolling on the Catastrophic Damage table for the chosen Titan, add 4 to the result.
+
+---
 
 ## Tertiary Objectives
 

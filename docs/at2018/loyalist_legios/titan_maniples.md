@@ -334,7 +334,9 @@ A unit can only be forced to take this check once per round, i.e., if they pass,
 **Optional Components**
 
 - Two Warhound Titans
-- One Questoris or Cerastus Knight Banner Maniple Traits
+- One Questoris or Cerastus Knight Banner
+
+**Maniple Traits**
 
 Auspex Bafflers: Knight Banners included in a Dominus Battleforce Maniple cannot benefit from obscuring cover (see the [Adeptus Titanicus rulebook](../rulebook/basic_rules.md#the-combat-sequence)). If a Knight Banner from a Dominus Battleforce Maniple is wholly within 6" of a Titan from the same maniple (i.e., all Knights from the Banner are within 6" of the Titan), and both the Titan and at least one Knight from that Banner is visible to the attacker, attacks made against the Titan from more than 2" away from the Titan suffer a -1 modifier to the Hit roll.
 
@@ -383,6 +385,6 @@ Consuming Fire: Units within this maniple add 1 to the Dice value of any weapon 
 
 **Maniple Trait**
 
-FlexibleTactics: At the start of each Strategy phase, before any Orders are issued, the controlling player may choose a single Order for a Precept maniple - if multiple Precept maniples are present in a battlegroup, each maniple can pick a different Order. Until the end of the round, Titans within this maniple can be issued that Order on a 2+, ignoring any modifiers (positive or negative). Any Titan issued an Order other than the one chosen makes a Command check as normal.
+Flexible Tactics: At the start of each Strategy phase, before any Orders are issued, the controlling player may choose a single Order for a Precept maniple - if multiple Precept maniples are present in a battlegroup, each maniple can pick a different Order. Until the end of the round, Titans within this maniple can be issued that Order on a 2+, ignoring any modifiers (positive or negative). Any Titan issued an Order other than the one chosen makes a Command check as normal.
 
 </div>

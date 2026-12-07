@@ -35,41 +35,43 @@ Any Titan, except any Traitor Titans of Legend, within a Traitor Titan Legion or
 | 5 | **Distorted Form:** The warp entity has an ideal form and spends much of its time between battles shaping its new vessel in that image. At the start of each round's Movement phase, the Princeps Titan may distort its form. When it does so, the Titan may increase its base speed characteristic by 1" or increase its base manoeuvre characteristic by 1. This effect lasts until the end of the phase. |
 | 6 | **Shackled:** The warp entity is bound by powerful rituals that give its summoner a measure of control over it. When the Princeps' Titan is required to roll on the Awakened Entity table, they may roll two dice and pick which result applies. The same result can be rolled twice. |
 
+---
+
 ## Mutations
 
-## Base Mutations
+### Base Mutations
 
 When a Titan is designated as a Corrupted Titan, it must purchase a Base Mutation, chosen from the list below. A Corrupted Titan can only ever have one Base Mutation:
 
-### Preternatural Grace
+#### Preternatural Grace
 
 A Titan may be upgraded with this Base Mutation for +20 points. Once per round, a Titan with this mutation can declare Power to Locomotors! or Power to Stabilisers! without pushing its reactor.
 
-### Overwhelming Rage
+#### Overwhelming Rage
 
 A Titan may be upgraded with this Base Mutation for +15 points. A Titan with this mutation adds 1 to the Dice value of any weapons with the [Melee] trait (including Smash Attacks) that it is armed with. In addition, a Titan with this mutation may be issued a [Charge] order without the need to make a Command check.
 
-### Warp Conduit
+#### Warp Conduit
 
-A Titan may be upgraded with this Base Mutation for +20 points. Once per game, during the Combat phase, a Titan with this mutation may conjure an Aetheric Tempest. If they do so, choose a unit within 12" of the Titan - the chosen unit can be a different unit to one chosen as a target of the Titan's weapon but must be within the Titan's Front arc and within its line of sight. Thatunit suffers a single S10 hit against a location of your choice, ignoring Void and Ion Shields.
+A Titan may be upgraded with this Base Mutation for +20 points. Once per game, during the Combat phase, a Titan with this mutation may conjure an Aetheric Tempest. If they do so, choose a unit within 12" of the Titan - the chosen unit can be a different unit to one chosen as a target of the Titan's weapon but must be within the Titan's Front arc and within its line of sight. That unit suffers a single S10 hit against a location of your choice, ignoring Void and Ion Shields.
 
-### Unholy Vigour
+#### Unholy Vigour
 
 A Titan may be upgraded with this Base Mutation for +25 points. A Titan with this mutation counts as having suffered one less point of Critical Damage on each location for the purposes of determining Critical Damage Effects (but not for the purpose of determining when it suffers Catastrophic Damage). In addition, it repairs Critical Damage on a 4+ instead of a 5+.
 
-### Corrupting Presence
+#### Corrupting Presence
 
 A Titan may be upgraded with this Base Mutation for +20 points. Whenever a unit within 6" of one or more Titans with this mutation has to make void shield saves, it must make D3 additional saves. Corrupted Titans are not affected by this mutation.
 
-### Frozen Soul
+#### Frozen Soul
 
 A Titan may be upgraded with this Base Mutation for +15 points. During the Damage Control phase, a Titan with this upgrade may roll an additional two Repair dice. These dice can only be used on the Vent Plasma Repair Action.
 
-### Aetheric Conduit
+#### Aetheric Conduit
 
 A Titan may be upgraded with this Base Mutation for +10 points. Subtract 1 from the result of all Command checks made by units within 6" of one or more Titans with this mutation. Corrupted Titans are not affected by this mutation.
 
-## Additional Mutations
+### Additional Mutations
 
 A Corrupted Titan may purchase Additional Mutations, chosen from the list below, at the appropriate cost. The maximum number of Additional Mutations a Corrupted Titan can purchase is determined by its Scale, as shown in the table below:
 
@@ -82,54 +84,54 @@ A Corrupted Titan may purchase Additional Mutations, chosen from the list below,
 
 A Corrupted Titan's Base Mutation does not count as one of their maximum allowed Additional Mutations. Unless stated otherwise, a Corrupted Titan cannot take the same mutation more than once.
 
-### Writhing Carapace
+#### Writhing Carapace
 
 Any Corrupted Titan may be upgraded with the Writhing Carapace mutation for +15 points. Once per turn, at the start of the Strategy phase, a Titan with this mutation can replace their [Carapace] weapon for a different [Carapace] weapon their Titan class has access to of equal or lesser points value than their starting weapon. This counts as that Titan's activation for that Phase. Writhing Carapace is not an Order and can still be used even if the Strategy phase ends early, for example due to the Vox Blackout Stratagem. This mutation has no effect while the [Carapace] weapon is disabled.
 
-### Daemonic Bile
+#### Daemonic Bile
 
 Any Corrupted Titan may be upgraded with the Daemonic Bile mutation for +15 points. Once per round, during the Combat phase, a Titan with this mutation can spew Daemonic Bile. Daemonic Bile counts as an additional weapon and follows the rules for attacking as normal (see [page 33](../rulebook/basic_rules.md#the-combat-sequence) of the Adeptus Titanicus rulebook). Daemonic Bile has a Short Range of T, Long Range of -, Dice value of D3, S5 and the [Firestorm] and [Fusion] traits. This mutation cannot be used if the Titan has suffered Critical Damage to its head. Daemonic Bile is unaffected by Titan Legion rules (such as the Legio Infernus' Masters of Flame trait), Maniple rules (such as the Ignus Light Maniple) and cannot be upgraded with Wargear (such as the Legio Infernus' Clinging Phosphex).
 
-### Daemonic Ichor
+#### Daemonic Ichor
 
 Any Corrupted Titan may be upgraded with the Daemonic Ichor mutation for +10 points. When a Titan with this mutation suffers Catastrophic Damage, add 2 to its Scale when resolving a Magazine Detonation or Catastrophic Meltdown.
 
-### Chitinous Carapace
+#### Chitinous Carapace
 
 Any Corrupted Titan may be upgraded with the Chitinous Carapace mutation for +20 points. When a Titan with this mutation is hit in the Body or [Carapace] weapon by an attack, subtract 2 from the Armour roll. A Titan with this mutation cannot declare Power to Locomotors!
 
-### Empyrean Shroud
+#### Empyrean Shroud
 
 A Corrupted Titan with the Corrupting Presence or Warp Conduit Base Mutation may be upgraded with the Empyrean Shroud mutation for +20 points. Subtract 1 from the result of any Hit roll for attacks made against a Titan with this mutation. If a unit attacking a Titan with this mutation is within a number of inches equal to the Scale of the target Titan (i.e., for a Warlord it would be 10", a Reaver 8" etc.), the Empyrean Shroud ability has no effect.
 
-### Preternatural Regeneration
+#### Preternatural Regeneration
 
 Any Corrupted Titan may be upgraded with the Preternatural Regeneration mutation for +50 points. During the Damage Control phase, a Titan with this mutation rolls an additional 2 Repair dice when making a Repair roll.
 
-### Organic Protrusions
+#### Organic Protrusions
 
 Any Corrupted Titan may be upgraded with the Organic Protrusions mutation for +15 points. A Titan with this mutation changes the Dice value of their Smash Attacks to 3. In addition, all Smash Attacks made by this Titan have a short range of 2" instead of 1".
 
-### Pestilence Cloud
+#### Pestilence Cloud
 
 A Corrupted Titan with the Unholy Vigour Base Mutation may be upgraded with the Pestilence Cloud mutation for +15 points. Subtract 1 from the result of all Repair rolls made for any units within 7" of one or more Titans with this mutation. Units with the Unholy Vigour Base Mutation and Legio Mordaxis Titans are unaffected by this mutation.
 
 If a Legio Mordaxis Titan takes this mutation, the above effects do not apply. Instead, the range of its Techno-Toxin effects increases to 6" instead of 4". A Legio Mordaxis Titan does not need the Unholy Vigour Base Mutation to take Pestilence Cloud, though it does need a Base Mutation to do so.
 
-### Immaterial Shield
+#### Immaterial Shield
 
 A Corrupted Titan with the Preternatural Grace Base Mutation may be upgraded with the Immaterial Shield mutation for +25 points. Subtract 1 from all Hit rolls for attacks made against a Titan with this mutation while the Titan has active void shields. In addition, a Titan with this mutation gains a 5+ Shield save against attacks that normally bypass void shields, so long as the Titan has active void shields when attacked. If a unit targeting a Titan with this mutation is within 2" of this Titan, the Immaterial Shield mutation has no effect.
 
-### Aura of Fury
+#### Aura of Fury
 
 A Corrupted Titan with the Overwhelming Rage Base Mutation may be upgraded with the Aura of Fury mutation for +15 points. During the Strategy phase, if any unit within 12" of one or more Titans with this mutation is issued with an Order other than a [Charge] order it must make a Command check - this is done before the effects of the Order are resolved.
 
 If the check is failed, and the unit is a Titan, increase the Titan's reactor level by 1, or by 2 if the check was failed by 3 or more. If the check is failed and the unit is a Knight Banner, it immediately becomes Shaken. Units with the Overwhelming Rage Base Mutation are not affected by this mutation.
 
-### Gelid Aura
+#### Gelid Aura
 
 A Corrupted Titan with the Frozen Soul Base Mutation may be upgraded with the Gelid Aura mutation for +15 points. A Titan with this mutation, and all Titans within 6" of one or more Titans with this mutation, can Vent Plasma on a 3+ instead of a 4+. However, a Titan within 6" of one or more Titans with this mutation repairs Critical Damage to its Legs on a 6+. A Titan with the Frozen Soul Base Mutation is not affected by this condition and repairs Critical Damage to its Legs as normal.
 
-### Malicious Cacophony
+#### Malicious Cacophony
 
 A Corrupted Titan with the Aetheric Conduit or Preternatural Grace Base Mutation may be upgraded with the Malicious Cacophony mutation for +20 points. Subtract 1 from the result of any Command check made by a unit within 12" of a Titan with this mutation. If the Command check is made as part of issuing orders, subtract 2 from the result of the Command check instead. This effect is cumulative with the penalty suffered as part of the Aetheric Conduit Base Mutation. Corrupted Titans are not affected by this mutation.

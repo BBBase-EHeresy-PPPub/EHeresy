@@ -1,13 +1,3 @@
-## Legio Ignatum
-
-- **Title:** The Legio Ignatum Ordo Titanica
-- **Militaris Grade:** Primus (Maxis)
-- **Patent:** Pre-Imperial, Martian Mechanicum
-- **Warden Domain(s):** Mars (Forge World)
-- **Cognomen:** The Fire Wasps
-- **Allied War Houses:** The Anaktor Mors and the Freeblade Host
-- **Allegiance:** Fidelitas Exemplorum
-
 ## Legio Ignatum (Fire Wasps)
 
 ### Legio Trait: We Loyal Few
@@ -36,15 +26,7 @@ A Legio Ignatum Princeps Seniores' Personal Trait can either be generated from t
 | 2 | **Foe Slayer:** The Princeps believes that their honour will be restored only when every traitorous member of the Collegia Titanica lies dead, reserving a particular hatred for those of the Triad Ferrum Morgulus. During the Combat phase, the Princeps may choose one of their Titan's weapons. Add 1 to the result of all Armour rolls made with the chosen weapon. If the Princeps is targeting a Titan from Legio Mortis or Legio Tempestus, the Princeps may choose two of the Princeps' Titan's weapons to add 1 to the result. |
 | 3 | **Eternal Guardian:** The Princeps watched the world they vowed to defend burn when ordered to retreat, and now vow they will never yield a battlefield without a fight again. Once per Combat phase, the Princeps may re-roll a single Armour roll resulting from hits from any of their weapons if they have not moved (voluntarily or involuntarily) in the same round. |
 
-## Legio Gryphonicus
-
-- **Title:** The Legio Gryphonicus Ordo Titanica
-- **Militaris Grade:** Primus
-- **Patent:** Pre-Imperial, Martian Mechanicum
-- **Warden Domain(s):** Gryphonne IV (Forge World), the Gryphonne Octad, Paramar, Silusis Lex, Yana VI
-- **Cognomen:** The War Griffons
-- **Allied War Houses:** Coldshroud, Fvaber and Cadmus
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Gryphonicus (War Griffons)
 
@@ -78,15 +60,7 @@ A Legio Gryphonicus Princeps Seniores' Personal Trait can either be generated fr
 | 2 | **Master Duellist:** As far as I saw, Raal only ever did four things: eat, sleep, command Invictus Nova and fight in the duelling halls. His instincts were honed towards close-ranged fighting, whether he was using a chainsword or a laser destructor. Failed Hit rolls for the Princeps Seniores' Titan can be re-rolled when it is making attacks against a target which is within 8". |
 | 3 | **Hunter without Equal:** Elion was a slight man, with an unusually reserved demeanour for a Princeps. But when he sighted his prey, it was as though he became a beast uncaged. Roaring orders, screaming for blood - his rages were as terrifying as anything I've ever seen. The Princeps Seniores' Titan may re-roll any failed Hit rolls, not just Hit rolls of 1, when the Princeps Seniores' Titan attacks a target it has claimed (see the [Lust for Glory Legio trait](#legion-trait-lust-for-glory)). |
 
-## Legio Astorum
-
-- **Title:** The Legio Astorum Ordo Titanica
-- **Militaris Grade:** Primus
-- **Patent:** Pre-Imperial, Lucian Mechanicum
-- **Warden Domain(s):** Lucius (Forge World), Arrapolis V, Kamenka Troika, Tri-Narutt System
-- **Cognomen:** The Warp Runners
-- **Allied War Houses:** Hawkwood, Mortimer, Terryn
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Astorum (Warp Runners)
 
@@ -116,15 +90,7 @@ A Legio Astorum Princeps Seniores' Personal trait can either be generated from t
 | 2 | **Reckless Hubris:** Arrogance is a weakness only if it stands on a foundation of lies. The Princeps has utter faith in their abilities, and countless victories and defeated foes have done nothing but confirm this belief. Once each round, the Princeps' Titan can ignore the negative effects of a critically damaged system or a disabled weapon, firing the weapon as if it were functional. After the system or weapon is used, work out a single Strength 12 hit against the Titan's Body, ignoring the Titan's void shields. |
 | 3 | **Ancient MIU:** The ancient memories of the past commanders of the Princeps'Titan whisper tactical secrets to them in battle, though it takes a keen mind and strong will to sift through the babbling voices of dead forebears. Instead of making a Command check during the Strategy phase, the Princeps' Titan may be given a random Order. Roll the Order dice and apply the result to the Princeps' Titan. If a [Shutdown] order is rolled, the Princeps may ignore it if they choose. |
 
-## Legio Defensor
-
-- **Title:** The Legio Defensor Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Pre-Imperial, Satyraes Mechanicum
-- **Warden Domain(s):** Satyraes XII
-- **Cognomen:** The Nova Guard
-- **Allied War Houses:** Beaumaris, Sterlund
-- **Allegiance:** Fidelitas Pietas
+---
 
 ## Legio Defensor (Nova Guard)
 
@@ -158,15 +124,7 @@ A Legio Defensor Princeps Seniores' Personal Trait can either be generated from 
 | 2 | **Crusade Veteran:** Some Princeps of the Nova Guard have served since the early days of the Great Crusade, and are able to control their god-engines in ways that seem almost preternatural to their enemies. Once per game, when the Princeps successfully issues an [Emergency Repairs] order, they may immediately issue a second Order after its effects have been resolved. This second Order may be another [Emergency Repairs] order. Note that the Titan must adhere to the restrictions to movement and activation of both Orders. |
 | 3 | **Icon of the True:** The Princeps is a beacon of the cause, and when their Titan strides onto the field of battle, their allies grow ever more resolute. While the Princeps Titan is on the board, all Knight Banners and Titans from other friendly Legios add 1 to the dice roll when making Command checks. |
 
-## Legio Solaria
-
-- **Title:** The Legio Solaria Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Pre-Imperial, Tigrus Mechanicum
-- **Warden Domain(s):** Tigrus
-- **Cognomen:** The Imperial Hunters
-- **Allied War Houses:** Procon Vi
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Solaria (Imperial Hunters)
 
@@ -196,15 +154,7 @@ A Legio Solaria Princeps Seniores' Personal trait can either be generated from t
 | 2 | **Agile Minded:** One good hit deserves another, and the Princeps reacts to incoming fire or a charge with blinding speed and precision. Once per game, when the Princeps' Titan is hit by an attack, their Titan may respond in kind, interrupting the activation of an enemy unit and immediately making a single attack back at the attacker. |
 | 3 | **Swift Displacement:** The Princeps never lets their enemies get too close, luring them in and then falling back with equal speed so that their foes can be torn apart by close range firepower. Once per game, when an enemy Titan makes a Smash Attack as part of a [Charge] order against the Princeps' Titan, the Princeps may move their Titan D6" directly away from the attacker, after the enemy Titan has moved but before any Hit dice for the attack are rolled. This does not change the facing of the Princeps' Titan. |
 
-## Legio Atarus
-
-- **Title:** The Legio Atarus Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Post-Unification, Phaetonite Mechanicum
-- **Warden Domains:** Atar-Median (Forge World)
-- **Cognomen:** The Firebrands
-- **Allied War Houses:** Col'khak (Knight world of Atar-Plainitia)
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Atarus (Firebrands)
 
@@ -234,15 +184,7 @@ A Legio Atarus Princeps Seniores' Personal trait can either be generated from th
 | 2 | **Unconventional Thinker:** The Princeps has training in lateral-combative reasoning and sees things in the ebb and flow of battle that others might miss. This allows them to anticipate the actions of their enemies, or make sudden manoeuvres to catch their foes off-guard. Once per battle, after an enemy Titan has declared its action, but before it moves or fires, the Princeps' Titan can be moved D6" in any direction and its facing changed by up to 90°. This movement may not take the Titan through Blocking terrain or other models. |
 | 3 | **Shedim Drift Veteran:** The Princeps remembers well the betrayal at Shedim Drifts, where the Warmaster used the Firebrands as cannon fodder for his favoured Legio, and is eager to make the Traitors pay in kind. During the Combat phase, the Princeps may choose one of their Titan's weapons. Any Armour rolls resulting from hits by the weapon may be re-rolled this round. If the Princeps is targeting a Titan from the Death's Heads (Legio Mortis) or Tiger Eyes (Legio Fureans) Legios, then hits from all of the Princeps' Titan's weapons may re-roll their Armour rolls. |
 
-## Legio Metalica
-
-- **Title:** The Legio Metalica Ordo Titanica
-- **Militaris Grade:** Primus (Maxis)
-- **Patent:** Pre-Imperial, Metalicium Mechanicum
-- **Warden Domain(s):** Metalica (Forge World), Kolossi
-- **Cognomen:** The Iron Skulls
-- **Allied War Houses:** Krast, Raven, Vornherr
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Metalica (Iron Skulls)
 
@@ -272,15 +214,7 @@ A Legio Metalica Princeps Seniores' Personal trait can either be generated from 
 | 2 | **Diligent Commander:** The Princeps has seen battle across countless worlds and has decades of experience to draw upon when directing their troops. Once per round, at the end of the Strategy phase, the Legio Metalica player may choose a friendly Legio Metalica Titan within 6" of the Princeps Seniores' Titan. Make a Command check for that Titan. If the check is passed, the Titan may immediately be issued an Order, which replaces any Order it is currently issued with, of the player's choice. The Strategy phase then ends. [Emergency Repairs] orders cannot be replaced in this manner. |
 | 3 | **Godlike Benevolence:** Though the majesty of the god-engines cannot be matched, the Princeps is aware of the value of their smaller allies and bestows their guidance upon them where possible. Once per round, during the End phase, the player can choose a Knight Banner that is Shaken and make a Command check using this Princeps' Command value. If the test is passed, the Banner is no longer Shaken. |
 
-## Legio Astraman
-
-- **Title:** The Legio Astraman Ordo Titanica
-- **Militaris Grade:** Primus
-- **Patent:** Pre-Imperial, Graian Mechanicum
-- **Warden Domains:** Graia (Forge World), Nalindeer, Nanrzo VI, Rarendeer Station
-- **Cognomen:** The Morning Stars
-- **Allied War Houses:** Moritain
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Astraman (Morning Stars)
 
@@ -310,15 +244,7 @@ A Legio Astraman Princeps Seniores' Personal Trait can either be generated from 
 | 2 | **Diligent:** The Princeps is careful to ensure their Titan is always operating at peak condition, monitoring all systems even in the heat of battle. Once per game, during the Strategy phase, the Princeps' Titan may be issued an [Emergency Repairs] order without the need to make a Command check. |
 | 3 | **Immovable Bastion:** The Princeps believes in facing adversity head-on and will not baulk in the face of a charging foe. Once per game, after resolving the effects of an attack made against the Princeps' Titan by an enemy Titan as part of a [Charge] order, the Princeps' Titan may immediately make a Smash Attack, or an attack with a weapon with the [Melee] trait, against the attacking unit. |
 
-## Legio Praesagius
-
-- **Title:** The Praesagius Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Post-Unification, Martian Mechanicum
-- **Warden Domain(s):** Gantz (Forge World)
-- **Cognomen:** The True Messengers
-- **Allied War Houses:** Vornherr
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Praesagius (True Messengers)
 
@@ -348,15 +274,7 @@ A Legio Praesagius Princeps Seniores' Personal Trait can either be generated fro
 | 2 | **Natural Commander:** The Princeps is able to quickly assess the ebb and flow of battle, directing the engines under their command with ease. If the Princeps' Titan rolls a 9 or 10 for a Command check made when issuing Orders, they may issue the same Order to any or all of the Titans in their maniple (provided they do not already have an Order) without the need to make a Command check. |
 | 3 | **Crusader:** The Princeps is a true believer in the crusading spirit of their Legio, adhering to a doctrine of marching forwards with relentless purpose. Once per round, when moving in the Combat phase as part of a [Full Stride] order, the Princeps' Titan may fire one of its weapons after they have finished moving. Apply a -2 modifier to the Hit rolls. |
 
-## Legio Fortidus
-
-- **Title:** The Legio Fortidus Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Pre-Imperium. Martian Mechanicum
-- **Warden Domain(s):** Mars (Forge World), Bokiicatau (Legio Outpost), Molech (Legio Outpost)
-- **Cognomen:** The Dauntless
-- **Allied War Houses:** Knight Houses of Molech, Taranis, Zavora
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Fortidus (Dauntless)
 
@@ -386,15 +304,7 @@ A Legio Fortidus Princeps Seniores' Personal Trait can either be generated from 
 | 2 | **Immortal of Mars:** Arrogance drives the Princeps, who believes they were spared the betrayal on Mars by divine providence, and that they cannot die. The Princeps counts the effects of Critical Damage to their Titan's Head as one level lower than it is (i.e., Moderati Wounded and Princeps Wounded counts a Moderati Wounded and MIU Feedback, while Moderati Wounded and MIU Feedback counts only as MIU Feedback, while MIU Feedback alone is ignored). |
 | 3 | **Soldier of the Crusade:** The Princeps is the commander of a self-contained Great Crusade battlegroup, of the Legio but apart, and able to call upon its own devoted supporting units. Before forces are deployed, when choosing Stratagems, the Legio Fortidus player gains +1 Stratagem point if one or more Princeps with this Personal Trait is present in the force. |
 
-## Legio Crucius
-
-- **Title:** The Legio Crucius Ordo Titanica
-- **Militaris Grade:** Primus
-- **Patent:** Pre-Imperium, Ryzan Mechanicum
-- **Warden Domain(s):** Ryza (Forge World), Molech, Tassandar V, Zerindal
-- **Cognomen:** The Warmongers
-- **Allied War Houses:** No notable allies Pre-Heresy; Sidus, Taranis, Zavora
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Crucius (Warmongers)
 
@@ -424,15 +334,7 @@ A Legio Crucius Princeps Seniores' Personal Trait can either be generated from t
 | 2 | **Mechanicum Born:** The Princeps was drawn from the Magos of Ryza and is closer to their god-machine than their more mortal counterparts as a result. Once in each Damage Control phase, you can re-roll one of the Repair dice for the Princeps Seniores' Titan, though you must accept the second result, even if it is worse. |
 | 3 | **Black Banner:** The Princeps hails from one of the Legio's remote outpost fortresses, loyal to their home world before either the Emperor or the Warmaster. If the Princeps' battlegroup does not have a Tertiary Objective (as part of a Stratagem or Mission), it gains the Salvation of Crucius Tertiary Objective. A battlegroup with this objective earns 5 Victory points at the end of the game if their Princeps Seniores' Titan was not destroyed or Structurally Compromised. |
 
-## Legio Honorum
-
-- **Title:** The Legio Honorum Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Pre-Imperial, Martian Mechanicum
-- **Warden Domain(s):** Bezcrox IV (Forge-fortress), Jakarai Cluster, Zenn Prime (Forge-fortress)
-- **Cognomen:** Death Bolts I
-- **Allied War Houses:** Arundel, Zavora
-- **Allegiance:** Fidelitas Exemplorum
+---
 
 ## Legio Honorum (Death Bolts I)
 
@@ -462,15 +364,7 @@ A Legio Honorum Princeps Seniores' Personal Trait can either be generated from t
 | 2 | **Stubborn:** Once they have set their mind upon a solution, it is rare for the Princeps to stray. The Princeps may always be issued Orders during the Strategy phase, even if normally unable to do so, e.g., due to Vox Blackout or because a friendly Titan has failed their Command check when being issued an Order. |
 | 3 | **Iron Resolve:** The will of the Princeps will never be broken and those that have strayed from their oaths will be punished for their treachery. The Princeps Seniores' Titan always benefits from the Resolute and Unbowed Legio Specific Trait, even if it has moved less than 4" that round, so long as the attack originates from within the Titan's Front arc. |
 
-## Legio Osedax
-
-- **Title:** The Legio Osedax Ordo Titanica
-- **Militaris Grade:** Primus (Minoris)
-- **Patent:** Pre-Imperial, Phaetonite Orthodox Mechanicum
-- **Warden Domain(s):** Phaeton (Forge World)
-- **Cognomen:** The Cockatrices
-- **Allied War Houses:** Skramasax, Mehdrisur, Arx Canis
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Osedax (The Cockatrices)
 
@@ -500,15 +394,7 @@ A Legio Osedax Princeps Seniores' Personal Trait can either be generated from th
 | 2 | Careful Planner:The Princeps places their trust in carefully-laid strategies, devising all manner of counter- ploys for potential threats. Once per game, the Legio Osedax player can reuse a Stratagem that cost 1 or fewer Stratagem points and has been used earlier in the battle by the Legio Osedax player. The Princeps must be on the battlefield to use this ability. If the Stratagem is one that can be used more than once (i.e., Artillery Bombardment), it may instead be used twice in one phase by the Legio Osedax player. |
 | 3 | **Lightning Assault:** The Princeps is known for practicing swift attacks, bearing down upon their foe with deadly intent. After both players have deployed, but before players determine who is the First Player, Titans within the Princeps Seniores' maniple may immediately make a move. Each Titan may move no more than 6" when making this move. Any Titan that moves in this way cannot be issued Orders during the first round. |
 
-## Legio Oberon
-
-- **Title:** The Legio Oberon Ordo Titanica
-- **Militaris Grade:** Tertius
-- **Patent:** Post-Unification, Accatran Mechanicum
-- **Warden Domain(s):** Anvari (Forge World)
-- **Cognomen:** Death Bolts II
-- **Allied War Houses:** Orhlacc, Vyronii
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Oberon (Death Bolts II)
 
@@ -538,15 +424,7 @@ A Legio Oberon Princeps Seniores' Personal Trait can either be generated from th
 | 2 | **Peerless Commander:** The Princeps commands both Titans and Knights with great skill, directing their efforts even as they unleash their anger upon a foe. Friendly Knight Banners with at least one model within 6" of the Princeps' Titan automatically pass Command checks when testing to see if they are Shaken or recover from being Shaken. |
 | 3 | **Tactical Genius:** Even amongst a Legio famed for their robust tactics, the Princeps excels at developing near foolproof plans. Before forces are deployed, when choosing Stratagems, the Legio Oberon player gains +1 Stratagem point if one or more Princeps with this Personal Trait is present in the force. |
 
-## Legio Venator
-
-- **Title:** The Legio Venator Ordo Titanica
-- **Militaris Grade:** Secundus
-- **Patent:** Pre-Imperial, Arachnian Mechanicum
-- **Warden Domain(s):** Arachnus (Forge World), M'khand (secondary forge-fortress)
-- **Cognomen:** The Iron Spiders
-- **Allied War Houses:** Numerous Freeblade associations
-- **Allegiance:** Unconfirmed (major element Fidelitas Constantus)
+---
 
 ## Legio Venator (Iron Spiders)
 
@@ -576,15 +454,7 @@ A Legio Venator Princeps Seniores' Personal Trait can either be generated from t
 | 2 | **Crusade Veteran:** Many Princeps of Legio Venator spent long decades fighting within the Expeditionary fleets, and are able to control their god-engines with seemingly preternatural skill. Once per game, after resolving a Repair roll made as part of an [Emergency Repairs] order, the Princeps may discard the Order and immediately be issued a second Order. This second Order can be another [Emergency Repairs] order. Even if an [Emergency Repairs] order is removed in this manner, the Princeps' Titan can still only be activated in either the subsequent Movement phase or Combat phase of that round as normal. |
 | 3 | **Superior Tactician:** The Princeps is well-practiced in commanding Titans in battle, and is capable of drawing up intricate plans with built-in redundancies. Before forces are deployed, when choosing Stratagems, the Legio Venator player gains +1 Stratagem point if one or more Princeps with this Personal Trait is present in the force. |
 
-## Legio Lysanda
-
-- **Title:** The Legio Lysanda Ordo Titanica
-- **Militaris Grade:** Tertius
-- **Patent:** Post-Unification, Konorian Mechanicum
-- **Warden Domain(s):** The Eastern Fringe, Karadozit (Forge-fortress), Yandrill Prime (Forge-fortress)
-- **Cognomen:** Sentinels of the Edge
-- **Allied War Houses:** None
-- **Allegiance:** Fidelitas Constantus
+---
 
 ## Legio Lysanda (Sentinels Of The Edge)
 

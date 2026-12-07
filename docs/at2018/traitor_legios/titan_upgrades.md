@@ -24,6 +24,8 @@ Any Titan can be upgraded with Bastion Shielding for +10 points. Once per game, 
 
 Any Titan can be upgraded with an Oath Banner for +5 points. Friendly Knight Banners within 6" of a Titan with an Oath Banner can re-roll Command checks to see if they become Shaken.
 
+---
+
 ## Traitor Titan Upgrades
 
 ### Traitor Specific Wargear: Singular Purpose
