@@ -160,17 +160,19 @@ A Banner can be issued orders in the same way as a Titan. It cannot be issued Da
 
 When a Banner is activated in the Movement phase, each Knight can move up to the Banner's Speed characteristic in inches. Knights are considered to have a 360° Front arc, and can make as many turns as they wish as they move. When the Banner has finished moving, each must be within 3" of another Knight in the Banner - Knight Banners operate in much closer proximity than Titan Squadrons, especially when facing larger war engines. If any of the Knights are outside of this range, the Banner is Shaken - see [page 47](#shaken-banners).
 
+<span style="color: darkmagenta">If acting under [Charge] orders, a Knight Banner works differently than a Titan. While acting under Charge orders, models in a Knight Banner are unable to change direction once they start moving and can only move in a straight line. However, once they have finished moving, each Knight that is within range can immediately make either a Smash Attack (see [page 36](basic_rules.md#smash-attacks)) against units that are of the same Scale or a smaller Scale than themselves, or an attack with a weapon that has the [Melee] trait regardless of Scale. For each full 3" that the Banner moved before attacking, one Knight may add 1 to the Dice value of one of its weapons.</span>
+
 ### Banners in the Damage Control Phase
 
 Banners cannot be activated in the Damage Control phase.
 
 ### Banners in the Combat Phase
 
-When a Banner is activated in the Combat phase, it follows the Combat Sequence as if it were a Titan. Instead of attacking with each Knight individually, make an attack with each different weapon in turn. For each weapon, multiply the Dice characteristic by the number of Knights in the Banner that are equipped with that weapon, and which are within range and line of sight of the target. For example, if a Banner has two Knights armed with rapid fire battle cannon (Dice 2) and one Knight armed with a thermal cannon (Dice 1), it would roll four dice when attacking with the battle cannon and one dice when attacking with the thermal cannon. If some Knights are within 2" of the target and others are further away, roll using Ballistic Skill for those that are further, and Weapon Skill for those that are within 2".
+When a Banner is activated in the Combat phase, it follows the Combat Sequence as if it were a Titan. Instead of attacking with each Knight individually, make an attack with each different weapon in turn. ~~For each weapon, multiply the Dice characteristic by the number of Knights in the Banner that are equipped with that weapon, and which are within range and line of sight of the target.~~ <span style="color: darkmagenta">For each weapon, multiply the Dice characteristic by the number of weapons of that type within the Banner.</span> For example, if a Banner has two Knights armed with rapid fire battle cannon (Dice 2) and one Knight armed with a thermal cannon (Dice 1), it would roll four dice when attacking with the battle cannon and one dice when attacking with the thermal cannon. If some Knights are within 2" of the target and others are further away, roll using Ballistic Skill for those that are further, and Weapon Skill for those that are within 2".
 
 When determining line of sight for a Banner, Knights within the Banner do not block the view of others. Also, remember that Knights have a 360° Front arc, so their weapons can fire in any direction. All of the weapons in a Banner must be fired at the same target, unless the Banner has [Split Fire] orders, at which point each weapon can be directed at a different target.
 
-Banners cannot make Smash Attacks.
+~~Banners cannot make Smash Attacks.~~ <span style="color: darkmagenta">Banners can only make Smash Attacks against other units that are of the same Scale or a smaller Scale than themselves.</span>
 
 **Attacking Banners.** When attacking a Banner, pick a single Knight in the Banner to be the target of the attack. This model is used for purposes of range, line of sight and so on. However, any damage that is caused is applied to the Banner as a whole. As Banners do not have Side or Rear arcs, these do not cause modifiers to the Damage roll.
 

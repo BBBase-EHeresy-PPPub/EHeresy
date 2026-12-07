@@ -88,7 +88,7 @@ Stratagem:The Long Retreat (1) This Stratagem can be purchased by any Loyalist p
 
 ### Stratagem: Martian Servitor Clades (3)
 
-This Stratagem can be purchased by any Loyalist player. Play this Stratagem at the beginning of any Damage Control phase. Until the end of the Strategy phase, each of the player's Titans adds two Repair dice to their Servitor Clades. In addition, if the player's opponent is fielding any Legio Mortis or Legio Tempestus Titans, they may re-roll any results of 1 on the Repair dice.
+This Stratagem can be purchased by any Loyalist player. Play this Stratagem at the beginning of any Damage Control phase. ~~Until the end of the Strategy phase, each of the player's Titans adds two Repair dice to their Servitor Clades.~~ <span style="color: darkmagenta">Until the end of the next Strategy phase, each of the player’s Titans adds two Repair dice to their Servitor Clades.</span> In addition, if the player's opponent is fielding any Legio Mortis or Legio Tempestus Titans, they may re-roll any results of 1 on the Repair dice.
 
 ### Stratagem: Strafing Run (2)
 

@@ -37,7 +37,7 @@ Each Battle level has an Underdog Margin. If one player's Battle Rating is highe
 | 1‑3 | 4 |
 | 4‑6 | 6 |
 | 7‑9 | 10 |
-| 9+ | 15 |
+| ~~9+~~ <span style="color: darkmagenta">10+</span> | 15 |
 
 **Secondary Objective: Minimise Losses.** At the start of the battle, each player calculates the total Scale of their units. If they still have at least half their starting total at the end of the battle, they score 5 Victory points.
 

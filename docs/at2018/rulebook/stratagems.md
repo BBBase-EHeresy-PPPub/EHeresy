@@ -22,15 +22,21 @@ If a player's battlegroup contains any Squadrons (see [page 45](advanced_rules.m
 
 ### Sabotage (2)
 
-Play this Stratagem at the start of any phase. Pick an enemy unit which does not currently have [Shutdown] orders, remove its current order (if any), then roll an Order dice - the unit immediately takes the order shown. If it cannot be issued that order, re-roll the dice.
+~~Play this Stratagem at the start of any phase. Pick an enemy unit which does not currently have [Shutdown] orders, remove its current order (if any), then roll an Order dice - the unit immediately takes the order shown. If it cannot be issued that order, re-roll the dice.~~
+
+<span style="color: darkmagenta">Play this Stratagem at the start of any phase. Pick an enemy unit which does not currently have [Shutdown] orders, remove its current Order (if any), then roll an Order dice – the unit immediately takes the Order shown. If it cannot be issued that Order, only its current Order is removed – no new Order is given.</span>
 
 ### Thermal Mines (2)
 
-Play this Stratagem immediately after an enemy unit finishes moving or making a turn. That unit suffers D3 Strength 10 hits to its legs. Shield saves cannot be made against the hits.
+~~Play this Stratagem immediately after an enemy unit finishes moving or making a turn. That unit suffers D3 Strength 10 hits to its legs. Shield saves cannot be made against the hits.~~
+
+<span style="color: darkmagenta">Play this Stratagem immediately after an enemy unit finishes moving or making a turn. Roll a D6. On a 2 or more, that unit suffers D3 Strength 8 hits; a Titan takes these hits to its Legs. Shield saves cannot be made against the hits. On a 1, nothing happens but the Stratagem is not discarded and can be played again in a subsequent round.</span>
 
 ### Voidbreaker Field (2)
 
-Play this Stratagem immediately after an enemy unit with active void shields finishes moving or making a turn. Roll a D6. On a 2 or more, the opposing player must immediately make a number of Shield saves equal to the number rolled on the D6. On a 1, the Stratagem can be used a second time, in a subsequent turn.
+~~Play this Stratagem immediately after an enemy unit with active void shields finishes moving or making a turn. Roll a D6. On a 2 or more, the opposing player must immediately make a number of Shield saves equal to the number rolled on the D6. On a 1, the Stratagem can be used a second time, in a subsequent turn.~~
+
+<span style="color: darkmagenta">Play this Stratagem immediately after an enemy unit with active void shields finishes moving or making a turn. Roll a D6. On a 2 or more, the opposing player must immediately make a number of Shield saves equal to the number rolled on the D6. On a 1, nothing happens but the Stratagem is not discarded and can be played again in a subsequent round.</span>
 
 ## Ranged Support
 

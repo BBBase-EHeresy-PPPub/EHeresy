@@ -32,7 +32,7 @@ Any Loyalist Titan may be upgraded with a Spark of Vengeance for +10 points. Whe
 
 ### Loyalist Specific Wargear: Vortex Payload
 
-Any Loyalist Titan equipped with a Warp Missile can be upgraded with a Vortex Payload for +20 points. Each of the Titan's weapons must be upgraded separately. A Warp Missile upgraded with a Vortex Payload loses the [Warp] trait and gains the [Vortex] trait. However, the X value of the [Limited] trait cannot be changed in any way, i.e., it will always be Limited (1).
+Any Loyalist Titan equipped with a Warp Missile can be upgraded with a Vortex Payload for +20 points. <span style="color: darkmagenta">A maximum of one Titan with a Warp Missile may be upgraded with a Vortex Payload for each maniple within the battlegroup. The upgraded Titans do not have to be part of different maniples so long as the requirement is met.</span> Each of the Titan's weapons must be upgraded separately. A Warp Missile upgraded with a Vortex Payload loses the [Warp] trait and gains the [Vortex] trait. However, the X value of the [Limited] trait cannot be changed in any way, i.e., it will always be Limited (1).
 
 ### Loyalist Specific Wargear: Aquila Benedictus
 

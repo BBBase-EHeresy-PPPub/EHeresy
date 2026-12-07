@@ -159,7 +159,7 @@ In the Combat phase, players have a chance to attack with each of their units. P
 5. Resolve hits:
     1. Opponent makes Shield saves, or
     2. Make the Armour roll
-6. Repeat steps 2-5 for each remaining weapon.
+6. Repeat steps 2-5 for each remaining weapon <span style="color: darkmagenta">you wish to attack with</span>.
 
 ---
 
@@ -167,7 +167,7 @@ In the Combat phase, players have a chance to attack with each of their units. P
 
 A Princeps must maintain a cool head in the midst of battle. There may be a dozen contacts closing in or there may be severe damage to the Titan's systems, but the training of a Princeps urges them to close out everything and follow a simple mantra: select target, range, execute, repeat.
 
-When a unit is activated, it attacks with all of its weapons, following these steps:
+~~When a unit is activated, it attacks with all of its weapons, following these steps:~~ <span style="color: darkmagenta">When a unit is activated it may attack with all of its weapons, following these steps:</span>
 
 1. **Select Target.** Declare a target for the unit's attacks. Note that measuring the range to the target or checking which arc it is within is not allowed at this step.
 
