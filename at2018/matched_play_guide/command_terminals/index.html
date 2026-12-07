@@ -1,0 +1,5704 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://epicheresy.ru/at2018/matched_play_guide/command_terminals/">
+      
+      
+        <link rel="prev" href="../weapon_charts/">
+      
+      
+        <link rel="next" href="../../missions/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/EH_Favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Command Terminals - Epic Heresy</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="adeptus-titanicus" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#titans" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Epic Heresy" class="md-header__button md-logo" aria-label="Epic Heresy" data-md-component="logo">
+      
+  <img src="../../assets/AT_logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Epic Heresy
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Command Terminals
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../rulebook/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Rulebook
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Matched Play Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../missions/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Missions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../campaign_compendium/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Campaign Compendium
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../loyalist_legios/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Loyalist Legios
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../traitor_legios/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Traitor Legios
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="/li2023/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  [ Legions Imperialis ]
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Epic Heresy" class="md-nav__button md-logo" aria-label="Epic Heresy" data-md-component="logo">
+      
+  <img src="../../assets/AT_logo.png" alt="logo">
+
+    </a>
+    Epic Heresy
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../rulebook/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rulebook
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rulebook
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/the_rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/basic_rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basic Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/advanced_rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/optional_rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/assembling_a_battlegroup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembling a Battlegroup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/fighting_a_battle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fighting a Battle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/stratagems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stratagems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/additional_stratagems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional Stratagems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/open_play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open Play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/narrative_play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Narrative Play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/matched_play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matched Play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/legions_of_the_adeptus_titanicus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Legions of the Adeptus Titanicus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rulebook/latest_faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Latest FAQ & Errata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matched Play Guide
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Matched Play Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../organised_play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organised Play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../running_an_event_tournaments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running an Event: Tournaments
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../doubles_and_narrative_events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doubles Events & Narrative Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../battlegroup_allegiances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix: Battlegroup Allegiances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rules References
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rules References
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rules_references/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rules References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weapon_charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weapon Charts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Terminals
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Terminals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#titans" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Titans
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Titans">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#warhound-scout-titan-180-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warhound Scout Titan [180 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reaver-battle-titan-250-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reaver Battle Titan [250 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warlord-battle-titan-385-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warlord Battle Titan [385 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warbringer-nemesis-titan-325-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warbringer Nemesis Titan [325 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dire-wolf-heavy-scout-titan-210-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dire Wolf Heavy Scout Titan [210 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warmaster-heavy-battle-titan-850-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warmaster Heavy Battle Titan [850 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warmaster-iconoclast-heavy-battle-titan-850-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warmaster Iconoclast Heavy Battle Titan [850 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warlord-sinister-psi-titan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warlord-Sinister Psi-Titan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#knights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Knights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Knights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cerastus-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cerastus Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cerastus-knight-atrapos-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cerastus Knight Atrapos Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acastus-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acastus Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acastus-knight-asterius-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acastus Knight Asterius Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-styrix-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Styrix Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-magaera-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Magaera Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#armiger-knights-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Armiger Knights Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moirax-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moirax Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dark-mechanicum-stalkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dark Mechanicum Stalkers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dark Mechanicum Stalkers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#serperos-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Serperos Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#errax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tenebrax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tenebrax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scintillax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scintillax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#titans-of-legend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Titans of Legend
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Titans of Legend">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bellator-magno-395-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bellator Magno [395 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ignis-ferrus-410-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ignis Ferrus [410 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iracundos-260-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iracundos [260 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lucius-pretorian-290-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lucius Pretorian [290 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dawn-of-enlightenment-275-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dawn of Enlightenment [275 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hammer-of-tyrants-415-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hammer of Tyrants [415 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#penumbral-reaper-405-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Penumbral Reaper [405 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iben-faruk-180-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iben Faruk [180 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vestiti-ferrus-275-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vestiti Ferrus [275 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mantellum-fulmen-205-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mantellum Fulmen [205 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../missions/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Missions
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Missions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/rulebook_narrative_missions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Narrative Missions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/meeting_engagement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meeting Engagement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/iron_crusade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Iron Crusade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/battle_of_molech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Battle of Molech
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/cataclysm_of_iron/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Cataclysm of Iron
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/battle_for_ryza/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Battle for Ryza
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/beta_garmon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The War for Beta-Garmon
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/beast_hunt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Beast Hunt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/white_dwarf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    White Dwarf
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/siege_of_kado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Siege of Kado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_12" id="__nav_3_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Echoes of Glory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Echoes of Glory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/echoes_of_glory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/death_worlds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Death Worlds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/forge_worlds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forge Worlds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/hive_worlds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hive Worlds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../missions/open_engine_war/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open Engine War
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../campaign_compendium/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campaign Compendium
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Campaign Compendium
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign_compendium/creating_a_titan_legion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creating a Titan Legion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign_compendium/household_marches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Household Marches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign_compendium/adeptus_titanicus_campaigns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adeptus Titanicus Campaigns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign_compendium/hostile_battlefields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hostile Battlefields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../loyalist_legios/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loyalist Legios
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Loyalist Legios
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/allegiances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Battlegroup Allegiances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/assembling_a_battlegroup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembling a Battlegroup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/titan_maniples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titan Maniples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/loyalist_titan_legions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loyalist Titan Legions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/loyalist_knight_households/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loyalist Knight Households
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/the_ordo_sinister/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Ordo Sinister
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/titan_upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titan Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loyalist_legios/stratagems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stratagems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../traitor_legios/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traitor Legios
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Traitor Legios
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/allegiances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Battlegroup Allegiances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/assembling_a_battlegroup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembling a Battlegroup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/titan_maniples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titan Maniples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/traitor_titan_legions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traitor Titan Legions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/traitor_knight_households/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traitor Knight Households
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/titanica_infernus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titanica Infernus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/titan_upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titan Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../traitor_legios/stratagems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stratagems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/li2023/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [ Legions Imperialis ]
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#titans" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Titans
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Titans">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#warhound-scout-titan-180-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warhound Scout Titan [180 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reaver-battle-titan-250-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reaver Battle Titan [250 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warlord-battle-titan-385-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warlord Battle Titan [385 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warbringer-nemesis-titan-325-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warbringer Nemesis Titan [325 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dire-wolf-heavy-scout-titan-210-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dire Wolf Heavy Scout Titan [210 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warmaster-heavy-battle-titan-850-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warmaster Heavy Battle Titan [850 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warmaster-iconoclast-heavy-battle-titan-850-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warmaster Iconoclast Heavy Battle Titan [850 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warlord-sinister-psi-titan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warlord-Sinister Psi-Titan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#knights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Knights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Knights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cerastus-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cerastus Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cerastus-knight-atrapos-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cerastus Knight Atrapos Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acastus-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acastus Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acastus-knight-asterius-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acastus Knight Asterius Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-styrix-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Styrix Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#questoris-knight-magaera-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Questoris Knight Magaera Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#armiger-knights-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Armiger Knights Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moirax-knight-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moirax Knight Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dark-mechanicum-stalkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dark Mechanicum Stalkers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dark Mechanicum Stalkers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#serperos-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Serperos Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#errax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tenebrax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tenebrax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scintillax-stalker-banner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scintillax Stalker Banner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#titans-of-legend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Titans of Legend
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Titans of Legend">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bellator-magno-395-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bellator Magno [395 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ignis-ferrus-410-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ignis Ferrus [410 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iracundos-260-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iracundos [260 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lucius-pretorian-290-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lucius Pretorian [290 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dawn-of-enlightenment-275-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dawn of Enlightenment [275 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hammer-of-tyrants-415-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hammer of Tyrants [415 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#penumbral-reaper-405-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Penumbral Reaper [405 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iben-faruk-180-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iben Faruk [180 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vestiti-ferrus-275-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vestiti Ferrus [275 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mantellum-fulmen-205-points-weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mantellum Fulmen [205 Points + Weapons]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Command Terminals</h1>
+
+<h2 id="titans">Titans</h2>
+<div class="unitCard">
+<h3 id="warhound-scout-titan-180-points-weapons">Warhound Scout Titan [180 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warhound Scout Titan</td>
+<td style="text-align: center;">8"/12"</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">3/5</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Location</th>
+<th style="text-align: center;">Structure Points</th>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Head</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">11-13</td>
+<td style="text-align: center;">14-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Body</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10-11</td>
+<td style="text-align: center;">12-13</td>
+<td style="text-align: center;">14+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Legs</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Plasma Reactor:</strong> Green → Yellow → Orange → Orange → Red</p>
+<p><strong>Void Shields:</strong> 3+ → 4+ → 4+ → X</p>
+<p><strong><a href="../weapon_charts/#warhound-scout-titan-180-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Squadron.</strong> Warhound Titans can be formed into Squadrons of 2-3 Titans.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="reaver-battle-titan-250-points-weapons">Reaver Battle Titan [250 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Reaver Battle Titan</td>
+<td style="text-align: center;">6"/9"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Location</th>
+<th style="text-align: center;">Structure Points</th>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Head</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">11-13</td>
+<td style="text-align: center;">14-16</td>
+<td style="text-align: center;">17+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Body</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">10-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Legs</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">11-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Plasma Reactor:</strong> Green → Green → Yellow → Yellow → Orange → Red</p>
+<p><strong>Void Shields:</strong> 3+ → 3+ → 4+ → 4+ → X</p>
+<p><strong><a href="../weapon_charts/#reaver-battle-titan-250-points-weapons">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="warlord-battle-titan-385-points-weapons">Warlord Battle Titan [385 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warlord Battle Titan</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Location</th>
+<th style="text-align: center;">Structure Points</th>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Head</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15-16</td>
+<td style="text-align: center;">17+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Body</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">12-13</td>
+<td style="text-align: center;">14-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+<tr>
+<td style="text-align: left;">Legs</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15-16</td>
+<td style="text-align: center;">17+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Plasma Reactor:</strong> Green → Green → Yellow → Yellow → Orange → Orange → Red</p>
+<p><strong>Void Shields:</strong> 3+ → 3+ → 3+ → 4+ → 4+ → X</p>
+<p><strong><a href="../weapon_charts/#warlord-battle-titan-385-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Ardex-Defensor Cannon.</strong> When the Titan is activated in the Combat phase, each enemy unit that is within its Front or Rear arc, and within 6", suffers D3 Strength 5 hits.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="warbringer-nemesis-titan-325-points-weapons">Warbringer Nemesis Titan [325 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warbringer Nemesis Titan</td>
+<td style="text-align: center;">5"/7"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warbringer-nemesis-titan-325-points-weapons">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="dire-wolf-heavy-scout-titan-210-points-weapons">Dire Wolf Heavy Scout Titan [210 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Dire Wolf Heavy Scout Titan</td>
+<td style="text-align: center;">7"/11"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">2/4</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#dire-wolf-heavy-scout-titan-210-weapons">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="warmaster-heavy-battle-titan-850-points-weapons">Warmaster Heavy Battle Titan [850 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warmaster Heavy Battle Titan</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">1/3</td>
+<td style="text-align: center;">6</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warmaster-heavy-battle-titan-850-points-weapons">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="warmaster-iconoclast-heavy-battle-titan-850-points-weapons">Warmaster Iconoclast Heavy Battle Titan [850 Points + Weapons]</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warmaster Iconoclast Heavy Battle Titan</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">1/3</td>
+<td style="text-align: center;">6</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warmaster-iconoclast-titan-850-points-weapons">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="warlord-sinister-psi-titan">Warlord-Sinister Psi-Titan</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Warlord-Sinister Psi-Titan</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../../loyalist_legios/the_ordo_sinister/">The Ordo Sinister</a></p>
+<p><strong><a href="../weapon_charts/#warlord-sinister-psi-titan-685-points-weapons">Weapons</a></strong></p>
+</div>
+<h2 id="knights">Knights</h2>
+<div class="unitCard">
+<h3 id="questoris-knight-banner">Questoris Knight Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Banner</td>
+<td style="text-align: center;">10"</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2-3</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Lord Scion</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">50</td>
+</tr>
+<tr>
+<td style="text-align: left;">Questoris Knight Scion Martial</td>
+<td style="text-align: center;">2-5</td>
+<td style="text-align: center;">35</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#questoris">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Lord Scion.</strong> While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.</p>
+</li>
+<li>
+<p><strong>Agile.</strong> Questoris Knights are not affected by Difficult terrain or Dangerous terrain.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="cerastus-knight-banner">Cerastus Knight Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cerastus Knight Banner</td>
+<td style="text-align: center;">12"</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cerastus Knight Lord Scion</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">70</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cerastus Knight Scion Martial</td>
+<td style="text-align: center;">1-3</td>
+<td style="text-align: center;">60</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#cerastus">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Lord Scion.</strong> While the Lord Scion is part of the Banner, add 2 to the result of any Command checks for it.</p>
+</li>
+<li>
+<p><strong>Agile.</strong> Cerastus Knights are not affected by Difficult terrain or Dangerous terrain.</p>
+</li>
+<li>
+<p><strong>Knight Lancer Ion Gauntlet Shield.</strong> If the Banner contains one or more Cerastus Knight Lancers, improve the Banner's Ion Shield save roll by 1.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="cerastus-knight-atrapos-banner">Cerastus Knight Atrapos Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cerastus Knight Atrapos Banner</td>
+<td style="text-align: center;">12"</td>
+<td style="text-align: center;">5 (3 with Lord Scion)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cerastus Knight Atrapos Lord Scion</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">105</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cerastus Knight Atrapos Scion Martial</td>
+<td style="text-align: center;">1-3</td>
+<td style="text-align: center;">95</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#cerastus">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Macro-Extinction Protocols.</strong> A Knight Atrapos may re-roll Hit rolls of a 1 when targeting units with a Scale 7 of higher.</p>
+</li>
+<li>
+<p><strong>Blessed Autosimulacra.</strong> During the Damage Control phase, roll a D6 for each Knight Atrapos within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="acastus-knight-banner">Acastus Knight Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Acastus Knight Banner</td>
+<td style="text-align: center;">7"</td>
+<td style="text-align: center;">5 (3 with Lord Scion)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">5 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">10-14</td>
+<td style="text-align: center;">15-16</td>
+<td style="text-align: center;">17+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Acastus Knight Lord Scion</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">150</td>
+</tr>
+<tr>
+<td style="text-align: left;">Acastus Knight Scion Martial</td>
+<td style="text-align: center;">0-1</td>
+<td style="text-align: center;">130</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../../rulebook/latest_faq/#command-terminals-errata">Command Terminals Errata</a></p>
+<p><strong><a href="../weapon_charts/#acastus">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Acastus Knight Artillery.</strong> If an Acastus Knight Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="acastus-knight-asterius-banner">Acastus Knight Asterius Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Acastus Knight Asterius Banner</td>
+<td style="text-align: center;">7"</td>
+<td style="text-align: center;">5 (3 with Lord Scion)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">5 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">10-14</td>
+<td style="text-align: center;">15-16</td>
+<td style="text-align: center;">17+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Acastus Knight Asterius Lord Scion</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">210</td>
+</tr>
+<tr>
+<td style="text-align: left;">Acastus Knight Asterius Scion Martial</td>
+<td style="text-align: center;">0-1</td>
+<td style="text-align: center;">190</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#acastus">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Acastus Knight Artillery.</strong> If an Acastus Knight Asterius Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.</p>
+</li>
+<li>
+<p><strong>Blessed Autosimulacra.</strong> During the Damage Control phase, roll a D6 for each Knight Asterius within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="questoris-knight-styrix-banner">Questoris Knight Styrix Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Styrix Banner</td>
+<td style="text-align: center;">10"</td>
+<td style="text-align: center;">6 (4 with Lord Scion)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2-3</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Lord Styrix</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">55</td>
+</tr>
+<tr>
+<td style="text-align: left;">Questoris Knight Scion Styrix</td>
+<td style="text-align: center;">1-3</td>
+<td style="text-align: center;">45</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#questoris-styrix-and-magaera">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Blessed Autosimulacra.</strong> During the Damage Control phase, roll a D6 for each Knight Styrix within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.</p>
+</li>
+<li>
+<p><strong>Ionic Flare Shield.</strong> Decrease the Strength of all attacks made by a weapon with the <a href="../rules_references/#blast-35">Blast</a> trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="questoris-knight-magaera-banner">Questoris Knight Magaera Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Magaera Banner</td>
+<td style="text-align: center;">10"</td>
+<td style="text-align: center;">6 (4 with Lord Scion)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2-3</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Questoris Knight Lord Magaera</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">55</td>
+</tr>
+<tr>
+<td style="text-align: left;">Questoris Knight Scion Magaera</td>
+<td style="text-align: center;">1-3</td>
+<td style="text-align: center;">45</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#questoris-styrix-and-magaera">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li>
+<p><strong>Blessed Autosimulacra.</strong> During the Damage Control phase, roll a D6 for each Knight Magaera within the Banner. For each 6+ that is rolled, the Banner recovers one lost Structure point. This cannot bring back a Knight that has been destroyed.</p>
+</li>
+<li>
+<p><strong>Ionic Flare Shield.</strong> Decrease the Strength of all attacks made by a weapon with the <a href="../rules_references/#blast-35">Blast</a> trait against a Knight (Magaera/Styrix) Banner by 1, to a minimum of 3.</p>
+</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="armiger-knights-banner">Armiger Knights Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Armiger Knights Banner</td>
+<td style="text-align: center;">11"</td>
+<td style="text-align: center;">7+ (6+ with Scion Martial)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">2 (Greatis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2-4</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-10</td>
+<td style="text-align: center;">11-13</td>
+<td style="text-align: center;">14+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Armiger Knight Scion Martial</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">35</td>
+</tr>
+<tr>
+<td style="text-align: left;">Armiger Knight Scion Auxilia</td>
+<td style="text-align: center;">2-8</td>
+<td style="text-align: center;">25</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#armiger">Weapons</a></strong></p>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="moirax-knight-banner">Moirax Knight Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Moirax Knight Banner</td>
+<td style="text-align: center;">11"</td>
+<td style="text-align: center;">7+ (6+ with Scion Martial)</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">2 (Greatis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ion Shields</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Knights</th>
+<th style="text-align: center;">S1-6</th>
+<th style="text-align: center;">S7</th>
+<th style="text-align: center;">S8</th>
+<th style="text-align: center;">S9</th>
+<th style="text-align: center;">S10+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">2-4</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">9-10</td>
+<td style="text-align: center;">11-13</td>
+<td style="text-align: center;">14+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Knight</th>
+<th style="text-align: center;">Models</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Moirax Knight Scion Auxilia</td>
+<td style="text-align: center;">2-8</td>
+<td style="text-align: center;">30</td>
+</tr>
+<tr>
+<td style="text-align: left;">Moirax Knight Scion Martial</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">45</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#moirax">Weapons</a></strong></p>
+</div>
+<hr />
+<h2 id="dark-mechanicum-stalkers">Dark Mechanicum Stalkers</h2>
+<p><a href="../../rulebook/latest_faq/#using-dark-mechanicum-stalkers-in-adeptus-titanicus">Using Dark Mechanicum Stalkers in Adeptus Titanicus</a></p>
+<hr />
+<div class="unitCard">
+<h3 id="serperos-stalker-banner">Serperos Stalker Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Serperos Stalker Banner</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">7+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">4 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">6-12</td>
+<td style="text-align: center;">13-15</td>
+<td style="text-align: center;">16+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Models in Banner</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">2-6</td>
+<td style="text-align: center;">40</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weapons</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Weapon</th>
+<th style="text-align: center;">Range S</th>
+<th style="text-align: center;">Range L</th>
+<th style="text-align: center;">Accuracy S</th>
+<th style="text-align: center;">Accuracy L</th>
+<th style="text-align: center;">Dice</th>
+<th style="text-align: center;">Str</th>
+<th style="text-align: center;">Points</th>
+<th style="text-align: left;">Traits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Storm Laser Array</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">24"</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">Included</td>
+<td style="text-align: left;">• <a href="../../rulebook/basic_rules/#rapid">Rapid</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Exo-planar Bombard</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">16"</td>
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">Included</td>
+<td style="text-align: left;">• <a href="../rules_references/#bypass">Bypass</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="errax-stalker-banner">Errax Stalker Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Errax Stalker Banner</td>
+<td style="text-align: center;">9"</td>
+<td style="text-align: center;">7+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">8-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Models in Banner</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">2-6</td>
+<td style="text-align: center;">25</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weapons</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Weapon</th>
+<th style="text-align: center;">Range S</th>
+<th style="text-align: center;">Range L</th>
+<th style="text-align: center;">Accuracy S</th>
+<th style="text-align: center;">Accuracy L</th>
+<th style="text-align: center;">Dice</th>
+<th style="text-align: center;">Str</th>
+<th style="text-align: center;">Points</th>
+<th style="text-align: left;">Traits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Stalker Meltagun</td>
+<td style="text-align: center;">3"</td>
+<td style="text-align: center;">6"</td>
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">+5</td>
+<td style="text-align: left;">• <a href="../../rulebook/basic_rules/#fusion">Fusion</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Lascutter</td>
+<td style="text-align: center;">2"</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">Included</td>
+<td style="text-align: left;">• <a href="../../rulebook/basic_rules/#fusion">Fusion</a><br>• <a href="../../rulebook/basic_rules/#melee">Melee</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="tenebrax-stalker-banner">Tenebrax Stalker Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Tenebrax Stalker Banner</td>
+<td style="text-align: center;">7"</td>
+<td style="text-align: center;">6+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">8-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Models in Banner</th>
+<th style="text-align: center;">Points per Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">2-6</td>
+<td style="text-align: center;">40</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="scintillax-stalker-banner">Scintillax Stalker Banner</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Scintillax Stalker Banner</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3 (Grandis)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damage</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Direct Hit</th>
+<th style="text-align: center;">Devastating Hit</th>
+<th style="text-align: center;">Critical Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">8-12</td>
+<td style="text-align: center;">13-14</td>
+<td style="text-align: center;">15+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Models in Banner</th>
+<th style="text-align: center;">Points per Model</th>
+<th style="text-align: center;">Points per Banner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">2-6</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weapons</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Weapon</th>
+<th style="text-align: center;">Range S</th>
+<th style="text-align: center;">Range L</th>
+<th style="text-align: center;">Accuracy S</th>
+<th style="text-align: center;">Accuracy L</th>
+<th style="text-align: center;">Dice</th>
+<th style="text-align: center;">Str</th>
+<th style="text-align: center;">Points</th>
+<th style="text-align: left;">Traits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Exo-Planar Cannon</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">16"</td>
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">+10</td>
+<td style="text-align: left;">-</td>
+</tr>
+<tr>
+<td style="text-align: left;">Storm Laser</td>
+<td style="text-align: center;">8"</td>
+<td style="text-align: center;">24"</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">+10</td>
+<td style="text-align: left;">• <a href="../../rulebook/basic_rules/#rapid">Rapid</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Lascutter</td>
+<td style="text-align: center;">2"</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">Included</td>
+<td style="text-align: left;">• <a href="../../rulebook/basic_rules/#fusion">Fusion</a><br>• <a href="../../rulebook/basic_rules/#melee">Melee</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr />
+<h2 id="titans-of-legend">Titans of Legend</h2>
+<p><a href="../battlegroup_allegiances/">Battlegroup Allegiances</a></p>
+<hr />
+<p><strong>Loyalist Titans of Legend</strong></p>
+<div class="unitCard">
+<h3 id="bellator-magno-395-points-weapons">Bellator Magno [395 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Gryphonicus (War Griffons)</li>
+<li><strong>Class:</strong> Warlord Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Bellator Magno</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">2+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warlord-battle-titan-385-points-weapons">Weapons</a></strong></p>
+<p><strong>Arms.</strong> Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.</p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Marital Pride.</strong> During the Combat phase, the Titan may push the reactor to re-roll any Hit rolls for a single weapon.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="ignis-ferrus-410-points-weapons">Ignis Ferrus [410 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Atarus (Firebrands)</li>
+<li><strong>Class:</strong> Warlord Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Ignis Ferrus</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warlord-battle-titan-385-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Advanced Reactor.</strong> Advance the Reactor marker once when two reactor symbols are rolled on the Reactor Dice. If Machine Spirit is awakened, 'Wrathful' automatically applies.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="iracundos-260-points-weapons">Iracundos [260 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Ignatum (Fire Wasps)</li>
+<li><strong>Class:</strong> Reaver Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Iracundos</td>
+<td style="text-align: center;">6"/9"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#reaver-battle-titan-250-points-weapons">Weapons</a></strong></p>
+<p><strong>Arms.</strong> Gatling Blaster, Laser Blaster.</p>
+<p><strong>Carapace.</strong> Apocalypse Missile Launcher.</p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Hear my Fury!</strong> In the Movement phase, this Titan can forgo its activation, doing nothing for that phase but counting as one of the player's activations. If you do so, pick an enemy Titan within 18". The target must make a Command check. If it fails the check, any Order it has ends and is removed from its Command Terminal.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="lucius-pretorian-290-points-weapons">Lucius Pretorian [290 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Astorum (Warp Runners)</li>
+<li><strong>Class:</strong> Reaver Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Lucius Pretorian</td>
+<td style="text-align: center;">6"/9"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#reaver-battle-titan-250-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Will to Survive.</strong> Add one to all Repair rolls made by this Titan.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="dawn-of-enlightenment-275-points-weapons">Dawn of Enlightenment [275 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Defensor (Nova Guard)</li>
+<li><strong>Class:</strong> Reaver Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Dawn of Enlightenment</td>
+<td style="text-align: center;">6"/9"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#reaver-battle-titan-250-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Beseech the Emperor.</strong> In the Movement phase, this Titan can forgo its activation, doing nothing for that phase but counting as one of the player's activations. If you do so, restore the Titan's Void Shield level by D3, or 1 if the shields are collapsed. This cannot be used if the Titan has the VSG Burnout Damage Effect.</li>
+</ul>
+</div>
+<hr />
+<p><strong>Traitor Titans of Legend</strong></p>
+<div class="unitCard">
+<h3 id="hammer-of-tyrants-415-points-weapons">Hammer of Tyrants [415 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Krytos (God Breakers)</li>
+<li><strong>Class:</strong> Warlord Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Hammer of Tyrants</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warlord-battle-titan-385-points-weapons">Weapons</a></strong></p>
+<p><strong>Arms.</strong> Bellicosa Volcano Cannon, Sunfury Plasma Annihilator.</p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Fuelled by Rage.</strong> When using the Maximal Fire trait, 1s do not increase the reactor level. The first time the Titan suffers a Critical Hit, return the Reactor marker to the leftmost hole.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="penumbral-reaper-405-points-weapons">Penumbral Reaper [405 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Mortis (Death's Heads)</li>
+<li><strong>Class:</strong> Warlord Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Penumbral Reaper</td>
+<td style="text-align: center;">4"/6"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1/2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warlord-battle-titan-385-points-weapons">Weapons</a></strong></p>
+<p><strong>Arms.</strong> Arioch Titan Power Claw, Sunfury Plasma Annihilator.</p>
+<p><strong>Carapace.</strong> Paired Laser Blaster.</p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Towering Exemplar.</strong> Friendly Titans within 12" add 1 to all Command checks and can re-roll rolls of 1 To Hit with weapons with the Melee trait. If Machine Spirit is awakened, 'Haughty' automatically applies.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="iben-faruk-180-points-weapons">Iben Faruk [180 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Fureans (Tiger Eyes)</li>
+<li><strong>Class:</strong> Warhound Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Iben Faruk</td>
+<td style="text-align: center;">8"/12"</td>
+<td style="text-align: center;">5+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">3/5</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warhound-scout-titan-180-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Kingslayer.</strong> The Titan has the Hunting Auspex upgrade at no extra cost. Add 2 to Armour rolls for attacks made against Titans Scale 10 or larger.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="vestiti-ferrus-275-points-weapons">Vestiti Ferrus [275 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Vulpa (Death Stalkers)</li>
+<li><strong>Class:</strong> Reaver Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Vestiti Ferrus</td>
+<td style="text-align: center;">6"/9"</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">4+</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2/3</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#reaver-battle-titan-250-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Ironclad.</strong> When this Titan suffers a Devastating Hit, roll a D6. On a 6, the Titan loses 1 Structure point instead of 2.</li>
+</ul>
+</div>
+<hr />
+<div class="unitCard">
+<h3 id="mantellum-fulmen-205-points-weapons">Mantellum Fulmen [205 Points + Weapons]</h3>
+<ul>
+<li><strong>Legio:</strong> Legio Tempestus (Storm Lords)</li>
+<li><strong>Class:</strong> Warhound Titan</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: center;">Speed</th>
+<th style="text-align: center;">Command</th>
+<th style="text-align: center;">BS</th>
+<th style="text-align: center;">WS</th>
+<th style="text-align: center;">Scale</th>
+<th style="text-align: center;">Manoeuvre</th>
+<th style="text-align: center;">Servitor Clades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Mantellum Fulmen</td>
+<td style="text-align: center;">8"/12"</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">3+</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">3/5</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><strong><a href="../weapon_charts/#warhound-scout-titan-180-points-weapons">Weapons</a></strong></p>
+<p><strong>Special Rules</strong></p>
+<ul>
+<li><strong>Solitary Hunter.</strong> Cannot be part of a squadron. When issued a First Fire order, it may fire all weapons.</li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+    <!-- Footer -->
+    <div class="md-footer-meta md-typeset">
+      <div class="md-footer-meta__inner md-grid">
+        <!-- Copyright and theme information -->
+        <div class="md-copyright">
+          <a href="/at2018/sitemap.xml" title="Adeptus Titanicus Site Map">AT Site Map</a>
+          |
+          <a href="/li2023/sitemap.xml" title="Legions Imperialis Site Map">LI Site Map</a>
+          |
+          <a href="https://discord.gg/XkFPPEUDGy" title="Feedback Discord Channel">Feedback Discord </a>
+          |
+          <a href="https://wahapedia.ru/" title="Wahapedia">Wahapedia </a>
+          |
+          <a href="https://bloodbowlbase.ru/" title="Blood Bowl Base">Blood Bowl Base </a>          
+          |
+          <a href="https://prancingponypub.ru/" title="Prancing Pony Pub">Prancing Pony Pub </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["header.autohide", "navigation.indexes", "navigation.tabs", "navigation.top", "versioning"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/search-result-navigation.js"></script>
+      
+    
+  </body>
+</html>
