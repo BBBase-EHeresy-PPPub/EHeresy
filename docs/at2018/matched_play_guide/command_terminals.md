@@ -311,13 +311,13 @@
 | Acastus Knight Lord Scion | 1 | 150 |
 | Acastus Knight Scion Martial | 0-1 | 130 |
 
-[Command Terminals Errata](../rulebook/latest_faq.md#command-terminals-errata)
-
 **[Weapons](weapon_charts.md#acastus)**
 
 **Special Rules**
 
 * **Acastus Knight Artillery:** If an Acastus Knight Banner is issued First Fire or Split Fire orders during the Strategy phase, their BS is increased to 3+ until the End phase.
+
+* <span style="color: darkmagenta">**Auxiliary Knight Banner:** A Battlegroup can include a maximum of one Acastus Knight Banner per maniple as reinforcements. A Knight Household Force can include a maximum of one Auxiliary Knight Banner per Lance as reinforcements. No Knight Banner within a Lance may be an Auxiliary Knight Banner.</span>
 
 </div>
 
@@ -517,7 +517,27 @@
 
 ## Dark Mechanicum Stalkers
 
-[Using Dark Mechanicum Stalkers in Adeptus Titanicus](../rulebook/latest_faq.md#using-dark-mechanicum-stalkers-in-adeptus-titanicus)
+**Using Dark Mechanicum Stalkers in Adeptus Titanicus**
+
+The following document details how to include Dark Mechanicum Stalkers in your Adeptus Titanicus battles. The following are considered to be Dark Mechanicum Stalker Banners for the purposes of these rules:
+
+- Serperos Stalker Banner
+- Errax Stalker Banner
+- Tenebrax Stalker Banner
+- Scintillax Stalker Banner
+
+**Dark Mechanicum Stalker Command Terminals**
+
+Dark Mechanicum Stalker Banners use the rules for Banner Command Terminals on [page 46-47](../rulebook/advanced_rules.md#banner-command-terminals) of the Adeptus Titanicus Rulebook.
+
+**Adding Dark Mechanicum Stalkers to your Battlegroup**
+
+Dark Mechanicum Stalker Banners can only be included in a Battlegroup with the Traitor Allegiance.
+
+Dark Mechanicum Stalkers are included in a Battlegroup as follows:
+
+- In a Legio Battlegroup, using the rules found in the Loyalist Legios or Traitor Legios supplement, Dark Mechanicum Stalker Banners are included as Reinforcements, and as such two Banners can be included for each Titan Maniple in the Battlegroup.
+- A Household Battlegroup can include a maximum of one Dark Mechanicum Stalker Banner as Reinforcements for each Lance in the Battlegroup, and Lances within a Household Battlegroup may never contain Dark Mechanicum Stalker Banners. Dark Mechanicum Stalker Banners cannot benefit from any of the rules that apply to a Lance.
 
 ---
 

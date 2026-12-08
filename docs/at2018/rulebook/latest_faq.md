@@ -1,10 +1,10 @@
-[Frequently Asked Questions and Errata V1.5](https://assets.warhammer-community.com/eng_12-wdtfrtdpv4-quh4e9sxvy.pdf)
+Frequently Asked Questions and Errata V1.5
 
 These documents collect amendments to the rules and present our responses to players’ frequently asked questions. As they’re revised regularly, each of these documents has a version number; where a version number has a letter, e.g., 1.1a, this means it has had a local amendment, only in that language, to clarify a translation issue or other minor correction. When a document is revised, the version number will be incremented and newly updated entries will be highlighted in blue, while entirely new additions will be highlighted in magenta.
 
 ## Adeptus Titanicus Rulebook – Errata
 
-**[Page 33](basic_rules.md#the-combat-sequence) – Combat Sequence Summary box-out**
+**Page 33 – Combat Sequence Summary box-out**
 
 Add the following to the end of step 6:
 
@@ -12,7 +12,7 @@ Add the following to the end of step 6:
 
 ---
 
-**[Page 33](basic_rules.md#the-combat-sequence) – The Combat Sequence.**
+**Page 33 – The Combat Sequence.**
 
 The second paragraph should read:
 
@@ -20,7 +20,7 @@ The second paragraph should read:
 
 ---
 
-**[Page 38](../matched_play_guide/rules_references.md#blast-35) – Blast**
+**Page 38 – Blast**
 
 The final sentence of the first paragraph should read:
 
@@ -32,7 +32,7 @@ Add the following paragraph to the end of the text:
 
 ---
 
-**[Page 38](../matched_play_guide/rules_references.md#concussive) – Concussive**
+**Page 38 – Concussive**
 
 The final sentence should read:
 
@@ -40,7 +40,7 @@ The final sentence should read:
 
 ---
 
-**[Page 39](../matched_play_guide/rules_references.md#vortex) – Vortex**
+**Page 39 – Vortex**
 
 Change the third sentence of the first paragraph to:
 
@@ -52,7 +52,7 @@ The second sentence of the second paragraph should read:
 
 ---
 
-**[Page 39](../matched_play_guide/rules_references.md#warp) – Warp**
+**Page 39 – Warp**
 
 Add the following sentences to the end of the paragraph:
 
@@ -60,7 +60,7 @@ Add the following sentences to the end of the paragraph:
 
 ---
 
-**[Page 46](advanced_rules.md#banners-in-the-movement-phase) – Banners in the Movement Phase**
+**Page 46 – Banners in the Movement Phase**
 
 Add the following paragraph:
 
@@ -68,7 +68,7 @@ Add the following paragraph:
 
 ---
 
-**[Page 46](advanced_rules.md#banners-in-the-combat-phase) – Banners in the Combat Phase**
+**Page 46 – Banners in the Combat Phase**
 
 The third sentence should read:
 
@@ -76,7 +76,7 @@ The third sentence should read:
 
 ---
 
-**[Page 46](advanced_rules.md#banners-in-the-combat-phase) – Banners in the Combat Phase**
+**Page 46 – Banners in the Combat Phase**
 
 Replace the third paragraph with the following:
 
@@ -84,7 +84,7 @@ Replace the third paragraph with the following:
 
 ---
 
-**[Page 64](stratagems.md#sabotage-2) – Sabotage**
+**Page 64 – Sabotage**
 
 Change the rules paragraph to the following:
 
@@ -92,7 +92,7 @@ Change the rules paragraph to the following:
 
 ---
 
-**[Page 64](stratagems.md#thermal-mines-2) – Thermal Mines**
+**Page 64 – Thermal Mines**
 
 Change the rules paragraph to the following:
 
@@ -100,7 +100,7 @@ Change the rules paragraph to the following:
 
 ---
 
-**[Page 64](stratagems.md#voidbreaker-field-2) – Voidbreaker Field**
+**Page 64 – Voidbreaker Field**
 
 Change the rules paragraph to the following:
 
@@ -108,7 +108,7 @@ Change the rules paragraph to the following:
 
 ---
 
-**[Page 89](../loyalist_legios/loyalist_titan_legions.md#legion-trait-lust-for-glory) – Legio Gryphonicus, Legion Trait: Lust for Glory**
+**Page 89 – Legio Gryphonicus, Legion Trait: Lust for Glory**
 
 Replace the second and third paragraphs with the following:
 
@@ -116,7 +116,7 @@ Replace the second and third paragraphs with the following:
 
 ---
 
-**[Page 89](legions_of_the_adeptus_titanicus.md#legio-gryphonicus) – Legio Gryphonicus, Legion Trait: Mainstay of the Titan Legion**
+**Page 89 – Legio Gryphonicus, Legion Trait: Mainstay of the Titan Legion**
 
 Replace the second paragraph with the following:
 
@@ -124,7 +124,7 @@ Replace the second paragraph with the following:
 
 ---
 
-**[Page 89](../loyalist_legios/loyalist_titan_legions.md#legion-specific-wargear-gravatus-plating) – Legio Gryphonicus, Legion Specific Wargear: Gravatus Plating**
+**Page 89 – Legio Gryphonicus, Legion Specific Wargear: Gravatus Plating**
 
 Replace the second paragraph with the following:
 
@@ -132,7 +132,7 @@ Replace the second paragraph with the following:
 
 ---
 
-**[Page 91](../loyalist_legios/loyalist_titan_legions.md#legion-specific-wargear-motive-sub-reactors) – Legio Gryphonicus, Legion Specific Wargear: Motive Sub-reactors**
+**Page 91 – Legio Gryphonicus, Legion Specific Wargear: Motive Sub-reactors**
 
 Replace the second paragraph with the following:
 
@@ -980,7 +980,7 @@ Add the Weapon trait:
 
 ---
 
-**[Page 95](../matched_play_guide/rules_references.md#impale) – Impale**
+**Page 95 – Impale**
 
 Replace all with the following:
 
@@ -992,7 +992,7 @@ Attacks made by Impale weapons bypass void shields.”
 
 ---
 
-**[Page 95](../matched_play_guide/rules_references.md#shock) – Shock**
+**Page 95 – Shock**
 
 Replace all with the following:
 
@@ -1000,7 +1000,7 @@ Replace all with the following:
 
 ---
 
-**[Page 95](../matched_play_guide/rules_references.md#taxing) – Taxing**
+**Page 95 – Taxing**
 
 Change the last sentence to:
 
@@ -1090,7 +1090,7 @@ Change the first sentence of the second paragraph to the following:
 
 ---
 
-**[Page 95](../campaign_compendium/creating_a_titan_legion.md#legio-trait-vanguard-fighters) – Legio Trait: Vanguard Fighters**
+**Page 95 – Legio Trait: Vanguard Fighters**
 
 The first two lines should read:
 
@@ -1164,7 +1164,7 @@ Change the Accuracy, S column from ‘1’ to ‘+1’.
 
 ---
 
-**[Page 171](../loyalist_legios/titan_upgrades.md#loyalist-specific-wargear-vortex-payload) – Loyalist Specific Wargear: Vortex Payload**
+**Page 171 – Loyalist Specific Wargear: Vortex Payload**
 
 Add the following after the first sentence of the second paragraph:
 
@@ -1172,7 +1172,7 @@ Add the following after the first sentence of the second paragraph:
 
 ---
 
-**[Page 173](../loyalist_legios/stratagems.md#stratagem-martian-servitor-clades-3) – Martian Servitor Clades (3)**
+**Page 173 – Martian Servitor Clades (3)**
 
 Change the third sentence to the following:
 
@@ -1262,7 +1262,7 @@ A. No, this difference is intentional; a raft of greater reactor controls and pa
 
 ## Stratagem Cards – Errata
 
-**Adeptus Titanicus: The Horus Heresy Rules Set and Grandmaster Master Edition Tertiary Objectives: [Break Through](stratagems.md#break-through-1)**
+**Adeptus Titanicus: The Horus Heresy Rules Set and Grandmaster Master Edition Tertiary Objectives: Break Through**
 
 The first sentence should read:
 
@@ -1270,7 +1270,7 @@ The first sentence should read:
 
 ---
 
-**[Engage and Destroy](../missions/meeting_engagement.md#engage-and-destroy)**
+**Engage and Destroy**
 
 The third sentence of Scoring Victory Points should read:
 
@@ -1296,7 +1296,7 @@ The following document details how to include Dark Mechanicum Stalkers in your A
 
 ### Dark Mechanicum Stalker Command Terminals
 
-Dark Mechanicum Stalker Banners use the rules for Banner Command Terminals on [page 46-47](advanced_rules.md#banner-command-terminals) of the Adeptus Titanicus Rulebook.
+Dark Mechanicum Stalker Banners use the rules for Banner Command Terminals on page 46-47 of the Adeptus Titanicus Rulebook.
 
 ### Adding Dark Mechanicum Stalkers to your Battlegroup
 
@@ -1304,5 +1304,5 @@ Dark Mechanicum Stalker Banners can only be included in a Battlegroup with the T
 
 Dark Mechanicum Stalkers are included in a Battlegroup as follows:
 
-- In a Legio Battlegroup, using the rules found in the [Loyalist Legios](../matched_play_guide/organised_play.md#building-a-battlegroup) or [Traitor Legios](../matched_play_guide/organised_play.md#building-a-battlegroup) supplement, Dark Mechanicum Stalker Banners are included as Reinforcements, and as such two Banners can be included for each Titan Maniple in the Battlegroup.
+- In a Legio Battlegroup, using the rules found in the Loyalist Legios or Traitor Legios supplement, Dark Mechanicum Stalker Banners are included as Reinforcements, and as such two Banners can be included for each Titan Maniple in the Battlegroup.
 - A Household Battlegroup can include a maximum of one Dark Mechanicum Stalker Banner as Reinforcements for each Lance in the Battlegroup, and Lances within a Household Battlegroup may never contain Dark Mechanicum Stalker Banners. Dark Mechanicum Stalker Banners cannot benefit from any of the rules that apply to a Lance.
